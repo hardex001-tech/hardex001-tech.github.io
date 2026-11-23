@@ -7,6 +7,29 @@
 
 const PROJECTS = [
   {
+    id: "riftcircuit",
+    title: "RIFTCIRCUIT Network & Packet Lab",
+    category: "network",
+    badge: "Cisco Packet Tracer + Wireshark",
+    badgeCls: "tag-cyan",
+    statusBadge: "Ex 1 Validated · Ex 2 In Progress",
+    statusCls: "tag-amber",
+    shortDesc: "Segmented Cisco 2911 + Catalyst 2960 lab enforcing VLAN 10/20/30 isolation, Extended ACLs, and SSHv2 management access (21 screenshots), plus ongoing Wireshark PCAP traffic analysis.",
+    tags: ["Cisco Packet Tracer", "802.1Q VLANs", "Extended ACLs", "SSHv2", "Wireshark PCAP"],
+    thumb: "assets/riftcircuit/E01-topology-overview.png",
+    githubUrl: null,
+    caseStudy: {
+      problem: "Flat local networks allow user workstations to reach management interfaces and internal servers directly, while cleartext protocols expose management credentials.",
+      solution: "Designed and validated a segmented Router-on-a-Stick topology (Cisco 2911 R1 + Catalyst 2960 SW1) with VLANs 10 (USERS), 20 (SERVERS), and 30 (MANAGEMENT), inbound Extended ACL filtering (SECURE-USERS-IN), and Admin-only SSHv2 VTY access, paired with Wireshark PCAP analysis in Exercise 2.",
+      highlights: [
+        "Exercise 1 (Validated): 21 captured screenshots (E01 to E19) proving paired positive (HTTP/HTTPS, Admin SSH) and negative (User SSH timeout, ICMP blocked, Server-to-User denied) controls.",
+        "Router ACL Deny Counters (E16): Verified explicit packet-drop counters on R1 after live traffic tests.",
+        "Exercise 2 (In Progress): Analyzing wireshark.pcapng (EX2-E01 to EX2-E05B) for HTTP 304 responses, DNS answers, encrypted frames, and TCP Fast Retransmission (frame 252)."
+      ],
+      limitations: "Exercise 1 is validated in Cisco Packet Tracer simulation, which demonstrates logical control flow and IOS syntax rather than live hardware throughput. Exercise 2 technical report is still in draft."
+    }
+  },
+  {
     id: "fallline",
     title: "FallLine (v3.5.0)",
     category: "cyber",
@@ -16,6 +39,7 @@ const PROJECTS = [
     statusCls: "tag-success",
     shortDesc: "Multi-vector attack-path analysis and choke-point verification platform. Models shortest Time-to-Compromise (TTC), audits domain email spoofability, ingests Active Directory paths, and provides Ansible remediation playbook generation alongside experimental Terraform HCL drafting for infrastructure-security review.",
     tags: ["Python 3.11+", "FastAPI", "Python heapq (Dijkstra)", "BloodHound AD", "Ansible & Terraform (Draft HCL)", "MITRE ATT&CK", "SARIF 2.1.0"],
+    thumb: "assets/fallline-dashboard.jpg",
     githubUrl: "https://github.com/hardex001-tech/FallLine",
     caseStudy: {
       problem: "Traditional vulnerability scanners dump hundreds of disconnected alerts without showing how an external attacker connects them into a critical breach, while SecOps teams spend hours writing manual remediation scripts.",
@@ -40,6 +64,7 @@ const PROJECTS = [
     statusCls: "tag-amber",
     shortDesc: "Protocol-level reverse proxy and attack simulation lab neutralizing HTTP Range image amplification and aggressive TCP connection exhaustion on the wire.",
     tags: ["Python", "Socket Programming", "TCP/IP", "SSRF Defense", "Reverse Proxy"],
+    thumb: "assets/s3-shield-proof.png",
     githubUrl: "https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab",
     caseStudy: {
       problem: "Automated adversaries exploit HTTP byte-range amplification and TCP socket exhaustion against microservices without triggering simple layer-7 rate limits, while SSRF attempts probe cloud metadata services.",
@@ -62,6 +87,7 @@ const PROJECTS = [
     statusCls: "tag-amber",
     shortDesc: "Active deception trap dynamically serving poisoned AWS honeytokens and robots.txt lures to automated botnet scanners probing for .env and backup files.",
     tags: ["Active Defense", "Honeytokens", "Python", "Threat Deception", "C2 Attribution"],
+    thumb: "assets/canary-poison-proof.png",
     githubUrl: "https://github.com/hardex001-tech/Canary-Poison-Deception-Trap",
     caseStudy: {
       problem: "Malicious crawlers continuously sweep web servers for leaked configuration files (.env, .git, backup.sql) hiding behind proxy networks, making attribution difficult.",
@@ -351,8 +377,13 @@ function renderProjects(filter = "all") {
       ? `<a href="${p.githubUrl}" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">GitHub &rarr;</a>`
       : `<button class="btn btn-sm btn-ghost" onclick="openCaseStudy('${p.id}')">Lab Specs &rarr;</button>`;
 
+    const thumbHtml = p.thumb
+      ? `<button type="button" class="project-thumb-btn" onclick="openImagePreview('${p.thumb}', '${p.title}')" aria-label="Enlarge ${p.title} screenshot"><img src="${p.thumb}" alt="${p.title} lab evidence" class="project-thumb" loading="lazy"></button>`
+      : "";
+
     card.innerHTML = `
       <div class="project-top">
+        ${thumbHtml}
         <div class="project-category">
           <span class="tag ${p.badgeCls || ""}">${p.badge}</span>
           ${statusTag}
@@ -443,6 +474,37 @@ document.addEventListener("keydown", (e) => {
 });
 
 /* ==========================================================================
+   Featured Labs Switcher & Evidence Lightbox
+   ========================================================================== */
+
+function switchLabTab(labId) {
+  const buttons = document.querySelectorAll(".lab-tab-btn");
+  const panes = document.querySelectorAll(".lab-pane");
+
+  buttons.forEach((btn) => {
+    const isTarget = btn.getAttribute("data-lab") === labId;
+    btn.classList.toggle("active", isTarget);
+    btn.setAttribute("aria-selected", isTarget ? "true" : "false");
+  });
+
+  panes.forEach((pane) => {
+    pane.classList.toggle("active", pane.id === labId);
+  });
+}
+
+function openImagePreview(src, caption) {
+  const overlay = document.getElementById("modal-overlay");
+  const title = document.getElementById("modal-title");
+  const body = document.getElementById("modal-body");
+  if (!overlay || !title || !body) return;
+
+  title.textContent = caption;
+  body.innerHTML = `<img src="${src}" alt="${caption}" class="evidence-lightbox-img">`;
+  overlay.classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+/* ==========================================================================
    Architecture & Verification Workbench Tabs
    ========================================================================== */
 
@@ -462,6 +524,8 @@ function switchWorkbenchTab(tabId) {
 }
 
 // Global exposure for event handlers
+window.switchLabTab = switchLabTab;
+window.openImagePreview = openImagePreview;
 window.switchWorkbenchTab = switchWorkbenchTab;
 window.openCaseStudy = openCaseStudy;
 window.closeModal = closeModal;

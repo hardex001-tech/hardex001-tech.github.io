@@ -374,6 +374,19 @@ a:hover {
   background: radial-gradient(ellipse 70% 60% at 75% 35%, rgba(2, 132, 199, 0.14), transparent 70%);
 }
 
+.hero-bg-portrait {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("assets/hero-adexploit-bg.jpg");
+  background-size: cover;
+  background-position: center 22%;
+  opacity: 0.22;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 55%, transparent 100%);
+}
+
 .hero-ambient {
   position: absolute;
   inset: 0;
@@ -452,7 +465,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: flex-start;
-  min-height: 4.5rem;
+  min-height: 5.25rem;
   padding: 0.45rem 1.5rem 0.45rem 0;
   margin-bottom: 0.85rem;
 }
@@ -490,6 +503,16 @@ a:hover {
   align-items: center;
   gap: 0.75rem;
   margin-bottom: 1.15rem;
+}
+
+.hero-owner-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 0 0 14px rgba(0, 229, 255, 0.25);
+  flex-shrink: 0;
 }
 
 .owner-accent-line {
@@ -582,6 +605,19 @@ a:hover {
   mask-image: radial-gradient(ellipse 92% 88% at 52% 48%, #000 58%, transparent 100%);
 }
 
+.hero-evidence-btn {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-portrait-img {
+  -webkit-mask-image: none;
+  mask-image: none;
+  border: 1px solid rgba(0, 229, 255, 0.28);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 36px rgba(0, 229, 255, 0.12);
+}
+
 .hero-quote-card {
   position: absolute;
   right: 0.75rem;
@@ -595,6 +631,12 @@ a:hover {
   border-left: 2px solid var(--accent-cyan);
   border-radius: var(--radius-md);
   box-shadow: var(--glow-subtle);
+}
+
+.hero-quote-inline {
+  position: static;
+  max-width: 580px;
+  margin: 0 0 1.35rem;
 }
 
 .hero-quote-label {
@@ -1436,6 +1478,229 @@ a:hover {
   .projects-grid { grid-template-columns: repeat(2, 1fr); }
   .competencies-grid { grid-template-columns: 1fr; }
   .contact-methods { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   Featured Labs Switcher & RIFTCIRCUIT Evidence Gallery
+   ========================================================================== */
+
+.lab-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.lab-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: rgba(11, 17, 32, 0.85);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lab-tab-btn:hover {
+  border-color: var(--accent-cyan);
+  color: var(--text-main);
+}
+
+.lab-tab-btn.active {
+  background: rgba(0, 229, 255, 0.12);
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.14);
+}
+
+.lab-pane {
+  display: none;
+}
+
+.lab-pane.active {
+  display: block;
+}
+
+.riftcircuit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.rift-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.rift-header h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.rift-intro {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.rift-setup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.rift-gallery-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.rift-gallery-header h4 {
+  font-size: 1rem;
+  color: var(--text-main);
+}
+
+.rift-scope-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.evidence-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.evidence-thumb {
+  display: flex;
+  flex-direction: column;
+  background: rgba(6, 10, 18, 0.9);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.evidence-thumb:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-cyan);
+}
+
+.evidence-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  background: #04070e;
+}
+
+.evidence-thumb span {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--text-main);
+}
+
+.evidence-lightbox-img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  display: block;
+}
+
+.contact-compact {
+  margin-top: 2.25rem;
+}
+
+.contact-owner-strip {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  border: 2px solid var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.rift-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.rift-matrix-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  background: rgba(6, 10, 18, 0.75);
+  border: 1px solid rgba(0, 229, 255, 0.14);
+  border-radius: var(--radius-md);
+}
+
+.matrix-flow {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-main);
+}
+
+.project-thumb-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 0.95rem;
+  border: 1px solid rgba(0, 229, 255, 0.18);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #04070e;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-thumb-btn:hover {
+  border-color: var(--accent-cyan);
+  transform: translateY(-1px);
+}
+
+.project-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .rift-setup-grid,
+  .evidence-gallery,
+  .rift-matrix {
+    grid-template-columns: 1fr;
+  }
+  .rift-matrix-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 @media (max-width: 680px) {
