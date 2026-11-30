@@ -3,502 +3,657 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AdeXploit | Abdulrazaq Adeyemi | Defensive Security &amp; Network Engineering</title>
-  <meta name="description" content="Cybersecurity portfolio of Abdulrazaq Adeyemi (AdeXploit). Segmented Cisco Packet Tracer labs, Wireshark packet analysis, graph-theoretic attack-path modeling, and wire-level verification.">
-  <link rel="canonical" href="https://abdulrazaq-portfolio.me">
+  <title>AdeXploit | Abdulrazaq Adeyemi | Cybersecurity Engineering Portfolio</title>
+  <meta name="description" content="AdeXploit — Cybersecurity engineering portfolio of Abdulrazaq Adeyemi. Defensive security, vulnerability management, attack-path analysis, protocol defense, and evidence-based verification.">
+  <link rel="canonical" href="https://abdulrazaq-portfolio.me/">
   <link rel="icon" type="image/jpeg" href="assets/fallline-logo.jpg">
 
   <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://abdulrazaq-portfolio.me">
-  <meta property="og:title" content="AdeXploit | Abdulrazaq Adeyemi | Defensive Security &amp; Network Engineering">
-  <meta property="og:description" content="Segmented Cisco Packet Tracer hardening labs (RIFTCIRCUIT), Wireshark PCAP analysis, and attack-path verification (FallLine).">
-  <meta property="og:image" content="https://abdulrazaq-portfolio.me/assets/riftcircuit/E01-topology-overview.png">
+  <meta property="og:url" content="https://abdulrazaq-portfolio.me/">
+  <meta property="og:title" content="AdeXploit | Abdulrazaq Adeyemi | Cybersecurity Engineering Portfolio">
+  <meta property="og:description" content="Engineering Security. Verifying What Matters. Practical cybersecurity tools, exposure investigation, and defensive security engineering.">
+  <meta property="og:image" content="https://abdulrazaq-portfolio.me/assets/fallline-dashboard.jpg">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AdeXploit | Abdulrazaq Adeyemi">
-  <meta name="twitter:description" content="Defensive cybersecurity practitioner: Cisco network hardening, Wireshark analysis, and attack-path modeling.">
-  <meta name="twitter:image" content="https://abdulrazaq-portfolio.me/assets/riftcircuit/E01-topology-overview.png">
+  <meta name="twitter:description" content="Engineering Security. Verifying What Matters. Defensive security systems and verified research.">
+  <meta name="twitter:image" content="https://abdulrazaq-portfolio.me/assets/fallline-dashboard.jpg">
+
+  <!-- Typography: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- 1. Navigation -->
-  <nav class="nav">
-    <div class="nav-container">
-      <a href="#" class="brand" aria-label="AdeXploit Home">
-        <span class="brand-badge">ADX</span>
-        <span class="brand-wordmark">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.92em" height="0.92em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="var(--accent-cyan)"/></svg></span>ploit</span>
-      </a>
-      <div class="nav-links" id="nav-links">
-        <a href="#labs">Featured Labs</a>
-        <a href="#projects">Projects</a>
-        <a href="#competencies">Skills</a>
-        <a href="#contact" class="btn btn-sm btn-primary">Contact / Hire</a>
+  <!-- Ambient Background Layers: Grid, Circuit Geometry & Scanning Line -->
+  <div class="cyber-bg-canvas" aria-hidden="true">
+    <div class="cyber-grid-layer"></div>
+    <div class="cyber-radial-glow"></div>
+    <div class="cyber-scanline"></div>
+  </div>
+
+  <!-- Top Navigation (Matches Reference Header) -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary Navigation">
+      <div class="container nav-container">
+        <a href="#home" class="brand" aria-label="AdeXploit Home">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+              <path d="M14 2L3 24h6.2l4.8-10.2L18.8 24H25L14 2z" fill="url(#brandCyanGrad)"/>
+              <path d="M14 9.5l1.3 3.4 3.4 1.3-3.4 1.3L14 18.9l-1.3-3.4-3.4-1.3 3.4-1.3L14 9.5z" fill="#E2E8F0"/>
+              <defs>
+                <linearGradient id="brandCyanGrad" x1="3" y1="2" x2="25" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#67E8F9"/>
+                  <stop offset="1" stop-color="#0284C7"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.92em" height="0.92em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="#22D3EE"/></svg></span>ploit</span>
+        </a>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+          <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+          <a href="#capabilities" class="nav-link" data-section="capabilities">Capabilities</a>
+          <a href="#approach" class="nav-link" data-section="approach">Approach</a>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#contact" class="btn btn-sm btn-neon">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            Contact Me
+          </a>
+        </div>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- 2. Hero Section -->
-  <header class="hero">
-    <div class="hero-bg-portrait" aria-hidden="true"></div>
-    <div class="hero-ambient" aria-hidden="true"></div>
-    <div class="container hero-container">
-      <div class="hero-grid">
-        <!-- Left Column: Brand Identity, Principle & Actions -->
-        <div class="hero-content">
-          <div class="hero-eyebrow-row">
-            <span class="hero-eyebrow">NETWORKING &middot; PACKET ANALYSIS &middot; PYTHON</span>
-            <div class="hero-badge">
-              <span class="pulse-dot"></span> Available for Remote Defensive Security Roles
-            </div>
-          </div>
-
-          <!-- Signature Looping Typewriter Wordmark -->
-          <div class="hero-typewriter-box">
-            <div class="typewriter-wordmark" id="typewriter-wrap" role="text" aria-label="AdeXploit">
-              <span id="typewriter-text"></span><span class="typewriter-cursor" aria-hidden="true"></span>
-            </div>
-          </div>
-
-          <div class="hero-owner-bar">
-            <span class="owner-accent-line" aria-hidden="true"></span>
-            <span class="hero-owner">Abdulrazaq Adeyemi</span>
-          </div>
-
-          <h1 class="hero-title">
-            Defensive Cybersecurity Engineer &amp;<br>
-            <span class="text-gradient">Network Hardening Builder</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            I design segmented Cisco lab networks, analyze packet captures in Wireshark, and build Python attack-path verification tools that prove controls work.
-          </p>
-
-          <blockquote class="hero-quote-card hero-quote-inline">
-            <span class="hero-quote-label">SECURITY ENGINEERING PRINCIPLE</span>
-            <p class="principle-quote-wrap" role="text" aria-label="Security is built by making assumptions explicit, testing them, and proving what a system actually does.">
-              <span class="principle-sizer" aria-hidden="true">&ldquo;Security is built by making assumptions explicit, testing them, and proving what a system actually does.&rdquo;</span>
-              <span class="principle-live" aria-hidden="true">&ldquo;<span id="principle-typewriter-text"></span><span class="principle-cursor"></span>&rdquo;</span>
-            </p>
-            <footer>AdeXploit</footer>
-          </blockquote>
-
-          <div class="hero-actions">
-            <a href="#labs" class="btn btn-primary">Explore Featured Labs &rarr;</a>
-            <a href="#projects" class="btn btn-secondary">All Projects (10)</a>
-            <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener" class="btn btn-ghost">
-              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
-
-        <!-- Right Column: Real Cisco Packet Tracer Lab Evidence -->
-        <div class="hero-visual">
-          <div class="hero-workstation-frame">
-            <div class="workstation-glow" aria-hidden="true"></div>
-            <button type="button" class="evidence-thumb hero-evidence-btn" onclick="openImagePreview('assets/riftcircuit/E01-topology-overview.png', 'RIFTCIRCUIT: Cisco Packet Tracer VLAN 10/20/30 Topology (R1 + SW1)')">
-              <img
-                src="assets/riftcircuit/E01-topology-overview.png"
-                alt="RIFTCIRCUIT Cisco Packet Tracer topology showing Cisco 2911 router R1 and Catalyst 2960 switch SW1 with VLANs 10, 20, and 30"
-                class="hero-workstation-img hero-portrait-img"
-                width="1200"
-                height="750"
-              >
-              <span>Real Lab Capture: Cisco Packet Tracer VLAN 10/20/30 Topology (Click to enlarge)</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Compact Metrics Strip -->
-      <div class="metrics-grid">
-        <div class="metric-card">
-          <span class="metric-value">Ex 1 Validated</span>
-          <span class="metric-label">RIFTCIRCUIT Cisco Packet Tracer Lab</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-value">87 / 87</span>
-          <span class="metric-label">FallLine Automated Pytest Suite</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-value">Socket Re-Probe</span>
-          <span class="metric-label">TCP Wire-Level Fix Verification</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-value">Wireshark PCAP</span>
-          <span class="metric-label">Ex 2 Packet Analysis (In Progress)</span>
-        </div>
-      </div>
-    </div>
+    </nav>
   </header>
 
-  <!-- 3. Featured Labs Section (RIFTCIRCUIT + FallLine) -->
-  <section id="labs" class="section flagship-section">
-    <div class="container">
-      <div class="section-tag">Verified Lab Work &amp; Systems</div>
-      <h2 class="section-title">Featured Security Labs</h2>
-      <p class="section-desc">
-        Switch between my active Cisco Packet Tracer &amp; Wireshark lab (<strong>RIFTCIRCUIT</strong>) and my attack-path platform (<strong>FallLine v3.5.0</strong>).
-      </p>
-
-      <!-- Lab Switcher Tabs -->
-      <div class="lab-switcher" role="tablist" aria-label="Featured Security Labs">
-        <button class="lab-tab-btn active" role="tab" id="lab-btn-riftcircuit" data-lab="lab-riftcircuit" aria-selected="true" aria-controls="lab-riftcircuit" onclick="switchLabTab('lab-riftcircuit')">
-          <span>🛡️</span> RIFTCIRCUIT (Cisco Packet Tracer + Wireshark)
-        </button>
-        <button class="lab-tab-btn" role="tab" id="lab-btn-fallline" data-lab="lab-fallline" aria-selected="false" aria-controls="lab-fallline" onclick="switchLabTab('lab-fallline')">
-          <span>⚡</span> FallLine v3.5.0 &amp; CLI Workbench Preview
-        </button>
-      </div>
-
-      <!-- Lab Panel 1: RIFTCIRCUIT -->
-      <div class="lab-pane active" id="lab-riftcircuit" role="tabpanel" aria-labelledby="lab-btn-riftcircuit">
-        <div class="flagship-card riftcircuit-card">
-          <div class="rift-header">
-            <div class="rift-badges">
-              <span class="tag tag-success">Exercise 1: Validated (Packet Tracer)</span>
-              <span class="tag tag-amber">Exercise 2: In Progress (Wireshark PCAP)</span>
-              <span class="tag">Local Lab Evidence</span>
+  <main id="main-content">
+    <!-- 1. HERO SECTION (Recreated from Reference Image + Restored Typewriter & Terminal) -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-horizon-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Badge, Dominant Headline, Typewriter Identity, Intro, CTAs -->
+          <div class="hero-copy">
+            <div class="hero-badge-row">
+              <span class="neon-pill-badge">
+                <span class="badge-dot" aria-hidden="true"></span>
+                Cybersecurity Portfolio &bull; Midnight Defense
+              </span>
             </div>
-            <h3>RIFTCIRCUIT: Cisco Packet Tracer &amp; Wireshark Lab</h3>
-            <p class="rift-intro">
-              Built in Cisco Packet Tracer (<code>RIFTCIRCUIT-Exercise-1-FINAL.pkt</code>) to test network segmentation, access control, and SSHv2 management hardening using paired positive (allowed) and negative (blocked) checks, followed by Wireshark packet capture analysis in Exercise 2.
+
+            <h1 id="hero-heading" class="hero-title">
+              Engineering Security.<br>
+              <span class="hero-title-glow">Verifying What Matters.</span>
+            </h1>
+
+            <!-- Restored Hero Typewriter Bar -->
+            <div class="hero-typewriter-panel" aria-label="Abdulrazaq Adeyemi professional roles">
+              <div class="typewriter-status-line">
+                <span class="status-prefix">INITIALIZING SECURITY PROFILE...</span>
+                <span class="status-owner">Abdulrazaq Adeyemi</span>
+              </div>
+              <div class="typewriter-role-line">
+                <span class="prompt-chevron" aria-hidden="true">&gt;</span>
+                <span class="sr-only">Cybersecurity Researcher, Security Engineer, Defensive Security Enthusiast, Independent Security Builder</span>
+                <span id="hero-role-typewriter" class="typewriter-live-text" aria-hidden="true">Cybersecurity Researcher</span><span class="typewriter-cursor" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <p class="hero-lead">
+              Building practical cybersecurity tools, investigating exposures, and developing defensive solutions through hands-on security engineering and technical research.
             </p>
-          </div>
 
-          <div class="rift-setup-grid">
-            <div class="feature-item">
-              <strong>Segmented Topology &amp; 802.1Q Trunking</strong>
-              <p>Cisco 2911 Router-on-a-Stick (<code>Gig0/0.10</code>, <code>.20</code>, <code>.30</code>) paired with a Catalyst 2960 switch separating VLAN 10 (<code>USERS</code> <code>192.168.10.0/24</code>), VLAN 20 (<code>SERVERS</code> <code>192.168.20.0/24</code>), and VLAN 30 (<code>MANAGEMENT</code> <code>192.168.30.0/24</code>).</p>
-            </div>
-            <div class="feature-item">
-              <strong>Extended ACLs &amp; SSHv2 Hardening</strong>
-              <p>Extended ACL (<code>SECURE-USERS-IN</code> plus server/management ACLs) permits HTTP/HTTPS to servers while blocking unauthorized ICMP, Telnet, and user-to-management SSH. VTY lines enforce SSHv2 from Admin only.</p>
-            </div>
-            <div class="feature-item">
-              <strong>Paired Evidence &amp; Exercise 2 PCAP (In Progress)</strong>
-              <p>Exercise 1 holds 21 captured Packet Tracer screenshots (<code>E01</code> to <code>E19</code>). Exercise 2 (<code>wireshark.pcapng</code>, <code>EX2-E01</code> to <code>EX2-E05B</code>) inspects HTTP 304, DNS answers, and TCP Fast Retransmission (<code>frame 252</code>) while the full report is still being completed.</p>
-            </div>
-          </div>
-
-          <div class="rift-matrix" aria-label="Exercise 1 Paired Validation Results">
-            <div class="rift-matrix-row">
-              <span class="matrix-flow">Admin (VLAN 30) &rarr; R1 / SW1 SSHv2</span>
-              <span class="tag tag-success">Allowed (E06, E11)</span>
-            </div>
-            <div class="rift-matrix-row">
-              <span class="matrix-flow">Users (VLAN 10) &rarr; Management SSH / ICMP</span>
-              <span class="tag tag-amber">Blocked (E07, E09)</span>
-            </div>
-            <div class="rift-matrix-row">
-              <span class="matrix-flow">Users (VLAN 10) &rarr; Servers HTTP / HTTPS</span>
-              <span class="tag tag-success">Allowed (E08, E10)</span>
-            </div>
-            <div class="rift-matrix-row">
-              <span class="matrix-flow">Servers (VLAN 20) &rarr; Users (VLAN 10)</span>
-              <span class="tag tag-amber">Blocked + ACL Deny Counter (E15, E16)</span>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-neon btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                Explore Projects &rarr;
+              </a>
+              <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#contact" class="btn btn-glass btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+                Contact
+              </a>
             </div>
           </div>
 
-          <div class="rift-gallery-header">
-            <h4>Selected Lab Evidence (Click any capture to enlarge)</h4>
-            <span class="rift-scope-note">Simulation note: Packet Tracer validates logical control flow and ACL rules; it is not live production hardware.</span>
-          </div>
+          <!-- Right Column: Glowing AdeXploit Security Emblem + 5 Connected Workflow Nodes (Matches Reference) -->
+          <div class="hero-emblem-stage" aria-label="Illustrative AdeXploit security engineering workflow composition">
+            <div class="emblem-backdrop-map" aria-hidden="true"></div>
 
-          <div class="evidence-gallery">
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/E01-topology-overview.png', 'E01: Segmented VLAN 10/20/30 Topology (R1 + SW1)')">
-              <img src="assets/riftcircuit/E01-topology-overview.png" alt="RIFTCIRCUIT E01 Packet Tracer topology overview with R1 router and SW1 switch" loading="lazy">
-              <span>E01: VLAN 10/20/30 Topology</span>
-            </button>
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/E04-r1-access-lists.png', 'E04: Router R1 Extended Access-Lists (SECURE-USERS-IN)')">
-              <img src="assets/riftcircuit/E04-r1-access-lists.png" alt="RIFTCIRCUIT E04 Router R1 extended access-list configuration" loading="lazy">
-              <span>E04: R1 Extended ACL Rules</span>
-            </button>
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/E06-admin-ssh-success.png', 'E06: Admin VLAN 30 SSHv2 Access Verified')">
-              <img src="assets/riftcircuit/E06-admin-ssh-success.png" alt="RIFTCIRCUIT E06 Admin SSHv2 login success" loading="lazy">
-              <span>E06: Admin SSHv2 Allowed</span>
-            </button>
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/E07-user-ssh-timeout.png', 'E07: User VLAN 10 SSH to Management Blocked')">
-              <img src="assets/riftcircuit/E07-user-ssh-timeout.png" alt="RIFTCIRCUIT E07 User SSH timeout blocked by ACL" loading="lazy">
-              <span>E07: User SSH Blocked</span>
-            </button>
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/E16-R1-Server-ACL-Deny-Counter.png', 'E16: R1 Server ACL Deny Counters Confirm Blocked Traffic')">
-              <img src="assets/riftcircuit/E16-R1-Server-ACL-Deny-Counter.png" alt="RIFTCIRCUIT E16 Router R1 ACL deny match counters" loading="lazy">
-              <span>E16: R1 ACL Deny Counters</span>
-            </button>
-            <button type="button" class="evidence-thumb" onclick="openImagePreview('assets/riftcircuit/EX2-E04B-tcp-fast-retransmission-frame-252.png', 'EX2-E04B: Exercise 2 Wireshark TCP Fast Retransmission (Frame 252, In Progress)')">
-              <img src="assets/riftcircuit/EX2-E04B-tcp-fast-retransmission-frame-252.png" alt="RIFTCIRCUIT Exercise 2 Wireshark TCP fast retransmission frame 252" loading="lazy">
-              <span>EX2-E04B: Wireshark PCAP (WIP)</span>
-            </button>
-          </div>
+            <svg class="emblem-composition-svg" viewBox="0 0 600 410" role="img" aria-labelledby="emblem-svg-title">
+              <title id="emblem-svg-title">AdeXploit security emblem connected to five engineering workflow nodes: Discover Exposures, Model Attack Paths, Control Choke-Points, Verify Defense, and Document Results</title>
+              <defs>
+                <radialGradient id="shieldCoreGlow" cx="50%" cy="50%" r="55%">
+                  <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+                  <stop offset="60%" stop-color="#0284C7" stop-opacity="0.12"/>
+                  <stop offset="100%" stop-color="#080D18" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="shieldBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#67E8F9"/>
+                  <stop offset="50%" stop-color="#22D3EE"/>
+                  <stop offset="100%" stop-color="#0284C7"/>
+                </linearGradient>
+                <linearGradient id="shieldFillGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                  <stop offset="0%" stop-color="#172A46" stop-opacity="0.92"/>
+                  <stop offset="100%" stop-color="#0B1424" stop-opacity="0.96"/>
+                </linearGradient>
+              </defs>
 
-          <div class="flagship-actions">
-            <button class="btn btn-primary" onclick="openCaseStudy('riftcircuit')">
-              Read RIFTCIRCUIT Setup &amp; Evidence Summary
-            </button>
+              <!-- Ambient Radial Halo -->
+              <circle cx="330" cy="205" r="175" fill="url(#shieldCoreGlow)"/>
+
+              <!-- Subtle Digital Grid & Circuit Trace Lines -->
+              <g stroke="#1E3A5F" stroke-width="1" opacity="0.45">
+                <line x1="40" y1="365" x2="570" y2="365"/>
+                <line x1="90" y1="380" x2="520" y2="380" stroke-dasharray="4 8"/>
+              </g>
+
+              <!-- Outer Animated Radar & Technical Rings -->
+              <circle class="radar-ring-outer" cx="330" cy="205" r="134" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="8 6"/>
+              <circle class="radar-ring-mid" cx="330" cy="205" r="114" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.42" stroke-dasharray="45 18 12 18"/>
+              <circle cx="330" cy="205" r="96" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.25"/>
+
+              <!-- Connector Lines from 5 Workflow Nodes to Central Shield -->
+              <g stroke="#22D3EE" stroke-width="1.8" fill="none" stroke-opacity="0.7">
+                <!-- Left Top: Discover Exposures -->
+                <path class="connector-path" d="M 195 66 L 235 66 L 268 135"/>
+                <!-- Left Mid: Model Attack Paths -->
+                <path class="connector-path" d="M 195 188 L 245 188"/>
+                <!-- Left Bottom: Control Choke-Points -->
+                <path class="connector-path" d="M 195 310 L 235 310 L 268 265"/>
+                <!-- Right Top: Verify Defense -->
+                <path class="connector-path" d="M 392 145 L 425 104 L 448 104"/>
+                <!-- Right Bottom: Document Results -->
+                <path class="connector-path" d="M 392 252 L 425 268 L 448 268"/>
+              </g>
+
+              <!-- Glowing Junction Nodes -->
+              <g fill="#67E8F9">
+                <circle class="pulse-node" cx="268" cy="135" r="3.5"/>
+                <circle class="pulse-node" cx="245" cy="188" r="3.5"/>
+                <circle class="pulse-node" cx="268" cy="265" r="3.5"/>
+                <circle class="pulse-node" cx="392" cy="145" r="3.5"/>
+                <circle class="pulse-node" cx="392" cy="252" r="3.5"/>
+              </g>
+
+              <!-- Central Glowing Shield Emblem -->
+              <g transform="translate(330, 205)">
+                <!-- Outer Shield Silhouette -->
+                <path d="M 0 -86 L 68 -58 L 68 8 C 68 52 38 82 0 98 C -38 82 -68 52 -68 8 L -68 -58 Z"
+                      fill="url(#shieldFillGrad)" stroke="url(#shieldBorderGrad)" stroke-width="3"/>
+                <!-- Inner Shield Trim -->
+                <path d="M 0 -72 L 56 -48 L 56 6 C 56 43 31 69 0 83 C -31 69 -56 43 -56 6 L -56 -48 Z"
+                      fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.5"/>
+                <!-- Glowing Lock Icon Inside Shield -->
+                <g transform="translate(0, -24)">
+                  <rect x="-14" y="-4" width="28" height="22" rx="4" fill="#22D3EE" fill-opacity="0.2" stroke="#67E8F9" stroke-width="2"/>
+                  <path d="M -8 -4 V -11 C -8 -16 -4.5 -20 0 -20 C 4.5 -20 8 -16 8 -11 V -4" fill="none" stroke="#67E8F9" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="0" cy="6" r="2.4" fill="#E2E8F0"/>
+                  <line x1="0" y1="8" x2="0" y2="13" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <!-- AdeXploit Wordmark Inside Shield -->
+                <text x="0" y="30" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700" letter-spacing="0.5">AdeXploit</text>
+                <text x="0" y="47" text-anchor="middle" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4">VERIFY &bull; DEFEND</text>
+              </g>
+
+              <!-- Node 1 (Top Left): Discover Exposures -->
+              <g class="emblem-node-card" transform="translate(16, 34)">
+                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
+                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
+                <circle cx="29" cy="30" r="7" fill="none" stroke="#67E8F9" stroke-width="2"/>
+                <line x1="34" y1="35" x2="40" y2="41" stroke="#67E8F9" stroke-width="2" stroke-linecap="round"/>
+                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Discover</text>
+                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Exposures</text>
+              </g>
+
+              <!-- Node 2 (Mid Left): Model Attack Paths -->
+              <g class="emblem-node-card" transform="translate(16, 156)">
+                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
+                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
+                <circle cx="24" cy="38" r="2.8" fill="#67E8F9"/>
+                <circle cx="31" cy="24" r="2.8" fill="#67E8F9"/>
+                <circle cx="39" cy="36" r="2.8" fill="#67E8F9"/>
+                <path d="M 24 38 L 31 24 L 39 36 Z" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Model</text>
+                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Attack Paths</text>
+              </g>
+
+              <!-- Node 3 (Bottom Left): Control Choke-Points -->
+              <g class="emblem-node-card" transform="translate(16, 278)">
+                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
+                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
+                <path d="M 31 20 L 40 24 V 32 C 40 37 36 41 31 43 C 26 41 22 37 22 32 V 24 Z" fill="none" stroke="#67E8F9" stroke-width="1.8"/>
+                <path d="M 27.5 31.5 L 30 34 L 35 29" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round"/>
+                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Control</text>
+                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Choke-Points</text>
+              </g>
+
+              <!-- Node 4 (Top Right): Verify Defense -->
+              <g class="emblem-node-card" transform="translate(448, 72)">
+                <rect width="142" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
+                <rect x="12" y="13" width="36" height="38" rx="8" fill="#17243A" stroke="#10B981" stroke-width="1.4"/>
+                <path d="M 30 20 L 38 24 V 32 C 38 37 34.5 41 30 43 C 25.5 41 22 37 22 32 V 24 Z" fill="none" stroke="#10B981" stroke-width="1.8"/>
+                <path d="M 26.5 31.5 L 29 34 L 34 29" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round"/>
+                <text x="56" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Verify</text>
+                <text x="56" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Defense</text>
+              </g>
+
+              <!-- Node 5 (Bottom Right): Document Results -->
+              <g class="emblem-node-card" transform="translate(448, 236)">
+                <rect width="142" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
+                <rect x="12" y="13" width="36" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
+                <rect x="23" y="21" width="14" height="20" rx="2" fill="none" stroke="#67E8F9" stroke-width="1.8"/>
+                <line x1="26" y1="27" x2="34" y2="27" stroke="#67E8F9" stroke-width="1.6"/>
+                <line x1="26" y1="32" x2="34" y2="32" stroke="#67E8F9" stroke-width="1.6"/>
+                <line x1="26" y1="37" x2="31" y2="37" stroke="#67E8F9" stroke-width="1.6"/>
+                <text x="56" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Document</text>
+                <text x="56" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Results</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Restored Animated Workstation Terminal Panel (Illustrative Portfolio Interface) -->
+        <div class="hero-terminal-deck reveal-item" aria-label="Illustrative AdeXploit workstation terminal animation">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="t-dot t-dot-red"></span>
+                <span class="t-dot t-dot-amber"></span>
+                <span class="t-dot t-dot-green"></span>
+              </div>
+              <div class="terminal-title">
+                <span class="terminal-icon" aria-hidden="true">&gt;_</span>
+                <span>adexploit@workstation: ~/security-profile</span>
+              </div>
+              <div class="terminal-badges">
+                <span id="terminal-snippet-ticker" class="terminal-snippet-ticker" aria-hidden="true">Analyzing attack surface...</span>
+                <span class="terminal-mode-pill">ILLUSTRATIVE TERMINAL</span>
+              </div>
+            </div>
+
+            <div class="terminal-body">
+              <!-- Screen-reader static summary of illustrative terminal -->
+              <div class="sr-only">
+                Illustrative portfolio terminal profile: whoami: AdeXploit. focus: Defensive Security | Security Engineering. current_status: Building. Testing. Verifying. mission: Identify exposures, Validate findings, Engineer defenses. system_status: Portfolio initialized.
+              </div>
+              <div id="terminal-lines-container" class="terminal-lines-grid" aria-hidden="true"></div>
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Lab Panel 2: FallLine + Workbench Preview -->
-      <div class="lab-pane" id="lab-fallline" role="tabpanel" aria-labelledby="lab-btn-fallline">
-        <div class="flagship-card">
-          <div class="flagship-visual">
-            <div class="visual-badge">Self-Captured VirtualBox Lab Evidence (Metasploitable 3)</div>
-            <img src="assets/fallline-dashboard.jpg" alt="FallLine v3.0.0 Web Dashboard running in Kali Linux verifying Metasploitable 3" class="flagship-img" loading="lazy">
+    <!-- 2. FEATURED PROJECTS SECTION (Matches Reference Layout & 4 Filter Pills) -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-top-bar">
+          <div class="section-title-block">
+            <span class="neon-accent-bar" aria-hidden="true"></span>
+            <div>
+              <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+              <p class="section-subtitle">Real projects. Verified implementations. Honest status.</p>
+            </div>
           </div>
-          <div class="flagship-content">
-            <div class="flagship-badges">
-              <span class="tag tag-cyan">Defensive Security</span>
-              <span class="tag tag-success">87 Pytest Tests Passing</span>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by verified status">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (7)</button>
+            <button type="button" class="filter-btn" data-filter="COMPLETED" role="tab" aria-selected="false">Completed (2)</button>
+            <button type="button" class="filter-btn" data-filter="EXPERIMENTAL" role="tab" aria-selected="false">Experimental (4)</button>
+            <button type="button" class="filter-btn" data-filter="PAUSED" role="tab" aria-selected="false">Paused (1)</button>
+          </div>
+        </div>
+
+        <!-- 7 Verified Cybersecurity Project Cards (Rendered by app.js) -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. COMMAND DECK: TECHNICAL CAPABILITIES, ENGINEERING APPROACH & ABOUT (Reference Lower Deck + Full Detail) -->
+    <section class="section command-deck-section" aria-label="Technical Capabilities, Engineering Approach, and About AdeXploit">
+      <div class="container">
+        <!-- Top Overview Strip Matching the Reference 3-Panel Visual Composition -->
+        <div class="command-deck-overview">
+          <!-- Panel A: Technical Capabilities Icon Matrix -->
+          <div id="capabilities" class="deck-panel capabilities-deck-panel reveal-item" aria-labelledby="capabilities-heading">
+            <div class="deck-panel-header">
+              <span class="neon-accent-bar" aria-hidden="true"></span>
+              <div>
+                <h2 id="capabilities-heading" class="deck-panel-title">Technical Capabilities</h2>
+                <p class="deck-panel-sub">Select any domain below to inspect verified implementation details.</p>
+              </div>
             </div>
-            <h3>FallLine v3.5.0: Attack-Path &amp; Verification Engine</h3>
-            <p>
-              Correlates network services, BloodHound AD exports, and live SPF/DMARC checks into a Python <code>heapq</code> Dijkstra graph (with optional NetworkX support), generates Ansible playbooks alongside experimental Terraform HCL drafts, and verifies fixes with targeted TCP socket re-probes.
-            </p>
-            <div class="flagship-tags">
-              <span class="tag">Python 3.11+</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">Python heapq (Dijkstra)</span>
-              <span class="tag">Ansible &amp; Draft Terraform HCL</span>
-              <span class="tag">SARIF 2.1.0</span>
-            </div>
-            <div class="flagship-actions">
-              <a href="https://github.com/hardex001-tech/FallLine" target="_blank" rel="noopener" class="btn btn-primary">
-                View on GitHub (hardex001-tech/FallLine)
-              </a>
-              <button class="btn btn-secondary" onclick="openCaseStudy('fallline')">
-                Read Technical Case Study
+
+            <div class="cap-icon-strip" role="tablist" aria-label="Technical capability categories">
+              <button type="button" class="cap-tile active" role="tab" aria-selected="true" data-cap="0" onclick="selectCapability(0)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <span class="cap-tile-name">Defensive Security</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="1" onclick="selectCapability(1)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.5-6.5-2.8 2.8m-7.4 7.4-2.8 2.8m0-13 2.8 2.8m7.4 7.4 2.8 2.8"/></svg>
+                </span>
+                <span class="cap-tile-name">Vulnerability Management</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="2" onclick="selectCapability(2)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                <span class="cap-tile-name">Security Engineering</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="3" onclick="selectCapability(3)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-4h14v4M12 8v4"/></svg>
+                </span>
+                <span class="cap-tile-name">Network Security</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="4" onclick="selectCapability(4)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                </span>
+                <span class="cap-tile-name">Cloud &amp; Domain Security</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="5" onclick="selectCapability(5)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>
+                </span>
+                <span class="cap-tile-name">Analysis &amp; AI Auditing</span>
+              </button>
+
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="6" onclick="selectCapability(6)">
+                <span class="cap-tile-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </span>
+                <span class="cap-tile-name">Security Automation</span>
               </button>
             </div>
-          </div>
-        </div>
 
-        <!-- Workbench Preview (Static Illustrative CLI Output) -->
-        <div id="workbench" class="workbench-window" style="margin-top: 2rem;">
-          <div class="workbench-bar">
-            <div class="workbench-dots">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
+            <!-- Active Capability Detail Readout -->
+            <div class="cap-detail-readout" id="cap-detail-readout" aria-live="polite">
+              <div class="cap-readout-head">
+                <span class="cap-readout-tag" id="cap-readout-tag">01 / DEFENSIVE SECURITY</span>
+                <h3 id="cap-readout-title">Defensive Security &amp; Active Deception</h3>
+              </div>
+              <p id="cap-readout-desc">
+                Designing protocol-level filters and active honeytoken traps that block amplification floods and expose automated reconnaissance.
+              </p>
+              <ul class="cap-readout-list" id="cap-readout-list">
+                <li>HTTP byte-range (<code>RFC 7233</code>) amplification inspection and per-IP TCP socket concurrency limiting (<code>S3-Shield</code>)</li>
+                <li>Two-stage <code>.env</code> and <code>.bkp</code> honeytoken minting with self-hosted HTTP callback attribution (<code>Canary-Poison</code>)</li>
+                <li>Linux host firewalling (<code>ufw</code>), <code>systemd</code> daemon disabling, and localhost bind restriction (<code>FallLine</code>)</li>
+              </ul>
             </div>
-            <span class="workbench-title">FallLine CLI Preview: Example Lab Target (192.168.56.103 / Metasploitable 3)</span>
-            <span class="workbench-status">ILLUSTRATIVE OUTPUT</span>
           </div>
 
-          <div class="workbench-tabs" role="tablist">
-            <button class="workbench-tab-btn active" role="tab" id="tab-btn-graph" data-tab="tab-graph" aria-selected="true" aria-controls="tab-graph" onclick="switchWorkbenchTab('tab-graph')">
-              <span>📊</span> Attack Path (Dijkstra TTC)
-            </button>
-            <button class="workbench-tab-btn" role="tab" id="tab-btn-ansible" data-tab="tab-ansible" aria-selected="false" aria-controls="tab-ansible" onclick="switchWorkbenchTab('tab-ansible')">
-              <span>📜</span> IaC Remediation (Ansible)
-            </button>
-            <button class="workbench-tab-btn" role="tab" id="tab-btn-socket" data-tab="tab-socket" aria-selected="false" aria-controls="tab-socket" onclick="switchWorkbenchTab('tab-socket')">
-              <span>🔌</span> Socket Verification Trace
-            </button>
-          </div>
-
-          <div class="workbench-pane active" id="tab-graph" role="tabpanel" aria-labelledby="tab-btn-graph">
-            <div class="workbench-meta">
-              <span>Algorithm: <strong>Dijkstra Shortest Path (heapq)</strong></span>
-              <span>Mode: <strong>Illustrative CLI Preview (Static)</strong></span>
-              <span>Choke Point: <strong>Port 21 (ProFTPD 1.3.5) + Port 3306 (MySQL)</strong></span>
+          <!-- Panel B: Engineering Approach Connected Glowing Workflow -->
+          <div id="approach" class="deck-panel approach-deck-panel reveal-item" aria-labelledby="approach-heading">
+            <div class="deck-panel-header">
+              <span class="neon-accent-bar" aria-hidden="true"></span>
+              <div>
+                <h2 id="approach-heading" class="deck-panel-title">Engineering Approach</h2>
+                <p class="deck-panel-sub">Closed-loop security validation methodology. Hover or select any stage.</p>
+              </div>
             </div>
-            <pre class="workbench-pre"><span class="token-prompt">kali@AdeXploit:~/FallLine$</span> python3 -m fallline.cli scan --scope scope.yaml --target 192.168.56.103
-<span class="token-comment">[*] Illustrative Example Output (Static Preview, Not Live Execution)</span>
-<span class="token-comment">[*] Target: 192.168.56.103 | Lab profile: Metasploitable 3 (ProFTPD 1.3.5, MySQL)</span>
 
-<span class="token-keyword">=== EXAMPLE ATTACK PATH ANALYSIS (EXTERNAL ADVERSARY) ===</span>
-  [1] <span class="token-warning">192.168.56.103:21 (FTP / ProFTPD 1.3.5)</span>
-      └── CVE-2015-3306 (mod_copy) | MITRE: Unmapped
-  [2] <span class="token-warning">192.168.56.103:3306 (MySQL)</span>
-      └── Effort: 45 min | Access: Network-exposed DB | MITRE: T1078 (Valid Accounts)
-  [3] <span class="token-warning">TARGET: Sensitive Data Asset</span>
-      └── Illustrative chain TTC: ~60 min total attacker effort
+            <ol class="workflow-nodes-row" aria-label="Six-step engineering workflow">
+              <li class="wf-node active" tabindex="0" data-step="0" onmouseenter="selectApproachStep(0)" onfocus="selectApproachStep(0)" onclick="selectApproachStep(0)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                </div>
+                <span class="wf-label">Identify</span>
+              </li>
 
-<span class="token-success">[+] CHOKE POINT IDENTIFIED:</span>
-    Remediating Port 21 (FTP) and Port 3306 (MySQL) breaks the modeled chain.</pre>
-          </div>
+              <li class="wf-node" tabindex="0" data-step="1" onmouseenter="selectApproachStep(1)" onfocus="selectApproachStep(1)" onclick="selectApproachStep(1)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3m-3.2-6.8-2.1 2.1M7.3 16.7l-2.1 2.1m0-13.6 2.1 2.1m9.4 9.4 2.1 2.1"/></svg>
+                </div>
+                <span class="wf-label">Investigate</span>
+              </li>
 
-          <div class="workbench-pane" id="tab-ansible" role="tabpanel" aria-labelledby="tab-btn-ansible">
-            <div class="workbench-meta">
-              <span>Generator: <strong>fallline.iac_generator</strong></span>
-              <span>Format: <strong>Ansible YAML Playbook</strong></span>
-              <span>Mode: <strong>Illustrative CLI Preview (Static)</strong></span>
+              <li class="wf-node" tabindex="0" data-step="2" onmouseenter="selectApproachStep(2)" onfocus="selectApproachStep(2)" onclick="selectApproachStep(2)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <span class="wf-label">Validate</span>
+              </li>
+
+              <li class="wf-node" tabindex="0" data-step="3" onmouseenter="selectApproachStep(3)" onfocus="selectApproachStep(3)" onclick="selectApproachStep(3)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <span class="wf-label">Remediate</span>
+              </li>
+
+              <li class="wf-node" tabindex="0" data-step="4" onmouseenter="selectApproachStep(4)" onfocus="selectApproachStep(4)" onclick="selectApproachStep(4)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+                </div>
+                <span class="wf-label">Verify</span>
+              </li>
+
+              <li class="wf-node" tabindex="0" data-step="5" onmouseenter="selectApproachStep(5)" onfocus="selectApproachStep(5)" onclick="selectApproachStep(5)">
+                <div class="wf-circle">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                </div>
+                <span class="wf-label">Document</span>
+              </li>
+            </ol>
+
+            <div class="wf-detail-box" id="wf-detail-box" aria-live="polite">
+              <div class="wf-detail-top">
+                <span class="wf-step-tag" id="wf-step-tag">STAGE 01 / IDENTIFY</span>
+                <span class="wf-snippet-cue" id="wf-snippet-cue">Mapping exposure paths...</span>
+              </div>
+              <h3 id="wf-step-title">Identify Authorized Attack Surface</h3>
+              <p id="wf-step-desc">
+                Enumerate listening TCP services, DNS SPF/DMARC records, web configuration exposures, and trust boundaries within an explicitly authorized scope (<code>scope.yaml</code> or isolated lab network).
+              </p>
             </div>
-            <pre class="workbench-pre"><span class="token-prompt">kali@AdeXploit:~/FallLine$</span> python3 -m fallline.cli export-iac --format ansible
-<span class="token-comment">---
-# FallLine Automated Remediation Playbook (Example Output)
-# Purpose: Neutralize attack-path choke points for SecOps review</span>
-
-- <span class="token-keyword">name</span>: <span class="token-string">Remediate FallLine Attack-Path Choke Points</span>
-  <span class="token-keyword">hosts</span>: all
-  <span class="token-keyword">become</span>: true
-  <span class="token-keyword">tasks</span>:
-    - <span class="token-keyword">name</span>: <span class="token-string">Neutralize FTP Daemon (ProFTPD)</span>
-      <span class="token-keyword">ansible.builtin.systemd</span>:
-        name: proftpd
-        state: stopped
-        enabled: false
-      ignore_errors: true
-
-    - <span class="token-keyword">name</span>: <span class="token-string">Block Inbound Port 21 (FTP)</span>
-      <span class="token-keyword">community.general.ufw</span>:
-        rule: deny
-        port: '21'
-        proto: tcp</pre>
           </div>
 
-          <div class="workbench-pane" id="tab-socket" role="tabpanel" aria-labelledby="tab-btn-socket">
-            <div class="workbench-meta">
-              <span>Probe: <strong>Targeted TCP Socket Handshake</strong></span>
-              <span>Target: <strong>192.168.56.103:21</strong></span>
-              <span>Mode: <strong>Illustrative CLI Preview (Static)</strong></span>
+          <!-- Panel C: About AdeXploit Card (Matches Reference Bottom-Right Panel) -->
+          <div id="about" class="deck-panel about-deck-panel reveal-item" aria-labelledby="about-heading">
+            <div class="deck-panel-header">
+              <span class="neon-accent-bar" aria-hidden="true"></span>
+              <h2 id="about-heading" class="deck-panel-title">About AdeXploit</h2>
             </div>
-            <pre class="workbench-pre"><span class="token-prompt">kali@AdeXploit:~/FallLine$</span> python3 -m fallline.cli verify --scope scope.yaml --key &lt;finding-key&gt;
-<span class="token-comment">[*] Illustrative Example Output (Matches Captured Lab Screenshot for Port 21)</span>
-[*] Re-probing 192.168.56.103:21 (TCP)...
-[+] Socket connect attempt timeout: 3.0s
-[-] ConnectionRefusedError: [Errno 111] Connection refused (TCP RST received from host)
 
-<span class="token-comment">[*] Evaluating state against verification criteria:</span>
-    - Previous State: OPEN (ProFTPD 1.3.5 on port 21/tcp)
-    - Re-Probe State: port 21/tcp closed (reset)
-    - Vulnerability Status: <span class="token-success">FIXED_VERIFIED</span>
+            <div class="about-reference-layout">
+              <div class="about-avatar-ring">
+                <img
+                  src="assets/profile-real.jpg"
+                  alt="Portrait of Abdulrazaq Adeyemi"
+                  class="about-avatar-img"
+                  width="116"
+                  height="116"
+                  loading="lazy"
+                >
+              </div>
 
-<span class="token-success">[+] VERIFICATION COMPLETE:</span> Finding marked FIXED_VERIFIED in data/fallline.db.</pre>
+              <div class="about-copy-col">
+                <h3 class="about-owner-name">Abdulrazaq Adeyemi</h3>
+                <p class="about-owner-role">Cybersecurity Practitioner &amp; Security Builder</p>
+                <p class="about-owner-bio">
+                  Focused on building defensive security software, modeling multi-vector vulnerability chains, testing protocol-level controls, and documenting reproducible security research under the <strong>AdeXploit</strong> identity.
+                </p>
+                <div class="about-action-row">
+                  <button type="button" class="btn btn-sm btn-glass-cyan" onclick="openAboutDrawer(this)">
+                    Learn More &rarr;
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-quick-facts">
+              <div class="fact-chip">
+                <span class="fact-key">Stack</span>
+                <span class="fact-val">Python 3.11+, FastAPI, SQLite, Linux, Wireshark</span>
+              </div>
+              <div class="fact-chip">
+                <span class="fact-key">Evidence Standard</span>
+                <span class="fact-val">Source-Verified Code, Pytest Suites &amp; Lab Captures</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full All-7 Capabilities Reference Grid (Always Accessible Without Clicking) -->
+        <div class="capabilities-all-grid" aria-label="Complete technical capabilities summary">
+          <article class="cap-summary-card reveal-item">
+            <h3><span>01</span> Defensive Security</h3>
+            <p>HTTP byte-range (<code>RFC 7233</code>) flood inspection, per-IP TCP concurrency caps (<code>S3-Shield</code>), two-stage <code>.env</code>/<code>.bkp</code> honeytokens (<code>Canary-Poison</code>), and Linux UFW / <code>systemd</code> hardening.</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>02</span> Vulnerability Management</h3>
+            <p>Python <code>heapq</code> Dijkstra attack-path modeling (optional NetworkX container), CISA KEV &amp; FIRST EPSS scoring (<code>FallLine</code>), and 5&times;5 qualitative risk matrices (<code>Sentinel-X</code>).</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>03</span> Security Engineering</h3>
+            <p>Modular Python CLIs and FastAPI / SQLAlchemy services with JWT auth, RBAC, SSRF input guards, append-only audit logs, and SARIF 2.1.0 / HTML / PDF / CSV exporters.</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>04</span> Network Security</h3>
+            <p>Multi-threaded TCP socket scanning, TLS certificate expiry checks (<code>NetGuard</code>), targeted TCP re-probe verification (<code>FallLine</code>), and 802.1Q VLAN / Extended ACL / SSHv2 simulation (<code>RIFTCIRCUIT</code>).</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>05</span> Cloud &amp; Domain Security</h3>
+            <p>Live DNS SPF (<code>RFC 7208</code>) and DMARC (<code>RFC 7489</code>) spoofing checks, read-only AWS Security Group / S3 / IAM MFA checks, and exposed <code>.env</code> / <code>.git</code> auditing.</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>06</span> Analysis &amp; AI Auditing</h3>
+            <p>Wireshark PCAP inspection (HTTP, DNS CNAME chains, TCP Fast Retransmission), BloodHound AD &amp; OWASP ZAP/Burp ingestion, and red-team prompt-injection evaluation (<code>ArmorLLM</code>).</p>
+          </article>
+          <article class="cap-summary-card reveal-item">
+            <h3><span>07</span> Security Automation</h3>
+            <p>Automated Ansible remediation playbook generation, experimental Terraform HCL rule drafting for review, and automated <code>pytest</code> suites (<code>87</code> tests in <code>FallLine</code>, <code>10</code> in <code>Sentinel-X</code>, <code>3</code> in <code>NetGuard</code>).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT SECTION -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card-neon reveal-item">
+          <div class="contact-header-row">
+            <div>
+              <span class="section-eyebrow">Verified Channels</span>
+              <h2 id="contact-heading" class="section-title">Connect with AdeXploit</h2>
+              <p class="section-subtitle">
+                Available for remote defensive security engineering, vulnerability management, SOC analysis, and technical collaboration.
+              </p>
+            </div>
+            <div class="contact-status-chip">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Open to Remote Security Roles</span>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-box">
+              <span class="contact-label">Direct Email</span>
+              <a href="#" id="contact-email-link" class="contact-value">Click to reveal email</a>
+              <div class="contact-box-actions">
+                <button type="button" class="btn btn-sm btn-glass-cyan" id="copy-email-btn" onclick="copyContactEmail()">
+                  Copy Email Address
+                </button>
+                <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-box">
+              <span class="contact-label">GitHub Profile</span>
+              <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="contact-value">
+                github.com/hardex001-tech
+              </a>
+              <span class="contact-note">Source repositories, commit history, and automated test suites</span>
+            </div>
+
+            <div class="contact-box">
+              <span class="contact-label">Public Security Repositories</span>
+              <ul class="contact-repo-list">
+                <li><a href="https://github.com/hardex001-tech/FallLine" target="_blank" rel="noopener noreferrer">FallLine (v3.5.0)</a></li>
+                <li><a href="https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab" target="_blank" rel="noopener noreferrer">S3-Shield-Protocol-Defense-Lab</a></li>
+                <li><a href="https://github.com/hardex001-tech/Canary-Poison-Deception-Trap" target="_blank" rel="noopener noreferrer">Canary-Poison-Deception-Trap</a></li>
+                <li><a href="https://github.com/hardex001-tech/netguard-scanner" target="_blank" rel="noopener noreferrer">netguard-scanner</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- 4. Compact Projects Grid -->
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="section-tag">All Work</div>
-      <h2 class="section-title">Projects &amp; Security Labs</h2>
-      <p class="section-desc">
-        Click any project's <strong>Case Study</strong> button for architecture details, technical limitations, and evidence.
-      </p>
+  <!-- Reference Bottom Command Bar Footer -->
+  <footer class="footer-command-bar">
+    <div class="container footer-bar-inner">
+      <div class="footer-bar-left">
+        <span class="footer-bar-item">
+          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          <strong>Let&rsquo;s Connect</strong>
+          <a href="mailto:hardexmarley340@gmail.com" id="footer-email-link">hardexmarley340@gmail.com</a>
+        </span>
 
-      <!-- Category Filter Tabs -->
-      <div class="filter-tabs">
-        <button class="filter-btn active" data-filter="all">All Systems (10)</button>
-        <button class="filter-btn" data-filter="network">Network &amp; Packet Labs (1)</button>
-        <button class="filter-btn" data-filter="cyber">Attack &amp; Defense (4)</button>
-        <button class="filter-btn" data-filter="ai">AI Security &amp; Intel (2)</button>
-        <button class="filter-btn" data-filter="saas">Production SaaS &amp; Automation (3)</button>
+        <span class="footer-divider" aria-hidden="true">|</span>
+
+        <span class="footer-bar-item">
+          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer">github.com/hardex001-tech</a>
+        </span>
+
+        <span class="footer-divider" aria-hidden="true">|</span>
+
+        <span class="footer-bar-item">
+          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span>Secure. Analyze. Defend.</span>
+        </span>
       </div>
 
-      <!-- Project Cards Grid -->
-      <div class="projects-grid" id="projects-grid">
-        <!-- Rendered dynamically by app.js -->
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Skills & Contact -->
-  <section id="competencies" class="section">
-    <div class="container">
-      <div class="section-tag">Skills &amp; Lab Tools</div>
-      <h2 class="section-title">Technical Skills &amp; Contact</h2>
-
-      <div class="competencies-grid">
-        <div class="competency-card">
-          <div class="competency-icon">🌐</div>
-          <h3>Network &amp; Packet Analysis</h3>
-          <ul class="competency-list">
-            <li><strong>Cisco Switching &amp; Routing:</strong> 802.1Q VLANs, Router-on-a-Stick, Extended ACLs, SSHv2</li>
-            <li><strong>Traffic Inspection:</strong> Wireshark PCAP analysis (HTTP, DNS, TCP retransmissions)</li>
-            <li><strong>Recon &amp; Scanning:</strong> Nmap, Naabu, HTTPX, Nuclei exposure checks</li>
-          </ul>
-        </div>
-
-        <div class="competency-card">
-          <div class="competency-icon">🛡️</div>
-          <h3>Defensive Engineering</h3>
-          <ul class="competency-list">
-            <li><strong>Attack-Path Modeling:</strong> Python heapq Dijkstra engine (optional NetworkX)</li>
-            <li><strong>Wire Verification:</strong> Targeted TCP socket re-probing and state tracking</li>
-            <li><strong>Host &amp; IaC Hardening:</strong> Linux UFW, systemd, Ansible playbooks, draft Terraform HCL</li>
-          </ul>
-        </div>
-
-        <div class="competency-card">
-          <div class="competency-icon">☁️</div>
-          <h3>Software &amp; Lab Stack</h3>
-          <ul class="competency-list">
-            <li><strong>Backend &amp; Data:</strong> Python 3.11+, FastAPI, Pydantic, SQLite, pytest</li>
-            <li><strong>Standards:</strong> MITRE ATT&amp;CK mapping, SARIF 2.1.0, CISA KEV / EPSS</li>
-            <li><strong>Environments:</strong> Cisco Packet Tracer, Kali Linux, VirtualBox, Metasploitable 3</li>
-          </ul>
-        </div>
-      </div>
-
-      <div id="contact" class="contact-card contact-compact">
-        <div class="contact-owner-strip">
-          <img src="assets/profile-real.jpg" alt="Abdulrazaq Adeyemi" class="contact-avatar" width="56" height="56">
-          <div>
-            <h3>Abdulrazaq Adeyemi</h3>
-            <p class="text-muted">Open to remote Security Operations, Vulnerability Management, Network Security, and Junior Security Engineering roles.</p>
-          </div>
-        </div>
-        <div class="contact-methods">
-          <div class="contact-item">
-            <span class="contact-label">GitHub</span>
-            <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener" class="contact-val">
-              github.com/hardex001-tech
-            </a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-label">Flagship Engine</span>
-            <a href="https://github.com/hardex001-tech/FallLine" target="_blank" rel="noopener" class="contact-val">
-              github.com/hardex001-tech/FallLine
-            </a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-label">Direct Email</span>
-            <a href="#" id="contact-email-link" class="contact-val">
-              Click to reveal email
-            </a>
-            <button class="btn btn-secondary btn-sm" id="copy-email-btn" onclick="copyContactEmail()" style="margin-top: 0.5rem;">
-              Copy Contact Email
-            </button>
-            <span id="copy-feedback" class="copy-feedback"></span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-container">
-      <p>&copy; 2026 Abdulrazaq Adeyemi (<span class="brand-wordmark" style="font-size:0.95rem;">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.88em" height="0.88em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="var(--accent-cyan)"/></svg></span>ploit</span>).</p>
-      <div class="footer-links">
-        <a href="#labs">Featured Labs</a>
-        <a href="#projects">Projects</a>
-        <a href="#competencies">Skills</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener">GitHub</a>
+      <div class="footer-bar-right">
+        <span class="brand-wordmark" style="font-size:0.94rem;">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.88em" height="0.88em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="#22D3EE"/></svg></span>ploit</span>
+        <span class="footer-theme-tag">&middot; Midnight Defense</span>
       </div>
     </div>
   </footer>
 
-  <!-- Project Case Study & Evidence Lightbox Modal -->
-  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="closeModal(event)">
+  <!-- 11-Section Case Study & Evidence Lightbox Modal -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" onclick="closeModal(event)">
     <div class="modal-container" id="modal-container" onclick="event.stopPropagation()">
       <div class="modal-header">
-        <h3 id="modal-title">Project Case Study</h3>
-        <button class="modal-close" aria-label="Close dialog" onclick="closeModal()">&times;</button>
+        <div class="modal-title-wrap">
+          <span class="modal-eyebrow" id="modal-eyebrow">TECHNICAL CASE STUDY</span>
+          <h2 id="modal-title">Project Case Study</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close dialog" onclick="closeModal()">&times;</button>
       </div>
       <div class="modal-body" id="modal-body"></div>
     </div>
