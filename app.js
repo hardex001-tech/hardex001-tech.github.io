@@ -1,11 +1,40 @@
 "use strict";
 
 /* ==========================================================================
-   AdeXploit | Visual Identity & Verified Project Engine
+   AdeXploit | Visual Identity & Verified Project Engine (Hardened Build)
    Owner: Abdulrazaq Adeyemi
    ========================================================================== */
 
-const DIAGRAM_SVGS = {
+function deepFreeze(obj) {
+  if (obj && typeof obj === "object" && !Object.isFrozen(obj)) {
+    Object.freeze(obj);
+    Object.getOwnPropertyNames(obj).forEach((prop) => {
+      deepFreeze(obj[prop]);
+    });
+  }
+  return obj;
+}
+
+function escapeHTML(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function isSafeRepoUrl(url) {
+  return typeof url === "string" && /^https:\/\/github\.com\/hardex001-tech\/[A-Za-z0-9_.-]+$/.test(url);
+}
+
+function isSafeAssetPath(path) {
+  return typeof path === "string" && /^assets\/[A-Za-z0-9_./-]+$/.test(path) && !path.includes("..");
+}
+
+const ALLOWED_FILTERS = Object.freeze(new Set(["ALL", "COMPLETED", "EXPERIMENTAL", "PAUSED"]));
+
+const DIAGRAM_SVGS = deepFreeze({
   netguard: `
     <svg class="project-diagram-svg" viewBox="0 0 420 200" role="img" aria-label="NetGuard Domain and Port Auditor architecture">
       <defs>
@@ -115,17 +144,17 @@ const DIAGRAM_SVGS = {
       <text x="347" y="112" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="9.5">Prompt Guard</text>
     </svg>
   `
-};
+});
 
 /* ==========================================================================
    1. RESTORED HERO TYPEWRITER ANIMATION
    ========================================================================== */
-const HERO_ROLES = [
+const HERO_ROLES = deepFreeze([
   "Cybersecurity Researcher",
   "Security Engineer",
   "Defensive Security Enthusiast",
   "Independent Security Builder"
-];
+]);
 
 function initHeroRoleTypewriter() {
   const el = document.getElementById("hero-role-typewriter");
@@ -685,43 +714,56 @@ const PROJECTS = [
     }
   }
 ];
+deepFreeze(PROJECTS);
 
 /* ==========================================================================
    4. RENDER FEATURED PROJECT CARDS & STATUS FILTERS
    ========================================================================== */
 function getStatusBadgeHTML(status, label) {
+  const safeLabel = escapeHTML(label);
   if (status === "COMPLETED") {
-    return `<span class="status-badge status-completed" title="Verified Status: Completed"><span aria-hidden="true">&#10003;</span> ${label}</span>`;
+    return `<span class="status-badge status-completed" title="Verified Status: Completed"><span aria-hidden="true">&#10003;</span> ${safeLabel}</span>`;
   }
   if (status === "EXPERIMENTAL") {
-    return `<span class="status-badge status-experimental" title="Verified Status: Experimental"><span aria-hidden="true">&#9879;</span> ${label}</span>`;
+    return `<span class="status-badge status-experimental" title="Verified Status: Experimental"><span aria-hidden="true">&#9879;</span> ${safeLabel}</span>`;
   }
-  return `<span class="status-badge status-paused" title="Verified Status: Paused"><span aria-hidden="true">&#10074;&#10074;</span> ${label}</span>`;
+  return `<span class="status-badge status-paused" title="Verified Status: Paused"><span aria-hidden="true">&#10074;&#10074;</span> ${safeLabel}</span>`;
 }
 
 function renderProjects(filterStatus = "ALL") {
   const grid = document.getElementById("projects-grid");
   if (!grid) return;
 
+  const safeFilter = ALLOWED_FILTERS.has(filterStatus) ? filterStatus : "ALL";
   const filtered =
-    filterStatus === "ALL"
+    safeFilter === "ALL"
       ? PROJECTS
-      : PROJECTS.filter((p) => p.status === filterStatus);
+      : PROJECTS.filter((p) => p.status === safeFilter);
 
   grid.innerHTML = filtered
     .map((proj) => {
+      const safeId = escapeHTML(proj.id);
+      const safeTitle = escapeHTML(proj.title);
+      const safeSummary = escapeHTML(proj.summary);
+      const safeAlt = escapeHTML(proj.imageAlt || "");
+      const safeImg = isSafeAssetPath(proj.image) ? escapeHTML(proj.image) : "";
+      const diagramSvg =
+        proj.diagramKey && Object.prototype.hasOwnProperty.call(DIAGRAM_SVGS, proj.diagramKey)
+          ? DIAGRAM_SVGS[proj.diagramKey]
+          : "";
+
       const visualContent =
-        proj.visualType === "screenshot"
+        proj.visualType === "screenshot" && safeImg
           ? `
           <button
             type="button"
             class="project-screenshot-btn"
-            data-preview-project="${proj.id}"
-            aria-label="Open case study for ${proj.title}"
+            data-preview-project="${safeId}"
+            aria-label="Open case study for ${safeTitle}"
           >
             <img
-              src="${proj.image}"
-              alt="${proj.imageAlt}"
+              src="${safeImg}"
+              alt="${safeAlt}"
               class="project-screenshot"
               loading="lazy"
             >
@@ -731,23 +773,23 @@ function renderProjects(filterStatus = "ALL") {
           <button
             type="button"
             class="project-diagram-wrap"
-            data-open-case="${proj.id}"
-            aria-label="Open case study for ${proj.title}"
+            data-open-case="${safeId}"
+            aria-label="Open case study for ${safeTitle}"
           >
-            ${DIAGRAM_SVGS[proj.diagramKey] || ""}
+            ${diagramSvg}
           </button>
         `;
 
-      const repoAction = proj.repoUrl
+      const repoAction = isSafeRepoUrl(proj.repoUrl)
         ? `
           <a
-            href="${proj.repoUrl}"
+            href="${escapeHTML(proj.repoUrl)}"
             target="_blank"
             rel="noopener noreferrer"
             class="project-repo-link"
-            aria-label="Open GitHub repository for ${proj.title}"
+            aria-label="Open GitHub repository for ${safeTitle}"
           >
-            <span>${proj.repoLabel}</span>
+            <span>${escapeHTML(proj.repoLabel)}</span>
           </a>
         `
         : "";
@@ -761,18 +803,18 @@ function renderProjects(filterStatus = "ALL") {
           <div class="project-body">
             <div>
               <div class="project-title-row">
-                <h3 class="project-title" title="${proj.title}">${proj.title}</h3>
+                <h3 class="project-title" title="${safeTitle}">${safeTitle}</h3>
                 ${getStatusBadgeHTML(proj.status, proj.statusLabel)}
               </div>
-              <p class="project-summary">${proj.summary}</p>
+              <p class="project-summary">${safeSummary}</p>
             </div>
 
             <div class="project-actions">
               <button
                 type="button"
                 class="btn-view-details"
-                data-open-case="${proj.id}"
-                aria-label="View full 11-section case study for ${proj.title}"
+                data-open-case="${safeId}"
+                aria-label="View full 11-section case study for ${safeTitle}"
               >
                 <span>View Details</span>
                 <span aria-hidden="true">&rarr;</span>
@@ -790,7 +832,8 @@ function initProjectFilters() {
   const buttons = document.querySelectorAll(".filter-pill");
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.getAttribute("data-filter") || "ALL";
+      const rawFilter = btn.getAttribute("data-filter") || "ALL";
+      const filter = ALLOWED_FILTERS.has(rawFilter) ? rawFilter : "ALL";
       buttons.forEach((b) => {
         const active = b === btn;
         b.classList.toggle("active", active);
@@ -804,7 +847,7 @@ function initProjectFilters() {
 /* ==========================================================================
    5. TECHNICAL CAPABILITIES INTERACTIVE PANEL (7 Domains)
    ========================================================================== */
-const CAPABILITIES_DATA = {
+const CAPABILITIES_DATA = deepFreeze({
   defensive: {
     title: "Protocol & Deception Defense",
     tag: "S3-Shield \u2022 Canary-Poison \u2022 FallLine",
@@ -847,11 +890,11 @@ const CAPABILITIES_DATA = {
     summary:
       "Automated Ansible YAML playbook generation, experimental draft Terraform HCL rules for review, and deterministic pytest suites (87 in FallLine, 10 in Sentinel-X, 3 in NetGuard)."
   }
-};
+});
 
 function selectCapability(key) {
+  if (!key || !Object.prototype.hasOwnProperty.call(CAPABILITIES_DATA, key)) return;
   const data = CAPABILITIES_DATA[key];
-  if (!data) return;
 
   document.querySelectorAll(".cap-tile").forEach((tile) => {
     const active = tile.getAttribute("data-cap") === key;
@@ -879,7 +922,7 @@ function initCapabilitiesDeck() {
 /* ==========================================================================
    6. ENGINEERING APPROACH INTERACTIVE WORKFLOW (6 Connected Stages)
    ========================================================================== */
-const APPROACH_STEPS = [
+const APPROACH_STEPS = deepFreeze([
   {
     title: "01. Identify Exposures Across Attack Surfaces",
     desc: "Enumerate network services, DNS SPF/DMARC policies, TLS certificates, web endpoints, and prompt surfaces inside authorized target scopes."
@@ -904,14 +947,14 @@ const APPROACH_STEPS = [
     title: "06. Document Evidence & Known Limitations",
     desc: "Export reproducible SARIF 2.1.0, JSON, or technical lab reports that clearly separate verified capabilities from experimental or paused components."
   }
-];
+]);
 
 let approachInterval = null;
 let currentApproachIdx = 0;
 
 function selectApproachStep(idx, stopAuto = false) {
+  if (!Number.isInteger(idx) || idx < 0 || idx >= APPROACH_STEPS.length) return;
   const step = APPROACH_STEPS[idx];
-  if (!step) return;
   currentApproachIdx = idx;
 
   if (stopAuto && approachInterval) {
@@ -954,6 +997,7 @@ function initApproachCycle() {
 let lastFocusedElement = null;
 
 function openCaseStudy(projectId) {
+  if (typeof projectId !== "string") return;
   const proj = PROJECTS.find((p) => p.id === projectId);
   if (!proj) return;
 
@@ -974,11 +1018,12 @@ function openCaseStudy(projectId) {
       ? `
         <div class="cs-evidence-gallery">
           ${cs.evidenceGallery
+            .filter((img) => isSafeAssetPath(img.src))
             .map(
               (img) => `
               <figure class="cs-evidence-figure">
-                <img src="${img.src}" alt="${img.caption}" class="cs-evidence-img" loading="lazy">
-                <figcaption class="cs-evidence-caption">${img.caption}</figcaption>
+                <img src="${escapeHTML(img.src)}" alt="${escapeHTML(img.caption)}" class="cs-evidence-img" loading="lazy">
+                <figcaption class="cs-evidence-caption">${escapeHTML(img.caption)}</figcaption>
               </figure>
             `
             )
@@ -987,73 +1032,73 @@ function openCaseStudy(projectId) {
       `
       : "";
 
-  const repoSectionHTML = cs.repository
-    ? `<a href="${cs.repository}" target="_blank" rel="noopener noreferrer" class="btn btn-primary-neon">${cs.repository} &nearr;</a>`
+  const repoSectionHTML = isSafeRepoUrl(cs.repository)
+    ? `<a href="${escapeHTML(cs.repository)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary-neon">${escapeHTML(cs.repository)} &nearr;</a>`
     : `<p class="cs-text">Local repository / lab workspace on disk (not yet published as a standalone public repository under <code>github.com/hardex001-tech</code>).</p>`;
 
   bodyEl.innerHTML = `
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+    <div class="cs-status-bar">
       ${getStatusBadgeHTML(proj.status, proj.statusLabel)}
     </div>
 
     <div class="case-study-grid">
       <div class="cs-section cs-full">
         <h3 class="cs-heading">1. Overview</h3>
-        <p class="cs-text">${cs.overview}</p>
+        <p class="cs-text">${escapeHTML(cs.overview)}</p>
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">2. Problem</h3>
-        <p class="cs-text">${cs.problem}</p>
+        <p class="cs-text">${escapeHTML(cs.problem)}</p>
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">3. Objectives</h3>
         <ul class="cs-list">
-          ${cs.objectives.map((item) => `<li>${item}</li>`).join("")}
+          ${cs.objectives.map((item) => `<li>${escapeHTML(item)}</li>`).join("")}
         </ul>
       </div>
 
       <div class="cs-section cs-full">
         <h3 class="cs-heading">4. Architecture</h3>
-        <p class="cs-text">${cs.architecture}</p>
+        <p class="cs-text">${escapeHTML(cs.architecture)}</p>
       </div>
 
       <div class="cs-section cs-full">
         <h3 class="cs-heading">5. Implementation (Personally Engineered)</h3>
         <ul class="cs-list">
-          ${cs.implementation.map((item) => `<li>${item}</li>`).join("")}
+          ${cs.implementation.map((item) => `<li>${escapeHTML(item)}</li>`).join("")}
         </ul>
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">6. Technologies</h3>
         <ul class="cs-list">
-          ${cs.technologies.map((t) => `<li>${t}</li>`).join("")}
+          ${cs.technologies.map((t) => `<li>${escapeHTML(t)}</li>`).join("")}
         </ul>
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">8. Testing and Validation</h3>
-        <p class="cs-text">${cs.testing}</p>
+        <p class="cs-text">${escapeHTML(cs.testing)}</p>
       </div>
 
       <div class="cs-section cs-full">
         <h3 class="cs-heading">7. Evidence</h3>
-        <p class="cs-text">${cs.evidenceNote}</p>
+        <p class="cs-text">${escapeHTML(cs.evidenceNote)}</p>
         ${galleryHTML}
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">9. Limitations</h3>
         <ul class="cs-list">
-          ${cs.limitations.map((item) => `<li>${item}</li>`).join("")}
+          ${cs.limitations.map((item) => `<li>${escapeHTML(item)}</li>`).join("")}
         </ul>
       </div>
 
       <div class="cs-section">
         <h3 class="cs-heading">10. Lessons Learned</h3>
-        <p class="cs-text">${cs.lessons}</p>
+        <p class="cs-text">${escapeHTML(cs.lessons)}</p>
       </div>
 
       <div class="cs-section cs-full">
