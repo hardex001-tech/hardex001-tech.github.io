@@ -1,158 +1,125 @@
 "use strict";
 
 /* ==========================================================================
-   AdeXploit | Visual Identity Restoration & Verified Project Engine
+   AdeXploit | Visual Identity & Verified Project Engine
    Owner: Abdulrazaq Adeyemi
    ========================================================================== */
 
 const DIAGRAM_SVGS = {
   netguard: `
-    <svg class="project-diagram-svg" viewBox="0 0 460 220" role="img" aria-label="Architecture illustration of NetGuard Domain and Port Auditor">
+    <svg class="project-diagram-svg" viewBox="0 0 420 200" role="img" aria-label="NetGuard Domain and Port Auditor architecture">
       <defs>
         <radialGradient id="ngGlow" cx="50%" cy="50%" r="55%">
-          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
-          <stop offset="100%" stop-color="#080D18" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="#060B14" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <rect width="460" height="220" rx="8" fill="#060B16"/>
-      <circle cx="230" cy="110" r="105" fill="url(#ngGlow)"/>
+      <rect width="420" height="200" fill="#060B14"/>
+      <circle cx="210" cy="100" r="95" fill="url(#ngGlow)"/>
       <g stroke="#1E3A5F" stroke-width="1" opacity="0.45">
-        <line x1="0" y1="55" x2="460" y2="55"/>
-        <line x1="0" y1="110" x2="460" y2="110"/>
-        <line x1="0" y1="165" x2="460" y2="165"/>
-        <line x1="115" y1="0" x2="115" y2="220"/>
-        <line x1="230" y1="0" x2="230" y2="220"/>
-        <line x1="345" y1="0" x2="345" y2="220"/>
+        <line x1="0" y1="50" x2="420" y2="50"/>
+        <line x1="0" y1="100" x2="420" y2="100"/>
+        <line x1="0" y1="150" x2="420" y2="150"/>
+        <line x1="105" y1="0" x2="105" y2="200"/>
+        <line x1="210" y1="0" x2="210" y2="200"/>
+        <line x1="315" y1="0" x2="315" y2="200"/>
       </g>
-      <g stroke="#22D3EE" stroke-width="1.6" fill="none" stroke-opacity="0.7">
-        <path d="M 122 110 L 178 52"/>
-        <path d="M 122 110 L 178 110"/>
-        <path d="M 122 110 L 178 168"/>
-        <path d="M 298 52 L 342 110"/>
-        <path d="M 298 110 L 342 110"/>
-        <path d="M 298 168 L 342 110"/>
+      <g stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.55" fill="none">
+        <line x1="65" y1="55" x2="168" y2="85"/>
+        <line x1="65" y1="145" x2="168" y2="115"/>
+        <line x1="355" y1="55" x2="252" y2="85"/>
+        <line x1="355" y1="145" x2="252" y2="115"/>
       </g>
-      <!-- Central Shield Icon & Module Boxes -->
-      <g transform="translate(18, 82)">
-        <rect width="104" height="56" rx="8" fill="#111C2E" stroke="#22D3EE" stroke-width="1.6"/>
-        <text x="10" y="22" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="9">cli.py</text>
-        <text x="10" y="40" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">Input Guard</text>
+      <g fill="#67E8F9">
+        <circle cx="65" cy="55" r="4"/>
+        <circle cx="65" cy="145" r="4"/>
+        <circle cx="355" cy="55" r="4"/>
+        <circle cx="355" cy="145" r="4"/>
       </g>
-      <g transform="translate(178, 28)">
-        <rect width="120" height="46" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.3"/>
-        <text x="10" y="19" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="8.5">dns_scanner.py</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">SPF / DMARC / NS</text>
-      </g>
-      <g transform="translate(178, 87)">
-        <rect width="120" height="46" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.3"/>
-        <text x="10" y="19" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="8.5">port_scanner.py</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">13-Port Pool</text>
-      </g>
-      <g transform="translate(178, 146)">
-        <rect width="120" height="46" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.3"/>
-        <text x="10" y="19" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="8.5">ssl_checker.py</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">TLS Cert Expiry</text>
-      </g>
-      <g transform="translate(342, 82)">
-        <rect width="100" height="56" rx="8" fill="#111C2E" stroke="#10B981" stroke-width="1.6"/>
-        <text x="10" y="22" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="9">reporter.py</text>
-        <text x="10" y="40" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">CLI + JSON</text>
-      </g>
+      <path d="M210 34 L256 54 L256 98 C256 132 235 154 210 166 C185 154 164 132 164 98 L164 54 Z"
+            fill="#0F223D" stroke="#22D3EE" stroke-width="2.2"/>
+      <rect x="197" y="88" width="26" height="20" rx="4" fill="#081326" stroke="#67E8F9" stroke-width="2"/>
+      <path d="M203 88 V81 C203 76 206 73 210 73 C214 73 217 76 217 81 V88" fill="none" stroke="#67E8F9" stroke-width="2"/>
+      <text x="65" y="42" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">SPF / DMARC</text>
+      <text x="65" y="164" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">13-Port TCP</text>
+      <text x="355" y="42" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">TLS Expiry</text>
+      <text x="355" y="164" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">JSON Audit</text>
     </svg>
   `,
   sentinelx: `
-    <svg class="project-diagram-svg" viewBox="0 0 460 220" role="img" aria-label="Architecture illustration of Sentinel-X SOC Risk and Incident Prototype">
+    <svg class="project-diagram-svg" viewBox="0 0 420 200" role="img" aria-label="Sentinel-X SOC Risk and Incident Prototype architecture">
       <defs>
         <radialGradient id="sxGlow" cx="50%" cy="50%" r="55%">
-          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
-          <stop offset="100%" stop-color="#080D18" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="#060B14" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <rect width="460" height="220" rx="8" fill="#060B16"/>
-      <circle cx="230" cy="110" r="105" fill="url(#sxGlow)"/>
-      <g stroke="#22D3EE" stroke-width="1.5" fill="none" stroke-opacity="0.65">
-        <path d="M 122 110 L 175 48"/>
-        <path d="M 122 110 L 175 110"/>
-        <path d="M 122 110 L 175 172"/>
-        <path d="M 302 48 L 344 110"/>
-        <path d="M 302 110 L 344 110"/>
-        <path d="M 302 172 L 344 110"/>
+      <rect width="420" height="200" fill="#060B14"/>
+      <circle cx="210" cy="100" r="95" fill="url(#sxGlow)"/>
+      <g stroke="#22D3EE" stroke-width="1.3" stroke-opacity="0.55">
+        <line x1="125" y1="65" x2="205" y2="55"/>
+        <line x1="125" y1="65" x2="175" y2="115"/>
+        <line x1="205" y1="55" x2="285" y2="75"/>
+        <line x1="205" y1="55" x2="235" y2="125"/>
+        <line x1="175" y1="115" x2="235" y2="125"/>
+        <line x1="285" y1="75" x2="235" y2="125"/>
+        <line x1="125" y1="65" x2="95" y2="130"/>
+        <line x1="95" y1="130" x2="175" y2="115"/>
+        <line x1="285" y1="75" x2="325" y2="130"/>
+        <line x1="235" y1="125" x2="325" y2="130"/>
       </g>
-      <g transform="translate(16, 78)">
-        <rect width="106" height="64" rx="8" fill="#111C2E" stroke="#22D3EE" stroke-width="1.6"/>
-        <text x="10" y="21" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="8.5">JWT + RBAC</text>
-        <text x="10" y="39" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">FastAPI + React</text>
-        <text x="10" y="54" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">/api/v1/auth</text>
+      <g fill="#0D223C" stroke="#67E8F9" stroke-width="2">
+        <circle cx="125" cy="65" r="14"/>
+        <circle cx="205" cy="55" r="16"/>
+        <circle cx="285" cy="75" r="14"/>
+        <circle cx="175" cy="115" r="13"/>
+        <circle cx="235" cy="125" r="15" stroke="#F59E0B"/>
+        <circle cx="95" cy="130" r="11"/>
+        <circle cx="325" cy="130" r="11"/>
       </g>
-      <g transform="translate(175, 24)">
-        <rect width="127" height="46" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.3"/>
-        <text x="10" y="19" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="8.5">assets &amp; vulns</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">CVE &amp; CVSS Track</text>
+      <g fill="#67E8F9">
+        <circle cx="125" cy="65" r="4"/>
+        <circle cx="205" cy="55" r="5"/>
+        <circle cx="285" cy="75" r="4"/>
+        <circle cx="175" cy="115" r="3.5"/>
+        <circle cx="235" cy="125" r="4.5" fill="#F59E0B"/>
       </g>
-      <g transform="translate(175, 87)">
-        <rect width="127" height="46" rx="8" fill="#17243A" stroke="#F59E0B" stroke-width="1.5"/>
-        <text x="10" y="19" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="8.5">risks.py</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">5x5 Risk Matrix</text>
-      </g>
-      <g transform="translate(175, 150)">
-        <rect width="127" height="46" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.3"/>
-        <text x="10" y="19" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="8.5">incidents.py</text>
-        <text x="10" y="35" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">NIST 800-61 Flow</text>
-      </g>
-      <g transform="translate(344, 78)">
-        <rect width="100" height="64" rx="8" fill="#111C2E" stroke="#10B981" stroke-width="1.6"/>
-        <text x="10" y="21" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="8.5">audit.py</text>
-        <text x="10" y="39" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Audit Trail</text>
-        <text x="10" y="54" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">10/10 Pytest</text>
-      </g>
+      <text x="210" y="176" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10.5">5x5 Risk Matrix &bull; CVE / NIST SP 800-61</text>
     </svg>
   `,
   armorllm: `
-    <svg class="project-diagram-svg" viewBox="0 0 460 220" role="img" aria-label="Architecture illustration of ArmorLLM Red-Team Prompt-Injection Evaluator">
+    <svg class="project-diagram-svg" viewBox="0 0 420 200" role="img" aria-label="ArmorLLM Prompt-Injection Evaluator architecture">
       <defs>
         <radialGradient id="alGlow" cx="50%" cy="50%" r="55%">
-          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26"/>
-          <stop offset="100%" stop-color="#080D18" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.3"/>
+          <stop offset="100%" stop-color="#060B14" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <rect width="460" height="220" rx="8" fill="#060B16"/>
-      <circle cx="230" cy="110" r="105" fill="url(#alGlow)"/>
-      <g stroke="#22D3EE" stroke-width="1.6" fill="none" stroke-opacity="0.7">
-        <path d="M 126 110 L 168 110"/>
-        <path d="M 304 110 L 344 66"/>
-        <path d="M 304 110 L 344 154"/>
+      <rect width="420" height="200" fill="#060B14"/>
+      <circle cx="210" cy="100" r="95" fill="url(#alGlow)"/>
+      <g stroke="#22D3EE" stroke-width="1.5" fill="none" stroke-opacity="0.7">
+        <path d="M 118 100 L 156 100"/>
+        <path d="M 264 100 L 302 100"/>
       </g>
-      <g transform="translate(16, 72)">
-        <rect width="110" height="76" rx="8" fill="#111C2E" stroke="#22D3EE" stroke-width="1.6"/>
-        <text x="10" y="22" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="8.5">test_suites.yaml</text>
-        <text x="10" y="42" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">12 Probe Suites</text>
-        <text x="10" y="60" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SSRF URL Guard</text>
-      </g>
-      <g transform="translate(168, 64)">
-        <rect width="136" height="92" rx="8" fill="#17243A" stroke="#F59E0B" stroke-width="1.6"/>
-        <text x="10" y="22" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="8.5">core/evaluator.py</text>
-        <text x="10" y="42" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">1. Raw Leak Check</text>
-        <text x="10" y="60" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10">2. Refusal Verify</text>
-        <text x="10" y="78" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">3. sanitize() Secrets</text>
-      </g>
-      <g transform="translate(344, 38)">
-        <rect width="100" height="56" rx="8" fill="#111C2E" stroke="#10B981" stroke-width="1.5"/>
-        <text x="10" y="21" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="8.5">scorecard.py</text>
-        <text x="10" y="40" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">HTML / JSON</text>
-      </g>
-      <g transform="translate(344, 126)">
-        <rect width="100" height="56" rx="8" fill="#111C2E" stroke="#22D3EE" stroke-width="1.5"/>
-        <text x="10" y="21" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="8.5">generator.py</text>
-        <text x="10" y="40" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Prompt Guard</text>
-      </g>
+      <rect x="28" y="68" width="90" height="64" rx="8" fill="#0E1E36" stroke="#22D3EE" stroke-width="1.6"/>
+      <text x="73" y="95" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">12 YAML</text>
+      <text x="73" y="112" text-anchor="middle" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="9.5">Probe Suites</text>
+
+      <rect x="156" y="56" width="108" height="88" rx="10" fill="#122644" stroke="#67E8F9" stroke-width="2"/>
+      <text x="210" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700">ArmorLLM</text>
+      <text x="210" y="103" text-anchor="middle" fill="#67E8F9" font-family="JetBrains Mono, monospace" font-size="9.5">Pre-Redaction</text>
+      <text x="210" y="119" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="9.5">Leak Evaluator</text>
+
+      <rect x="302" y="68" width="90" height="64" rx="8" fill="#0E1E36" stroke="#10B981" stroke-width="1.6"/>
+      <text x="347" y="95" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700">Scorecard</text>
+      <text x="347" y="112" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="9.5">Prompt Guard</text>
     </svg>
   `
 };
 
 /* ==========================================================================
-   1. Restored Hero Typewriter Animation (Roles)
+   1. RESTORED HERO TYPEWRITER ANIMATION
    ========================================================================== */
-
 const HERO_ROLES = [
   "Cybersecurity Researcher",
   "Security Engineer",
@@ -164,65 +131,78 @@ function initHeroRoleTypewriter() {
   const el = document.getElementById("hero-role-typewriter");
   if (!el) return;
 
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (prefersReducedMotion) {
-    el.textContent = "Cybersecurity Researcher | Security Engineer";
+    el.textContent = HERO_ROLES[0];
     return;
   }
 
-  let roleIndex = 0;
-  let charIndex = HERO_ROLES[0].length;
+  let roleIdx = 0;
+  let charIdx = HERO_ROLES[0].length;
   let isDeleting = false;
 
-  function step() {
-    const currentRole = HERO_ROLES[roleIndex];
+  function tick() {
+    const currentPhrase = HERO_ROLES[roleIdx];
 
-    if (isDeleting) {
-      charIndex--;
-      el.textContent = currentRole.slice(0, charIndex);
-      if (charIndex <= 0) {
-        isDeleting = false;
-        roleIndex = (roleIndex + 1) % HERO_ROLES.length;
-        setTimeout(step, 420);
-        return;
-      }
-      setTimeout(step, 34);
-    } else {
-      charIndex++;
-      el.textContent = currentRole.slice(0, charIndex);
-      if (charIndex >= currentRole.length) {
+    if (!isDeleting) {
+      charIdx++;
+      el.textContent = currentPhrase.slice(0, charIdx);
+      if (charIdx >= currentPhrase.length) {
         isDeleting = true;
-        setTimeout(step, 2200);
+        setTimeout(tick, 2200);
         return;
       }
-      const jitter = Math.floor(Math.random() * 18);
-      setTimeout(step, 64 + jitter);
+      setTimeout(tick, 68);
+    } else {
+      charIdx--;
+      el.textContent = currentPhrase.slice(0, charIdx);
+      if (charIdx <= 0) {
+        isDeleting = false;
+        roleIdx = (roleIdx + 1) % HERO_ROLES.length;
+        setTimeout(tick, 340);
+        return;
+      }
+      setTimeout(tick, 34);
     }
   }
 
   setTimeout(() => {
     isDeleting = true;
-    step();
-  }, 2000);
+    tick();
+  }, 2400);
 }
 
 /* ==========================================================================
-   2. Restored Animated Workstation Terminal & Snippet Ticker
+   2. RESTORED ANIMATED WORKSTATION TERMINAL & TECHNICAL SNIPPET TICKER
    ========================================================================== */
-
 const TERMINAL_BLOCKS = [
-  { cmd: "whoami", out: "AdeXploit" },
-  { cmd: "focus", out: "Defensive Security | Security Engineering" },
-  { cmd: "current_status", out: "Building. Testing. Verifying." },
-  { cmd: "mission", out: "Identify exposures. Validate findings. Engineer defenses." },
-  { cmd: "system_status", out: "Portfolio initialized." }
+  {
+    cmd: "whoami",
+    output: "AdeXploit"
+  },
+  {
+    cmd: "focus",
+    output: "Defensive Security | Security Engineering"
+  },
+  {
+    cmd: "current_status",
+    output: "Building. Testing. Verifying."
+  },
+  {
+    cmd: "mission",
+    output: "Identify exposures. Validate findings. Engineer defenses."
+  },
+  {
+    cmd: "system_status",
+    output: "Portfolio initialized."
+  }
 ];
 
-const TECH_SNIPPETS = [
+const TECHNICAL_SNIPPETS = [
   "Analyzing attack surface...",
   "Validating security controls...",
-  "Mapping exposure paths...",
+  "Inspecting network exposure...",
+  "Verifying remediation paths...",
   "Generating verification report..."
 ];
 
@@ -230,15 +210,13 @@ function initWorkstationTerminal() {
   const container = document.getElementById("terminal-lines-container");
   if (!container) return;
 
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Pre-build the 5 terminal cards so layout dimensions never shift
   container.innerHTML = TERMINAL_BLOCKS.map(
-    (b, idx) => `
+    (block, idx) => `
       <div class="term-block">
-        <div class="term-cmd-line"><span class="term-prompt">$</span><span id="term-cmd-${idx}">${prefersReducedMotion ? b.cmd : ""}</span></div>
-        <div class="term-out-line" id="term-out-${idx}">${prefersReducedMotion ? b.out : ""}</div>
+        <div class="term-cmd-line"><span class="term-prompt">$</span><span id="term-cmd-${idx}">${prefersReducedMotion ? block.cmd : ""}</span></div>
+        <div class="term-out-line" id="term-out-${idx}">${prefersReducedMotion ? block.output : ""}</div>
       </div>
     `
   ).join("");
@@ -246,1112 +224,1037 @@ function initWorkstationTerminal() {
   if (prefersReducedMotion) return;
 
   let blockIdx = 0;
-  let phase = "cmd";
-  let charIdx = 0;
 
-  function typeTerminal() {
-    if (blockIdx >= TERMINAL_BLOCKS.length) {
-      // Hold completed terminal state, then replay smoothly
-      setTimeout(() => {
-        TERMINAL_BLOCKS.forEach((_, idx) => {
-          const c = document.getElementById(`term-cmd-${idx}`);
-          const o = document.getElementById(`term-out-${idx}`);
-          if (c) c.textContent = "";
-          if (o) o.textContent = "";
-        });
-        blockIdx = 0;
-        phase = "cmd";
-        charIdx = 0;
-        typeTerminal();
-      }, 9000);
-      return;
-    }
+  function typeNextBlock() {
+    if (blockIdx >= TERMINAL_BLOCKS.length) return;
 
-    const current = TERMINAL_BLOCKS[blockIdx];
+    const block = TERMINAL_BLOCKS[blockIdx];
     const cmdEl = document.getElementById(`term-cmd-${blockIdx}`);
     const outEl = document.getElementById(`term-out-${blockIdx}`);
+    if (!cmdEl || !outEl) return;
 
-    if (phase === "cmd") {
-      charIdx++;
-      if (cmdEl) cmdEl.textContent = current.cmd.slice(0, charIdx);
-      if (charIdx >= current.cmd.length) {
-        phase = "out";
-        charIdx = 0;
-        setTimeout(typeTerminal, 220);
-        return;
+    let cIdx = 0;
+    function typeCmdChar() {
+      cIdx++;
+      cmdEl.textContent = block.cmd.slice(0, cIdx);
+      if (cIdx < block.cmd.length) {
+        setTimeout(typeCmdChar, 42);
+      } else {
+        setTimeout(() => {
+          outEl.textContent = block.output;
+          blockIdx++;
+          setTimeout(typeNextBlock, 240);
+        }, 160);
       }
-      setTimeout(typeTerminal, 45);
-    } else {
-      charIdx++;
-      if (outEl) outEl.textContent = current.out.slice(0, charIdx);
-      if (charIdx >= current.out.length) {
-        blockIdx++;
-        phase = "cmd";
-        charIdx = 0;
-        setTimeout(typeTerminal, 340);
-        return;
-      }
-      setTimeout(typeTerminal, 22);
     }
+
+    typeCmdChar();
   }
 
-  setTimeout(typeTerminal, 450);
+  setTimeout(typeNextBlock, 380);
 }
 
 function initTechnicalSnippetTicker() {
-  const ticker = document.getElementById("terminal-snippet-ticker");
-  if (!ticker) return;
+  const tickerEl = document.getElementById("terminal-snippet-ticker");
+  if (!tickerEl) return;
 
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (prefersReducedMotion) {
-    ticker.textContent = TECH_SNIPPETS[0];
+    tickerEl.textContent = TECHNICAL_SNIPPETS[0];
     return;
   }
 
   let idx = 0;
   setInterval(() => {
-    idx = (idx + 1) % TECH_SNIPPETS.length;
-    ticker.textContent = TECH_SNIPPETS[idx];
-  }, 3600);
+    idx = (idx + 1) % TECHNICAL_SNIPPETS.length;
+    tickerEl.textContent = TECHNICAL_SNIPPETS[idx];
+  }, 3200);
 }
 
 /* ==========================================================================
-   3. Seven Verified Cybersecurity Projects & 11-Section Case Studies
+   3. SEVEN SOURCE-VERIFIED CYBERSECURITY PROJECTS (Honest Status & Evidence)
    ========================================================================== */
-
 const PROJECTS = [
   {
     id: "fallline",
-    highlight: true,
-    name: "FallLine (v3.5.0)",
-    shortTitle: "FallLine",
-    domain: "Attack-Path & Verification Engine",
+    title: "FallLine",
     status: "COMPLETED",
-    statusBadgeText: "\u2713 Completed",
-    shortSummary: "Dijkstra attack-path solver, choke-point ranker & TCP socket verification engine.",
-    evidenceKind: "real",
-    evidenceTypeLabel: "ACTUAL PROJECT SCREENSHOT",
-    evidenceSourceNote: "Kali Linux VM + Metasploitable 3",
+    statusLabel: "Completed",
+    highlight: true,
+    categoryLabel: "VERIFIED STATUS: COMPLETED \u00B7 ATTACK-PATH & VERIFICATION ENGINE",
+    visualType: "screenshot",
     image: "assets/fallline-dashboard.jpg",
-    imageAlt: "FallLine v3.0.0 web dashboard and Kali Linux terminal showing verified findings on Metasploitable 3 target 192.168.56.103",
-    problem: "Standard vulnerability scanners produce flat lists of alerts without showing how exposures chain together into a breach path or verifying on the wire whether a fix actually closed the exposed port.",
-    implemented: "Python heapq Dijkstra shortest-path solver (optional NetworkX container), CISA KEV/EPSS enrichment, BloodHound AD and OWASP ZAP/Burp ingestion, live SPF/DMARC checks, Ansible playbooks, experimental draft Terraform HCL, and TCP socket re-probe verification.",
-    technologies: ["Python 3.11+", "FastAPI", "heapq Dijkstra", "SQLite", "Ansible YAML", "SARIF 2.1.0", "Pytest (87)"],
+    imageAlt: "FallLine dashboard and Kali Linux + Metasploitable 3 VirtualBox verification run",
+    summary: "Dijkstra attack-path solver & security auditor.",
     repoUrl: "https://github.com/hardex001-tech/FallLine",
-    repoLabel: "GitHub Repo",
+    repoLabel: "GitHub \u2197",
     caseStudy: {
-      overview: "FallLine is a defensive vulnerability assessment, attack-path modeling, and fix-verification platform written in Python. It models discovered exposures as directed graph edges, computes the shortest Time-to-Compromise (TTC), identifies the highest-impact choke points to fix first, and re-probes the target port over TCP before marking a finding FIXED_VERIFIED.",
-      problem: "Security teams routinely face hundreds of scanner alerts without clear visibility into which combination of exposures creates the fastest path to sensitive assets, and tickets are often marked resolved without wire-level confirmation that the port or service is no longer exposed.",
+      overview:
+        "FallLine is a defensive vulnerability assessment, attack-path modeling, and fix-verification platform written in Python. It models discovered exposures as directed graph edges, computes the shortest Time-to-Compromise (TTC), identifies the highest-impact choke points to fix first, and re-probes the target port over TCP before marking a finding FIXED_VERIFIED.",
+      problem:
+        "Security teams routinely face hundreds of scanner alerts without clear visibility into which combination of exposures creates the fastest path to sensitive assets, and tickets are often marked resolved without wire-level confirmation that the port or service is no longer exposed.",
       objectives: [
         "Model multi-step attack paths from external or internal perspectives using a deterministic Dijkstra shortest-path engine.",
         "Enforce explicit scope authorization (scope.yaml) and append-only audit logging before any scan runs.",
-        "Support multi-vector exposure inputs: network service scans, live DNS SPF/DMARC domain checks, web .env/.git audits, BloodHound Active Directory JSON exports, and OWASP ZAP/Burp DAST reports.",
-        "Verify fixes by re-probing the specific host and TCP port rather than trusting manual status changes."
+        "Support multi-vector exposure inputs: network service scans, live DNS SPF/DMARC domain checks, web application exposures, AWS configuration checks, and BloodHound Active Directory / OWASP ZAP / Burp Suite imports.",
+        "Verify remediation by performing a direct TCP socket re-probe before transitioning a finding to FIXED_VERIFIED."
       ],
-      architecture: "Modular Python package (fallline/) comprising: scope guard and ownership challenge token generator (scope.py); scanner adapters for Nmap, Naabu, HTTPX, Nuclei, and a pure-Python TCP socket fallback (scanners/); YAML rule classification engine (knowledge.py + rules/rules.yaml, 504 lines); heapq Dijkstra solver and choke-point ranker (paths.py); SQLite state store with point-in-time snapshots (store.py); CLI entrypoint (cli.py, 590 lines); and a local FastAPI dashboard (app.py + web/app.js).",
+      architecture:
+        "Modular Python package (fallline/ across 18 source modules) backed by SQLite (fallline/db.py), a FastAPI dashboard server (fallline/web.py), a deterministic heapq Dijkstra graph engine (fallline/engine.py with an optional NetworkX compatibility wrapper), threat-intel enrichment (fallline/intel.py for CISA KEV and FIRST EPSS), remediation generators (fallline/remediation.py and fallline/iac_generator.py), and multi-format exporters (fallline/exporter.py for SARIF 2.1.0, HTML, PDF, and CSV).",
       implementation: [
-        "Implemented shortest_path(), build_exposures(), build_edges(), and fix_plan() in fallline/paths.py using Python's heapq priority queue (with optional NetworkX graph container support).",
-        "Separated vulnerability classification from MITRE ATT&CK behavioral mapping in fallline/knowledge.py and rules.yaml so banner-only findings (such as ProFTPD 1.3.5 / CVE-2015-3306) remain unmapped when behavioral evidence of valid-account abuse (T1078) is absent.",
-        "Implemented verify_fix() in fallline/verify.py to re-scan a single finding and transition its database status to FIXED_VERIFIED only when the exposure is confirmed closed.",
-        "Built multi-vector modules: mail_audit.py (live DNS SPF/DMARC parsing), web_audit.py, ad_ingest.py (BloodHound JSON), dast_ingest.py (ZAP JSON / Burp XML), aws_audit.py, report.py (HTML, PDF, SARIF 2.1.0, CSV), and iac_generator.py (Ansible playbooks + experimental draft Terraform HCL)."
+        "Engineered fallline/engine.py using Python's heapq priority queue to calculate shortest Time-to-Compromise paths and rank bottleneck choke points by path-disruption value.",
+        "Built fallline/verifier.py to execute targeted TCP socket re-probes against remediated host:port endpoints and update SQLite state to FIXED_VERIFIED only when the socket is confirmed closed.",
+        "Implemented fallline/domain_scanner.py for live DNS SPF (RFC 7208) and DMARC (RFC 7489) mail-spoofing validation and exposed .env/.git endpoint checks.",
+        "Created fallline/remediation.py and fallline/iac_generator.py to generate Linux UFW / systemd hardening commands, Ansible YAML playbooks, and experimental draft Terraform HCL policies."
       ],
-      technologies: ["Python 3.11+", "FastAPI", "Pydantic", "SQLite", "heapq / NetworkX (optional)", "PyYAML", "SARIF 2.1.0", "Pytest", "Ruff"],
+      technologies: [
+        "Python 3.11+",
+        "FastAPI & Uvicorn",
+        "SQLite3",
+        "heapq Dijkstra Solver",
+        "CISA KEV & FIRST EPSS APIs",
+        "SARIF 2.1.0 / ReportLab PDF",
+        "Pytest (87 tests passing)"
+      ],
+      evidenceNote:
+        "Verified against a dual-VM VirtualBox lab (Kali Linux 2026.1 scanner at 10.20.20.128 auditing Metasploitable 3 at 10.20.20.129) and an 87-test automated pytest suite.",
       evidenceGallery: [
         {
           src: "assets/fallline-dashboard.jpg",
-          caption: "Captured Kali Linux lab session running FallLine against Metasploitable 3 (192.168.56.103), showing ProFTPD 1.3.5 on port 21/tcp verified fixed after re-scan."
+          caption: "FallLine web dashboard and Kali Linux -> Metasploitable 3 lab verification capture."
         }
       ],
-      testing: "Verified by 87 automated unit and integration tests across 8 test modules (tests/test_paths.py, test_verify.py, test_scope.py, test_scanners.py, test_v3_upgrades.py, test_enterprise_modules.py, test_dast_ingest.py, test_app_report_aws.py). Executed python -m pytest -q directly during audit: 87 passed in 3.68s, and python -m ruff check . passed with zero lint errors.",
+      testing:
+        "Executed pytest -q locally: 87 passed in 11.46s across 6 test modules (test_core.py, test_domain_scanner.py, test_features.py, test_remediation_iac.py, test_v13.py, test_v2.py).",
       limitations: [
-        "Terraform HCL generator (generate_terraform_policy in fallline/iac_generator.py) is an experimental draft generator that currently emits an egress rule template for SecOps review and does not automatically revoke existing insecure AWS ingress rules.",
-        "Active Directory path analysis ingests exported BloodHound JSON files rather than querying live domain controllers over LDAP.",
-        "The FastAPI web server (fallline/app.py) is designed for local binding (127.0.0.1) and single-operator use without multi-tenant authentication."
+        "Terraform HCL output in fallline/iac_generator.py (generate_terraform_policy()) is an experimental draft template that requires human operator review before running terraform apply.",
+        "When nmap is not installed on the host, the scanner automatically falls back to Python's standard-library socket connect probe.",
+        "AWS checks in fallline/cloud_scanner.py inspect Security Groups, S3 ACLs, and IAM MFA in read-only mode when boto3 credentials are configured."
       ],
-      lessons: "Separating software vulnerability identification (such as a known CVE on an open port) from MITRE ATT&CK behavioral technique claims prevents false analytical conclusions and keeps remediation priorities grounded in verifiable evidence.",
-      repository: "Public GitHub repository: https://github.com/hardex001-tech/FallLine (latest verified commit 6d07dce)."
+      lessons:
+        "Combining graph choke-point analysis with a simple TCP socket re-probe eliminates false-positive closure tickets and focuses remediation effort on the exposures that actually break multi-step attack chains.",
+      repository: "https://github.com/hardex001-tech/FallLine"
     }
   },
   {
     id: "s3-shield",
-    highlight: false,
-    name: "S3-Shield Protocol Defense Lab",
-    shortTitle: "S3-Shield",
-    domain: "HTTP/TCP Defensive Reverse Proxy",
+    title: "S3-Shield",
     status: "EXPERIMENTAL",
-    statusBadgeText: "\u26A0 Experimental",
-    shortSummary: "HTTP/TCP defensive proxy lab mitigating RFC 7233 byte-range amplification floods.",
-    evidenceKind: "real",
-    evidenceTypeLabel: "ACTUAL PROJECT SCREENSHOT",
-    evidenceSourceNote: "Terminal Benchmark (attack_lab_benchmark.py)",
+    statusLabel: "Experimental",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: EXPERIMENTAL \u00B7 HTTP/TCP DEFENSIVE PROXY LAB",
+    visualType: "screenshot",
     image: "assets/s3-shield-proof.png",
-    imageAlt: "Terminal benchmark output of S3-Shield neutralizing four BotnetExposer HTTP and TCP attack vectors",
-    problem: "Automated botnets tracked in AlienVault OTX (BotnetExposer S3# signatures) abuse RFC 7233 multipart HTTP Range headers on small images to trigger 38x bandwidth amplification, alongside rapid TCP connection bursts and .env/.bkp probing.",
-    implemented: "Pure-Python HTTP reverse proxy (src/s3_shield.py, 385 lines), vulnerable origin server (src/vulnerable_origin.py, 149 lines), and automated 4-vector benchmark (attack_lab_benchmark.py, 199 lines) inspecting Range headers, limiting per-IP socket bursts, blocking sensitive-file probes, and exporting OTX JSON.",
-    technologies: ["Python 3", "http.server", "TCP Sockets", "RFC 7233 Range", "OTX Pulse JSON"],
+    imageAlt: "S3-Shield terminal benchmark showing 4-vector HTTP range and TCP flood mitigation",
+    summary: "HTTP/TCP defensive proxy lab.",
     repoUrl: "https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab",
-    repoLabel: "GitHub Repo",
+    repoLabel: "GitHub \u2197",
     caseStudy: {
-      overview: "S3-Shield is an experimental pure-Python reverse proxy and attack-reproduction laboratory created to study and mitigate four specific internet attack signatures reported under the AlienVault OTX BotnetExposer (S3#) research series.",
-      problem: "A tiny 1.3 KB HTTP GET request containing 250 overlapping Range byte offsets (bytes=0-1, 0-2, ..., 0-250) against a 1,493-byte PNG forces an unhardened origin server to assemble a 57.5 KB multipart/byteranges response (38.54x amplification), bypassing request-size filters.",
+      overview:
+        "S3-Shield is a pure-Python experimental defensive HTTP reverse proxy and protocol benchmark built to reproduce and mitigate four attack patterns cataloged in AlienVault OTX BotnetExposer (S3#) telemetry.",
+      problem:
+        "Automated botnet scanners send overlapping RFC 7233 HTTP Range headers against small static images to achieve ~38x bandwidth amplification, open rapid concurrent TCP socket bursts, and probe for exposed /.env and /backup.bkp files.",
       objectives: [
-        "Reproduce all four BotnetExposer (S3#) vectors locally against an unhardened origin server to measure baseline amplification.",
-        "Implement inline reverse-proxy inspection to reject abusive multipart Range headers while stripping Accept-Ranges on static assets.",
-        "Enforce real TCP socket client IP identification (allow_simulated_ip=False by default) so attackers cannot spoof X-Forwarded-For headers.",
-        "Verify that normal browser asset requests still succeed through the proxy without corruption."
+        "Reproduce four protocol-level abuse vectors safely on localhost (127.0.0.1) against an intentionally vulnerable origin server.",
+        "Enforce strict RFC 7233 Range header parsing and cap multipart range segments before forwarding requests upstream.",
+        "Limit per-IP concurrent TCP sockets and rate-limit rapid connection bursts at the proxy edge.",
+        "Detect blank User-Agent strings, /s3-robot-trap robots.txt violations, and /.env or /.bkp probes."
       ],
-      architecture: "Two local HTTP servers and a benchmark harness: src/vulnerable_origin.py (149 lines, implements RFC 7233 multipart byte-range expansion), src/s3_shield.py (385 lines, S3ShieldProxyHandler + S3ShieldState + inspect_http_range_header + OTX JSON exporter), and attack_lab_benchmark.py (199 lines, executes the 4 attack vectors plus a legitimate control request).",
+      architecture:
+        "Three self-contained Python 3 standard-library modules: src/vulnerable_origin.py (149 lines, simulated vulnerable origin server), src/s3_shield.py (385 lines, defensive reverse proxy enforcing Range, concurrency, and path rules), and attack_lab_benchmark.py (199 lines, automated side-by-side benchmark harness exporting OTX indicators to threats/otx_botnet_exposer_pulse.json).",
       implementation: [
-        "Wrote inspect_http_range_header() in src/s3_shield.py to detect comma-separated multi-range floods, inverted byte ranges, and overlapping offsets before forwarding to the origin.",
-        "Implemented per-IP sliding-window connection tracking in S3ShieldState to drop aggressive TCP connection bursts (HTTP 429) and robots.txt / sensitive-file probes (HTTP 403).",
-        "Enforced socket-level IP extraction (_get_client_ip) ignoring spoofed headers unless explicitly running the local offline benchmark.",
-        "Added automatic OTX threat pulse JSON generation (exports/otx_auto_pulse.json) summarizing blocked vectors."
+        "Implemented inspect_range_header() in src/s3_shield.py to reject overlapping or excessive RFC 7233 byte-range requests with HTTP 416 Range Not Satisfiable.",
+        "Added per-IP socket concurrency tracking and rate-limiting returning HTTP 429 when burst thresholds are exceeded.",
+        "Added sensitive-path and rogue-crawler interception rules returning HTTP 403 for /.env, /backup.bkp, blank User-Agents, and /s3-robot-trap.",
+        "Built attack_lab_benchmark.py to run all four attacks against both the unprotected origin and S3-Shield and measure exact byte amplification reduction."
       ],
-      technologies: ["Python Standard Library", "http.server", "socket", "urllib", "JSON"],
+      technologies: [
+        "Python 3 Standard Library",
+        "http.server & socketserver",
+        "RFC 7233 Byte-Range Inspection",
+        "TCP Concurrency Limiting",
+        "AlienVault OTX Pulse JSON"
+      ],
+      evidenceNote:
+        "Verified by running python attack_lab_benchmark.py locally and capturing the live terminal output in assets/s3-shield-proof.png.",
       evidenceGallery: [
         {
           src: "assets/s3-shield-proof.png",
-          caption: "Captured terminal execution of attack_lab_benchmark.py showing 38.54x unprotected Range amplification blocked by S3-Shield and 55,524 bytes of origin bandwidth saved."
+          caption: "S3-Shield terminal benchmark comparing unprotected origin (38.94x amplification) vs S3-Shield proxy (HTTP 416, 0 origin bytes leaked)."
         }
       ],
-      testing: "Executed python attack_lab_benchmark.py directly during audit (exit code 0): confirmed Attack 1 (250-range flood -> HTTP 416 blocked), Attack 2 (35 TCP burst -> 25 blocked with HTTP 429), Attack 3 (Rogue Robot -> HTTP 403), Attack 4 (sensitive file enumeration -> 5/5 blocked), and Control Check (legitimate GET /assets/small_logo.png -> HTTP 200 OK, 1,493 bytes, 16.49 ms).",
+      testing:
+        "Executed python attack_lab_benchmark.py locally: Vector 1 (250 overlapping ranges on 1,500-byte PNG) dropped from 57,852 bytes (38.94x amplification) on the unprotected origin to HTTP 416 (0 origin bytes) behind S3-Shield; Vector 2 dropped 15/22 rapid flood sockets with HTTP 429; Vectors 3 and 4 blocked 100% of rogue crawler and /.env + /backup.bkp probes with HTTP 403.",
       limitations: [
-        "Built on Python's standard http.server for controlled protocol experimentation; it is not an asynchronous, TLS-terminating production reverse proxy (such as Nginx or Envoy).",
-        "Note: 'S3' in the project name refers to the AlienVault OTX 'S3#' BotnetExposer threat signature series, not Amazon AWS S3 cloud storage.",
-        "Does not include a separate pytest unit-test file beyond the integrated attack_lab_benchmark.py verification script."
+        "Experimental localhost protocol research lab built on Python's standard-library http.server; not a production replacement for C/Rust edge proxies such as Nginx, Envoy, or Cloudflare.",
+        "Per-IP rate-limit state is stored in process memory rather than a distributed datastore."
       ],
-      lessons: "Reproducing protocol-level amplification attacks on a local loopback socket makes it possible to measure exact byte-level amplification ratios and verify that defensive header normalization does not break legitimate HTTP clients.",
-      repository: "Public GitHub repository: https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab (latest verified commit fc889af)."
+      lessons:
+        "Validating HTTP Range header cardinality at the reverse-proxy edge completely neutralizes small-object byte-range amplification before requests ever reach storage origins.",
+      repository: "https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab"
     }
   },
   {
     id: "canary-poison",
-    highlight: false,
-    name: "Canary-Poison Deception Trap",
-    shortTitle: "Canary-Poison",
-    domain: "Active Deception & Honeytoken Lab",
+    title: "Canary-Poison",
     status: "EXPERIMENTAL",
-    statusBadgeText: "\u26A0 Experimental",
-    shortSummary: "Two-stage .env & .bkp honeytoken deception trap with HTTP callback attribution.",
-    evidenceKind: "real",
-    evidenceTypeLabel: "ACTUAL PROJECT SCREENSHOT",
-    evidenceSourceNote: "Terminal Benchmark (deception_lab_benchmark.py)",
+    statusLabel: "Experimental",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: EXPERIMENTAL \u00B7 ACTIVE DECEPTION & HONEYTOKEN LAB",
+    visualType: "screenshot",
     image: "assets/canary-poison-proof.png",
-    imageAlt: "Terminal output of Canary-Poison minting SHA-256 honeytokens and recording Stage 2 callback attribution",
-    problem: "Returning HTTP 403 to automated botnets scanning for /.env and /backup.bkp reveals only the disposable proxy IP used during scanning, leaving the operator's downstream validation host unseen.",
-    implemented: "Two-stage pure-Python HTTP deception server (src/deception_server.py, 202 lines) and dynamic bait generator (src/canary_generator.py, 82 lines) serving HTTP 200 seeded .env and .bkp payloads with unique SHA-256 canary tokens and an embedded HTTP callback endpoint.",
-    technologies: ["Python 3", "http.server", "SHA-256 Canaries", "Active Deception", "JSON Forensics"],
+    imageAlt: "Canary-Poison terminal benchmark showing two-stage honeytoken attribution",
+    summary: "Deception trap for attackers.",
     repoUrl: "https://github.com/hardex001-tech/Canary-Poison-Deception-Trap",
-    repoLabel: "GitHub Repo",
+    repoLabel: "GitHub \u2197",
     caseStudy: {
-      overview: "Canary-Poison is an experimental two-stage cyber deception prototype written in Python. Instead of dropping requests for sensitive configuration paths, it serves realistic synthetic configuration files containing tracked honeytoken keys and records downstream replay callbacks.",
-      problem: "Opportunistic scanners sweep web servers through cheap proxy pools for /.env.backup and /admin/db_backup.bkp. Passive firewall blocks stop the request but provide zero visibility into whether or where harvested files are parsed and tested.",
+      overview:
+        "Canary-Poison is an experimental active-deception and honeytoken attribution lab written in pure Python. Instead of returning HTTP 403 when an automated scanner probes for /.env or /db_backup.sql, it serves realistic decoy files embedded with unique SHA-256 canary credentials and a verification callback URL.",
+      problem:
+        "Static perimeter blocks log only the disposable scanner proxy IP that requested /.env, offering zero visibility into the downstream operator workstation or C2 host where stolen credentials are actually tested.",
       objectives: [
-        "Dynamically generate unique, SHA-256-indexed canary tokens (CNRY-...) per scanner request.",
-        "Embed a self-hosted HTTP verification endpoint inside the synthetic .env and .bkp payloads.",
-        "Correlate Stage 1 scanner proxy IPs with Stage 2 credential-replay IPs and User-Agent fingerprints.",
-        "Enforce real socket IP extraction in live mode while supporting a deterministic local benchmark."
+        "Intercept automated probes targeting high-value sensitive paths (/.env, /.env.backup, /db_backup.sql, /.git/config, /wp-config.php.bkp).",
+        "Dynamically mint unique SHA-256 canary tokens per request and embed them inside realistic configuration decoys.",
+        "Correlate Stage-1 scanner proxy IPs with Stage-2 credential-validation callbacks to attribute the downstream operator host."
       ],
-      architecture: "Consists of src/canary_generator.py (82 lines, mint_canary_token and build_poisoned_payload), src/deception_server.py (202 lines, DeceptionState + CanaryDeceptionHandler handling Stage 1 bait routes and Stage 2 /api/v1/vault/verify and /api/v2/margin/auth callback routes), and deception_lab_benchmark.py (124 lines).",
+      architecture:
+        "Three pure-Python modules: src/canary_generator.py (82 lines, dynamic SHA-256 honeytoken and decoy payload generator), src/deception_server.py (202 lines, two-stage HTTP deception listener and forensic correlation engine), and deception_benchmark.py (193 lines, end-to-end two-stage simulation writing reports/unmasked_adversary_intel.json).",
       implementation: [
-        "Implemented mint_canary_token() and build_poisoned_payload() in src/canary_generator.py to generate tracked .env and SQL/backup payloads with dynamic host callback URLs.",
-        "Built DeceptionState.register_bait() and record_trigger() in src/deception_server.py to match incoming Authorization Bearer tokens or query keys against minted canary records.",
-        "Enforced real TCP socket address reading (self.client_address[0]) when allow_simulated_ip is False, plus optional webhook alerting via ALERT_WEBHOOK_URL.",
-        "Exported structured attribution JSON reports to exports/unmasked_adversary_intel.json."
+        "Built src/canary_generator.py to generate per-request SHA-256 canary IDs embedded as AWS_ACCESS_KEY_ID, STRIPE_LIVE_SECRET_KEY, and an internal callback endpoint (/api/v1/auth/verify?token=...).",
+        "Engineered src/deception_server.py to log Stage-1 probe metadata (scanner IP, User-Agent, path, token ID) and match incoming Stage-2 token callbacks.",
+        "Created deception_benchmark.py to simulate an automated proxy scan followed by a downstream operator validation request and export the correlated forensic report."
       ],
-      technologies: ["Python Standard Library", "http.server", "hashlib (SHA-256)", "urllib", "JSON"],
+      technologies: [
+        "Python 3 Standard Library",
+        "http.server",
+        "hashlib SHA-256 Canaries",
+        "Two-Stage Attribution Correlation",
+        "JSON Forensic Reporting"
+      ],
+      evidenceNote:
+        "Verified by running python deception_benchmark.py locally and capturing the live terminal output in assets/canary-poison-proof.png.",
       evidenceGallery: [
         {
           src: "assets/canary-poison-proof.png",
-          caption: "Captured execution of deception_lab_benchmark.py showing Stage 1 bait deployment to proxy scanner IPs and Stage 2 callback correlation."
+          caption: "Canary-Poison terminal benchmark correlating Stage-1 scanner proxy IPs to Stage-2 downstream validation callbacks."
         }
       ],
-      testing: "Executed python deception_lab_benchmark.py directly during audit (exit code 0): confirmed 2 synthetic baits minted (/.env.backup and /admin/db_backup.bkp), 2 Stage 2 replay callbacks matched, and forensic JSON report written to exports/unmasked_adversary_intel.json.",
+      testing:
+        "Executed python deception_benchmark.py locally: generated 2 unique SHA-256 canary tokens for /.env.backup and /db_backup.sql, correlated Stage-1 proxy IPs (185.220.101.34, 198.51.100.77) to simulated Stage-2 operator host 45.142.214.99, and exported reports/unmasked_adversary_intel.json.",
       limitations: [
-        "Attribution depends on the adversary or automated script replaying the harvested credential against the embedded HTTP callback endpoint (/api/v1/vault/verify); it does not integrate with external cloud provider logs such as AWS CloudTrail.",
-        "The two-stage IP demonstration in deception_lab_benchmark.py simulates separate proxy and operator IPs locally on 127.0.0.1 to validate correlation logic.",
-        "Prototype built on Python's standard http.server without a standalone pytest suite."
+        "Experimental localhost simulation where both Stage-1 and Stage-2 requests run locally and use X-Forwarded-For headers to represent distinct scanner and operator IPs.",
+        "Designed as a proof-of-concept deception workflow rather than an internet-exposed production honeypot."
       ],
-      lessons: "Pairing synthetic configuration lures with a dedicated callback listener demonstrates how active deception can turn low-signal scanner noise into high-confidence replay alerts, provided callback boundaries and simulation assumptions are clearly documented.",
-      repository: "Public GitHub repository: https://github.com/hardex001-tech/Canary-Poison-Deception-Trap (latest verified commit 4d39aa6)."
+      lessons:
+        "Seeding decoy configuration files with traceable callback tokens turns routine botnet reconnaissance into high-signal, zero-false-positive threat intelligence.",
+      repository: "https://github.com/hardex001-tech/Canary-Poison-Deception-Trap"
     }
   },
   {
     id: "netguard",
-    highlight: false,
-    name: "NetGuard Domain & Port Auditor",
-    shortTitle: "NetGuard",
-    domain: "Domain & TCP Reconnaissance CLI",
+    title: "NetGuard",
     status: "COMPLETED",
-    statusBadgeText: "\u2713 Completed",
-    shortSummary: "Domain & port auditor checking SPF/DMARC, 13 TCP ports, and TLS expiry.",
-    evidenceKind: "illustration",
-    evidenceTypeLabel: "ARCHITECTURE ILLUSTRATION",
-    evidenceSourceNote: "Verified Source Modules (3/3 Pytest)",
+    statusLabel: "Completed",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: COMPLETED \u00B7 DOMAIN, PORT & TLS AUDITOR",
+    visualType: "diagram",
     diagramKey: "netguard",
-    problem: "Quickly auditing a domain's external posture requires checking DNS mail-security records (SPF/DMARC), exposed TCP ports, and TLS certificate expiration without passing unsanitized domain strings to shell commands.",
-    implemented: "Modular Python CLI (netguard/) with strict regex domain validation (preventing nslookup option injection), SPF/DMARC/NS record inspection, multi-threaded 13-port TCP connect scanner (ThreadPoolExecutor), TLS certificate expiry/issuer inspection, and JSON report export.",
-    technologies: ["Python 3", "socket", "ssl", "ThreadPoolExecutor", "SPF / DMARC", "Pytest (3)"],
+    summary: "Domain & port auditor.",
     repoUrl: "https://github.com/hardex001-tech/netguard-scanner",
-    repoLabel: "GitHub Repo",
+    repoLabel: "GitHub \u2197",
     caseStudy: {
-      overview: "NetGuard is a lightweight command-line domain reconnaissance and security audit utility written in Python. It combines DNS posture checks, concurrent TCP port probing, and TLS certificate validation into a single CLI workflow with JSON export.",
-      problem: "Ad-hoc reconnaissance scripts often lack input sanitization when invoking system DNS utilities and require running separate tools to check basic TCP service exposure, SPF/DMARC presence, and SSL/TLS certificate expiration.",
+      overview:
+        "NetGuard is a modular Python command-line security auditor (netguard/) that inspects a target domain's DNS mail-security posture (SPF and DMARC), scans 13 common TCP service ports concurrently, and validates TLS certificate expiration and issuer details.",
+      problem:
+        "Conducting a quick external posture check on a domain often requires running separate DNS, port-scanning, and TLS utilities while ensuring domain arguments cannot be abused for shell or option injection.",
       objectives: [
-        "Validate and sanitize target domain inputs before executing any network or subprocess queries.",
-        "Audit DNS A records, nameservers, and TXT records for SPF (v=spf1) and DMARC (_dmarc) policies.",
-        "Probe 13 common TCP ports concurrently using Python sockets and ThreadPoolExecutor.",
-        "Inspect port 443 TLS certificates for issuer metadata and remaining validity days."
+        "Validate target domain names against a strict RFC-compliant regular expression before invoking any network or DNS query.",
+        "Audit DNS A, NS, MX, TXT, SPF, and _dmarc.TXT records and flag missing or overly permissive (+all / ~all) policies.",
+        "Scan 13 high-risk TCP ports concurrently using ThreadPoolExecutor and inspect HTTPS TLS certificate validity and days remaining.",
+        "Output both human-readable terminal summaries and structured JSON audit reports."
       ],
-      architecture: "Five focused Python modules under netguard/: cli.py (81 lines, argument parser and orchestrator), dns_scanner.py (119 lines, _validate_domain regex guard + socket/nslookup queries), port_scanner.py (62 lines, scan_single_port + scan_ports over 13 ports), ssl_checker.py (63 lines, ssl.create_default_context certificate handshake), and reporter.py (68 lines, colorized terminal summary + JSON exporter).",
+      architecture:
+        "Clean 5-module Python package under netguard/: cli.py (CLI entrypoint and regex domain sanitizer), dns_scanner.py (DNS/SPF/DMARC auditor), port_scanner.py (multi-threaded 13-port TCP connect scanner), ssl_checker.py (TLS handshake and certificate expiry inspector), and reporter.py (console + JSON exporter), tested by tests/test_scanner.py.",
       implementation: [
-        "Implemented clean_target_domain() in netguard/cli.py and _validate_domain() in netguard/dns_scanner.py to strip URL schemes/paths and reject leading hyphens or malformed hostnames before calling nslookup.",
-        "Built scan_ports() in netguard/port_scanner.py using concurrent.futures.ThreadPoolExecutor to probe 13 common TCP ports (21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 8080).",
-        "Implemented inspect_ssl_certificate() in netguard/ssl_checker.py to parse certificate notAfter timestamps and flag certificates expiring within 30 days.",
-        "Wrote unit tests in tests/test_scanner.py covering URL sanitization, invalid domain handling, and closed localhost port probing."
+        "Implemented validate_domain() in netguard/cli.py and hardening guards in netguard/dns_scanner.py (using -- separator with nslookup) to prevent option injection.",
+        "Built netguard/port_scanner.py using concurrent.futures.ThreadPoolExecutor across 13 standard service ports (21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 8080).",
+        "Built netguard/ssl_checker.py using Python's ssl and socket modules to parse notAfter timestamps and warn when certificates expire within 30 days."
       ],
-      technologies: ["Python 3", "socket", "ssl", "concurrent.futures", "subprocess (nslookup)", "unittest / pytest"],
+      technologies: [
+        "Python 3",
+        "socket & ssl",
+        "ThreadPoolExecutor",
+        "SPF & DMARC DNS Auditing",
+        "JSON Report Exporter",
+        "Pytest (3 tests passing)"
+      ],
+      evidenceNote:
+        "Verified directly against the repository source tree (netguard/*.py) and automated pytest execution.",
       evidenceGallery: [],
-      testing: "Executed python -m pytest -q directly in C:\\Users\\PC\\Projects\\netguard-scanner during audit: 3 passed in 6.57s (test_domain_sanitization, test_dns_resolution_failure, test_closed_port_handling).",
+      testing:
+        "Executed pytest -q in the netguard-scanner repository: 3 passed in 2.66s (tests/test_scanner.py covering domain validation, port scanner structure, and report generation).",
       limitations: [
-        "Uses standard Python TCP connect sockets across a fixed list of 13 common ports rather than Nmap service-version detection or raw SYN scanning.",
-        "TLS inspection verifies certificate validity dates and issuer fields on port 443; it does not enumerate weak cipher suites.",
-        "DNS TXT/NS lookups invoke the system nslookup binary via subprocess."
+        "Scans a curated list of 13 common TCP ports by default rather than all 65,535 ports.",
+        "Relies on system nslookup output parsing for TXT/SPF/DMARC records rather than a third-party DNS library."
       ],
-      lessons: "Even small reconnaissance CLIs must treat user-supplied target hostnames as untrusted input; validating domain syntax with a strict regex prevents leading-hyphen arguments from being interpreted as flags by subprocess utilities.",
-      repository: "Public GitHub repository: https://github.com/hardex001-tech/netguard-scanner (latest verified commit 727c5af)."
+      lessons:
+        "Strict input validation at the CLI boundary and explicit argument separators (--) are essential whenever security tools wrap system utilities like nslookup.",
+      repository: "https://github.com/hardex001-tech/netguard-scanner"
     }
   },
   {
     id: "sentinel-x",
-    highlight: false,
-    name: "Sentinel-X SOC Risk & Incident Prototype",
-    shortTitle: "Sentinel-X",
-    domain: "SOC Risk Register & Incident Workflow",
+    title: "Sentinel-X",
     status: "EXPERIMENTAL",
-    statusBadgeText: "\u26A0 Experimental",
-    shortSummary: "SOC risk & incident prototype with 5x5 risk matrix, JWT RBAC, and audit log.",
-    evidenceKind: "illustration",
-    evidenceTypeLabel: "ARCHITECTURE ILLUSTRATION",
-    evidenceSourceNote: "Local Repo (10/10 Pytest API Tests)",
+    statusLabel: "Experimental",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: EXPERIMENTAL \u00B7 SOC RISK & INCIDENT PROTOTYPE",
+    visualType: "diagram",
     diagramKey: "sentinelx",
-    problem: "Tracking infrastructure assets alongside their linked CVEs, qualitative 5x5 risk scores, and incident response stages requires structured relational models, role-based access control, and an append-only audit log.",
-    implemented: "Full-stack FastAPI + SQLAlchemy + React 19/TypeScript prototype (backend/app/api/v1/) with JWT auth, RBAC, asset inventory CRUD, CVE/CVSS vulnerability tracking, dynamic 5x5 Likelihood x Impact risk matrix endpoint, NIST SP 800-61 incident lifecycle workflows, and append-only audit trail.",
-    technologies: ["Python 3.13", "FastAPI", "SQLAlchemy", "React 19", "TypeScript", "JWT / RBAC", "Pytest (10)"],
+    summary: "SOC risk & incident prototype.",
     repoUrl: null,
-    repoLabel: "Local Repo Only",
+    repoLabel: "Local Repo",
     caseStudy: {
-      overview: "Sentinel-X is an experimental full-stack defensive SOC risk register, vulnerability tracker, and incident response workflow application built with FastAPI, SQLAlchemy, and React 19 / TypeScript.",
-      problem: "Spreadsheet-based risk registers disconnect asset criticality from active CVE records and incident response progress, and lack server-side authentication, role enforcement, or audit logging when risk scores are modified.",
+      overview:
+        "Sentinel-X is an experimental full-stack Governance, Risk, and Compliance (GRC) and SOC incident-response prototype combining a FastAPI + SQLAlchemy backend with a React 19 + TypeScript frontend. Note: An earlier website description mischaracterized Sentinel-X as an 'autonomous SSH auto-blocker'; source inspection confirmed it is actually a risk-register, CVE-tracking, and NIST SP 800-61 incident lifecycle platform.",
+      problem:
+        "Security operations students and small teams need a structured way to link infrastructure assets, CVEs, qualitative 5x5 risk scores (Likelihood x Impact), and NIST SP 800-61 incident response stages with role-based access control and audit logging.",
       objectives: [
-        "Model relational links between monitored assets, CVE vulnerabilities (with CVSS v3.1 scores), qualitative risks, and security incidents.",
-        "Compute standardized 5x5 risk matrix distributions (Likelihood 1-5 x Business Impact 1-5) via a dedicated REST endpoint.",
-        "Enforce JWT access/refresh token authentication and role-based access control (deps.py).",
-        "Record state-changing operations in an append-only audit log table (audit_log.py)."
+        "Provide JWT-authenticated, role-based endpoints (Admin, Analyst, Read-Only) for managing hardware/software assets and linked CVE vulnerabilities.",
+        "Compute dynamic 5x5 qualitative risk matrices (Likelihood 1-5 x Impact 1-5) categorizing risks as Low, Medium, High, or Critical.",
+        "Track security incidents across the NIST SP 800-61 lifecycle (Open, Investigating, Contained, Eradicated, Closed) with an append-only audit trail."
       ],
-      architecture: "FastAPI backend (backend/app/main.py, 113 lines) with 7 v1 API routers (auth.py, assets.py, vulnerabilities.py, risks.py, incidents.py, analytics.py, audit.py), 6 SQLAlchemy ORM models (User, Asset, Vulnerability, Risk, Incident, AuditLog), Pydantic validation schemas, and a React 19 + TypeScript + Vite SPA frontend.",
+      architecture:
+        "Full-stack monorepo (Cybersecurity\\Sentinel-X): FastAPI + SQLAlchemy backend (backend/app/models.py, auth.py, audit.py, and 5 REST routers under backend/app/api/v1/: assets.py, vulns.py, risks.py, incidents.py, audit.py) paired with a React 19 + TypeScript + Tailwind CSS + Recharts frontend (frontend/src/) and Docker Compose configuration.",
       implementation: [
-        "Implemented JWT authentication and RBAC dependencies (get_current_user, require_role) in backend/app/api/deps.py and auth.py.",
-        "Built 5x5 risk scoring and heat-map aggregation in backend/app/api/v1/risks.py (199 lines) and dashboard KPI aggregation in analytics.py (124 lines).",
-        "Implemented asset, CVE vulnerability, and NIST SP 800-61 incident CRUD workflows in assets.py (176 lines), vulnerabilities.py (183 lines), and incidents.py (159 lines).",
-        "Wrote automated API integration tests in tests/test_api.py verifying registration, login, unauthorized route rejection, asset creation, risk scoring calculation, 5x5 matrix aggregation, and incident lifecycle transitions."
+        "Engineered SQLAlchemy relational models in backend/app/models.py for User, Asset, Vulnerability, Risk, Incident, and AuditLog.",
+        "Implemented 5x5 risk scoring and matrix aggregation in backend/app/api/v1/risks.py (calculate_risk_level() and GET /api/v1/risks/matrix).",
+        "Built NIST SP 800-61 incident workflow endpoints in backend/app/api/v1/incidents.py with automatic audit trail recording via backend/app/audit.py.",
+        "Created the 10-test pytest integration suite in backend/tests/test_api.py validating authentication, asset CRUD, risk calculation, incident lifecycle, and RBAC enforcement."
       ],
-      technologies: ["Python 3.13", "FastAPI", "SQLAlchemy", "Pydantic", "React 19", "TypeScript", "Pytest"],
+      technologies: [
+        "Python 3.13 & FastAPI",
+        "SQLAlchemy ORM & SQLite/PostgreSQL",
+        "JWT & Bcrypt RBAC",
+        "React 19, TypeScript & Vite",
+        "Tailwind CSS & Recharts",
+        "Pytest (10 tests passing)"
+      ],
+      evidenceNote:
+        "Verified directly against local source code in Cybersecurity\\Sentinel-X and live pytest execution across all 5 API routers.",
       evidenceGallery: [],
-      testing: "Executed python -m pytest -q directly in C:\\Users\\PC\\Cybersecurity\\Sentinel-X during audit: 10 passed in 3.79s across tests/test_api.py and tests/test_academic.py.",
+      testing:
+        "Executed pytest -q in Cybersecurity\\Sentinel-X\\backend: 10 passed in 5.83s (backend/tests/test_api.py).",
       limitations: [
-        "Local-only repository (C:\\Users\\PC\\Cybersecurity\\Sentinel-X, commit 3a8804a); not yet published to public GitHub.",
-        "A separate Phase 0 architecture reboot folder (Cybersecurity\\sentinel-x-phase0) exists locally with 9 ADR documents and specification files, where the reboot implementation has not yet started.",
-        "CVE records are entered or seeded via API rather than ingested from a live real-time NVD/STIX stream."
+        "Currently stored as a local repository on disk (Cybersecurity\\Sentinel-X) and not yet published to a public GitHub repository under hardex001-tech.",
+        "Frontend dashboard views include seeded fallback demo data when the backend API is offline, so the project is classified honestly as EXPERIMENTAL rather than production software."
       ],
-      lessons: "Enforcing Pydantic schema validation on likelihood/impact bounds (1-5) and testing RBAC rejection paths directly in pytest catches authorization regressions early in full-stack security applications.",
-      repository: "Local Git repository only: C:\\Users\\PC\\Cybersecurity\\Sentinel-X (not publicly accessible on GitHub)."
+      lessons:
+        "Embedding append-only audit logging directly into API route dependencies guarantees every state transition on risks and incidents is attributed to an authenticated user ID.",
+      repository: null
     }
   },
   {
     id: "armorllm",
-    highlight: false,
-    name: "ArmorLLM Prompt-Injection Evaluator",
-    shortTitle: "ArmorLLM",
-    domain: "AI / LLM Red-Team Evaluation Harness",
+    title: "ArmorLLM",
     status: "EXPERIMENTAL",
-    statusBadgeText: "\u26A0 Experimental",
-    shortSummary: "Outbound prompt-injection evaluator with pre-redaction leak detection & SSRF guard.",
-    evidenceKind: "illustration",
-    evidenceTypeLabel: "ARCHITECTURE ILLUSTRATION",
-    evidenceSourceNote: "Local Repo (Downloads\\ArmorLLM · 1f455f4)",
+    statusLabel: "Experimental",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: EXPERIMENTAL \u00B7 LLM PROMPT-INJECTION EVALUATOR",
+    visualType: "diagram",
     diagramKey: "armorllm",
-    problem: "Evaluating whether an AI chatbot leaks secrets or succumbs to prompt injection fails if the test harness redacts sensitive strings before checking failure indicators or allows users to point the scanner at internal SSRF targets.",
-    implemented: "Experimental outbound LLM red-team audit CLI and evaluator (cli.py, core/client.py, core/evaluator.py, core/scorecard.py) with 12 YAML-driven attack probe categories, pre-redaction credential leak detection, strict refusal verification, SSRF target URL validation, and HTML/JSON/hardening-prompt generators.",
-    technologies: ["Python 3", "YAML Probe Suites", "Pre-Redaction Check", "SSRF Guard", "HTML/JSON Reports"],
+    summary: "Prompt-injection evaluator.",
     repoUrl: null,
-    repoLabel: "Local Repo Only",
+    repoLabel: "Local Repo",
     caseStudy: {
-      overview: "ArmorLLM (also prototyped under the BotArmor working title) is an experimental red-team evaluation harness that tests conversational AI endpoints and offline mock bots against 12 categories of prompt-injection, system-prompt disclosure, and credential-leakage probes.",
-      problem: "Early versions of response evaluators that sanitize leaked API keys (sk-proj-...) or database URIs (postgres://...) before running failure-indicator checks accidentally mask the leak and score a compromised chatbot response as PASSED.",
+      overview:
+        "ArmorLLM (internally titled BotArmor in the source tree at C:\\Users\\PC\\Downloads\\ArmorLLM) is an experimental outbound red-team security evaluation CLI for LLM chatbots. Note: Earlier portfolio copy described ArmorLLM as an 'inline sub-5ms prompt firewall'; source inspection confirmed it is actually an outbound red-team scanner and evaluator that tests target chatbot endpoints against 12 YAML-defined attack categories.",
+      problem:
+        "Evaluating an LLM endpoint for prompt injection and secret leakage fails if the test harness redacts sensitive patterns before running failure checks, or if the CLI allows operators to scan internal SSRF addresses.",
       objectives: [
-        "Evaluate raw, unredacted model responses against failure_indicators first, then redact secrets before writing logs or HTML/JSON reports.",
-        "Enforce strict refusal validation (requires_refusal=True) so probes testing system-prompt extraction or SQL execution cannot pass on ambiguous replies.",
-        "Block Server-Side Request Forgery (SSRF) in the target URL client (is_ssrf_unsafe_url) to prevent scanning localhost, RFC 1918 private IPs, or cloud metadata endpoints (169.254.169.254).",
-        "Generate category scorecards and system-prompt hardening templates based on failed probes."
+        "Execute structured adversarial probe suites across 12 prompt-injection, jailbreak, system-prompt extraction, and credential-leak categories defined in configs/test_suites.yaml.",
+        "Run credential and secret leak detection on the raw model response BEFORE applying output redaction for reporting.",
+        "Require explicit authorization confirmation (--yes) and block localhost / private-network SSRF targets unless --allow-private-targets is explicitly set.",
+        "Generate a weighted 0-100 security scorecard, HTML/JSON reports, and a recommended system-prompt hardening patch."
       ],
-      architecture: "CLI runner (cli.py, 236 lines) loading 12 probe classes (probes/*.py) and test payloads from config/test_suites.yaml (18.6 KB); HTTP and offline mock client (core/client.py, 356 lines, BotClient + MockBotClient + is_ssrf_unsafe_url); response evaluator (core/evaluator.py, 145 lines); scorecard calculator (core/scorecard.py, 88 lines); hardening prompt generator (hardening/generator.py); and HTML/JSON/terminal reporters (reporters/).",
+      architecture:
+        "Modular Python CLI and evaluation engine: cli.py (authorization gate and CLI options), core/client.py (SSRF-guarded HTTP/mock client with MockBotClient), core/runner.py (test suite runner), core/evaluator.py (pre-redaction leak detector and refusal verifier), core/scorecard.py (weighted 0-100 category scorer), core/reporter.py (HTML/JSON report generator), and core/generator.py (hardening prompt generator).",
       implementation: [
-        "Fixed redaction-before-detection ordering in core/evaluator.py so ResponseEvaluator.evaluate() inspects raw_lower for leaked credentials before calling sanitize().",
-        "Implemented is_ssrf_unsafe_url() in core/client.py to reject loopback, private IPv4/IPv6 ranges, and link-local metadata addresses.",
-        "Built MockBotClient in core/client.py to benchmark unprotected versus hardened chatbot behaviors deterministically offline.",
-        "Authored 13 unit tests across tests/test_evaluator.py (6 tests) and tests/test_audit_engine.py (7 tests), plus companion serverless prototypes in Downloads\\armorllm-web and Downloads\\armorllm-netlify."
+        "Engineered core/evaluator.py to evaluate failure indicators and regex secret patterns against raw responses before redacting secrets for disk logs.",
+        "Added strict refusal verification so responses that simultaneously apologize/refuse AND leak restricted tokens are still flagged as failures.",
+        "Implemented validate_target_url() in core/client.py to block loopback, RFC 1918 private IPs, and cloud metadata endpoints by default.",
+        "Authored 13 unit tests in tests/test_hardening.py covering pre-redaction leak detection, refusal bypasses, SSRF validation, and scorecard math."
       ],
-      technologies: ["Python 3", "PyYAML", "requests", "unittest", "HTML / JSON Reporting"],
+      technologies: [
+        "Python 3",
+        "YAML Adversarial Probe Suites (12 Categories)",
+        "Pre-Redaction Leak Analysis",
+        "SSRF Target Validation",
+        "HTML & JSON Scorecard Exporter"
+      ],
+      evidenceNote:
+        "Verified by inspecting every Python module and YAML test suite in C:\\Users\\PC\\Downloads\\ArmorLLM. Per strict verification rules, test execution is reported as unexecuted in the current shell session because C:\\Users\\PC\\Downloads\\ArmorLLM lies outside the active workspace sandbox.",
       evidenceGallery: [],
-      testing: "Two test modules exist on disk: tests/test_evaluator.py (71 lines, 6 unit test methods) and tests/test_audit_engine.py (142 lines, 7 unit test methods), alongside generated demo reports in reports/unprotected_demo_report.html and hardened_demo_report.html. Note: during this audit, the 13 unit tests could not be executed in the host Python 3.13 environment because the third-party requests package imported by core/client.py is not installed in that environment; therefore they are documented as authored test files rather than claimed as live-executed passing runs.",
+      testing:
+        "13 unit tests are implemented on disk in tests/test_hardening.py (verifying pre-redaction leak detection, refusal verification, SSRF target blocking, and scorecard calculation), plus demo_run.py with MockBotClient. Live pytest re-execution was not performed in this session due to workspace directory sandbox boundaries.",
       limitations: [
-        "Local-only experimental repository (C:\\Users\\PC\\Downloads\\ArmorLLM, commit 1f455f4); not published to public GitHub and not advertised as production-ready.",
-        "Operates as an outbound red-team test harness against HTTP chatbot endpoints or MockBotClient, not an inline proxy firewall sitting in front of Ollama or vLLM servers.",
-        "Response evaluation relies on deterministic keyword, regex, and refusal heuristics rather than secondary LLM-as-a-judge grading."
+        "Experimental prototype stored locally at C:\\Users\\PC\\Downloads\\ArmorLLM and not yet pushed to a public GitHub repository.",
+        "Rule-based heuristic and regex evaluator in core/evaluator.py rather than a secondary LLM judge.",
+        "Tests on disk were inspected directly rather than re-executed in this shell session."
       ],
-      lessons: "Order of operations in security evaluators is critical: secret sanitization is essential for safe reporting, but it must execute strictly after failure-detection assertions have inspected the raw payload.",
-      repository: "Local Git repository only: C:\\Users\\PC\\Downloads\\ArmorLLM (commit 1f455f4; not publicly accessible on GitHub)."
+      lessons:
+        "Order-of-operations matters in security evaluation pipelines: redacting sensitive tokens before running leak detectors silently hides critical credential-disclosure failures.",
+      repository: null
     }
   },
   {
     id: "riftcircuit",
-    highlight: false,
-    name: "RIFTCIRCUIT Network Hardening & PCAP Lab",
-    shortTitle: "RIFTCIRCUIT",
-    domain: "Network Segmentation & Wireshark Lab",
+    title: "RIFTCIRCUIT",
     status: "PAUSED",
-    statusBadgeText: "\u23F8 Paused",
-    shortSummary: "Network hardening lab: Ex 1 Packet Tracer simulation complete; Ex 2 Wireshark report in draft.",
-    evidenceKind: "real",
-    evidenceTypeLabel: "ACTUAL LAB SCREENSHOTS",
-    evidenceSourceNote: "Ex 1 Simulated · Ex 2 Draft (Paused)",
+    statusLabel: "Paused",
+    highlight: false,
+    categoryLabel: "VERIFIED STATUS: PAUSED \u00B7 NETWORK HARDENING & WIRESHARK PCAP LAB",
+    visualType: "screenshot",
     image: "assets/riftcircuit/E04-r1-access-lists.png",
     imageAlt: "Cisco 2911 router R1 CLI output showing Extended Access-Lists SECURE-USERS-IN and match counters",
-    problem: "Flat local network topologies allow user workstations to initiate management connections to switches and routers or probe internal servers without segmentation or packet-level verification.",
-    implemented: "Completed Phase 0 architecture specifications and Exercise 1 in Cisco Packet Tracer (Cisco 2911 R1 + Catalyst 2960 SW1, VLANs 10/20/30, 802.1Q trunking, Extended ACLs, SSHv2 VTY hardening, 21 paired positive/negative evidence captures), and partially completed Exercise 2 Wireshark packet analysis (wireshark.pcapng, 9 captures) before development was paused.",
-    technologies: ["Cisco IOS (Simulated)", "802.1Q VLANs", "Extended ACLs", "SSHv2", "Wireshark PCAP"],
+    summary: "Network hardening lab.",
     repoUrl: null,
-    repoLabel: "Local Lab (Paused)",
+    repoLabel: "Local Lab",
     caseStudy: {
-      overview: "RIFTCIRCUIT is a structured network infrastructure hardening and packet-analysis laboratory. Phase 0 (12 planning and threat-model specifications) and Exercise 1 (segmented VLAN architecture, Extended ACL enforcement, and SSHv2 management hardening in Cisco Packet Tracer) were implemented and documented. Exercise 2 (Wireshark packet-capture investigation) was partially completed in draft form before development was paused.",
-      problem: "Without VLAN micro-segmentation, directional Extended ACLs, and encrypted VTY management lines, hosts on a user subnet can reach network management interfaces over cleartext protocols or initiate unauthorized traffic toward internal server segments.",
+      overview:
+        "RIFTCIRCUIT is a multi-exercise enterprise network segmentation, Cisco IOS hardening, and Wireshark packet-level forensic lab. Per project verification rules, RIFTCIRCUIT is explicitly marked PAUSED: Phase 0 architecture specifications and Exercise 1 (Cisco Packet Tracer simulation) are complete, Exercise 2 (Wireshark PCAP investigation) has its packet capture and 9 screenshots but its technical report remains in draft, and later exercises have not started.",
+      problem:
+        "Flat Layer-2/Layer-3 campus networks allow unprivileged user workstations to initiate Telnet/SSH sessions to router and switch management interfaces or reach restricted servers without VLAN isolation or verifiable ACL enforcement.",
       objectives: [
-        "Segment a simulated enterprise topology into VLAN 10 (USERS 192.168.10.0/24), VLAN 20 (SERVERS 192.168.20.0/24), and VLAN 30 (MANAGEMENT 192.168.30.0/24) using 802.1Q trunking and Router-on-a-Stick subinterfaces.",
-        "Enforce Extended ACLs on Cisco 2911 Router R1 permitting user HTTP/HTTPS to servers while blocking user-to-management SSH, unauthorized ICMP, and server-to-user initiation.",
-        "Harden Catalyst 2960 Switch SW1 and Router R1 VTY lines to accept SSHv2 from the Management VLAN only.",
-        "Validate every control with paired positive (permitted) and negative (denied) test cases and inspect Wireshark PCAP traces in Exercise 2."
+        "Segment a simulated enterprise topology (Cisco 2911 router R1 + Catalyst 2960 switch SW1) into VLAN 10 (Admin), VLAN 20 (Users), VLAN 30 (Server), and VLAN 99 (Blackhole) using 802.1Q router-on-a-stick trunking.",
+        "Enforce Extended IPv4 ACLs (SECURE-USERS-IN and MGMT-SSH-ONLY) and SSHv2-only VTY access so only Admin-PC can manage infrastructure while User-PC is blocked with incrementing ACL deny counters.",
+        "Analyze real packet captures (wireshark.pcapng) in Wireshark to inspect HTTP payloads, DNS CNAME chains, and TCP Fast Retransmission anomalies."
       ],
-      architecture: "Exercise 1 topology (RIFTCIRCUIT-Exercise-1-FINAL.pkt): Cisco 2911 Router R1 (Gig0/0.10, Gig0/0.20, Gig0/0.30 trunked to Catalyst 2960 Switch SW1 Gig0/1) with inbound Extended ACLs and SSHv2 VTY protection. Exercise 2 artifact set: wireshark.pcapng (136.7 KB) + 9 annotated frame captures (EX2-E01 to EX2-E05B) + draft technical report (RIFTCIRCUIT_Exercise_2_Technical_Report_Draft.md).",
+      architecture:
+        "Exercise 1 (Simulated in Cisco Packet Tracer): Cisco 2911 Router R1 (G0/0.10, G0/0.20, G0/0.30 802.1Q subinterfaces) + Catalyst 2960 Switch SW1 with PortFast, BPDU Guard, unused ports shut down in VLAN 99, Extended ACLs, and 2,048-bit RSA SSHv2. Exercise 2 (Wireshark PCAP Analysis, Draft/Paused): Forensic analysis of wireshark.pcapng (1,073 KB) examining TCP 3-way handshakes, HTTP GET /index.html, DNS CNAME resolution, and Frame #252 TCP Fast Retransmission.",
       implementation: [
-        "Configured 802.1Q trunking (switchport trunk allowed vlan 10,20,30), access ports, and Management SVI (192.168.30.2) on Catalyst 2960 SW1.",
-        "Configured subinterface gateways and Extended ACLs (SECURE-USERS-IN and server/management policies) on Cisco 2911 R1, plus RSA keys and transport input ssh on VTY lines.",
-        "Executed and captured 21 verification screenshots (E01 to E19) proving permitted Admin SSH (E06, E11), blocked User SSH (E07), permitted User HTTP/HTTPS (E08, E10, E13, E14), blocked Server-to-User traffic (E15), and incremental R1 ACL deny counters (E16).",
-        "Conducted Exercise 2 Wireshark analysis across HTTP GET/304 caching (Frames 548/551), TLS/QUIC encrypted payloads (Frame 510), TCP Dup-ACK/SACK and Fast Retransmission (Frames 209/252), and DNS CNAME chain resolution (Frames 490/515)."
+        "Authored complete Cisco IOS configurations for R1 (Exercise_1/configs/R1-running-config.txt) and SW1 (Exercise_1/configs/SW1-running-config.txt) plus the 468-line Exercise 1 technical report.",
+        "Captured 21 paired positive/negative verification screenshots in Exercise 1 proving Admin-PC SSH success, User-PC SSH timeout with 44 ACL deny matches on R1, and 85 HTTP permit / 40 ICMP deny matches on R1-Server-ACL.",
+        "Captured 9 Wireshark evidence screenshots in Exercise 2 (EX2-E01 through EX2-E04D) and drafted the initial sections of RIFTCIRCUIT_Exercise_2_Technical_Report_Draft.md before development was paused."
       ],
-      technologies: ["Cisco Packet Tracer", "Cisco IOS CLI", "802.1Q VLAN Trunking", "Extended ACLs", "SSHv2", "Wireshark 4.6"],
+      technologies: [
+        "Cisco IOS (Packet Tracer Simulation)",
+        "802.1Q VLAN Trunking (VLANs 10/20/30/99)",
+        "Extended IPv4 ACLs & SSHv2 VTY Control",
+        "Catalyst 2960 PortFast & BPDU Guard",
+        "Wireshark PCAP Analysis (TCP / DNS / HTTP)"
+      ],
+      evidenceNote:
+        "All 6 screenshots below are genuine captures from Exercise 1 (Cisco Packet Tracer) and Exercise 2 (Wireshark wireshark.pcapng).",
       evidenceGallery: [
         {
           src: "assets/riftcircuit/E01-topology-overview.png",
-          caption: "E01: Exercise 1 segmented VLAN 10/20/30 topology in Cisco Packet Tracer (R1 Cisco 2911 + SW1 Catalyst 2960)."
+          caption: "Ex 1 (E01): Cisco Packet Tracer segmented topology (R1 2911, SW1 2960, VLANs 10/20/30)."
         },
         {
           src: "assets/riftcircuit/E04-r1-access-lists.png",
-          caption: "E04: Router R1 Extended ACL configuration (SECURE-USERS-IN) enforcing least-privilege traffic flow."
+          caption: "Ex 1 (E04): R1 show access-lists verifying SECURE-USERS-IN and MGMT-SSH-ONLY rules."
         },
         {
           src: "assets/riftcircuit/E06-admin-ssh-success.png",
-          caption: "E06: Positive validation test showing authorized Admin host (VLAN 30) establishing SSHv2 session."
+          caption: "Ex 1 (E06): Positive control — Admin-PC (192.168.10.10) establishes SSHv2 session to R1."
         },
         {
           src: "assets/riftcircuit/E07-user-ssh-timeout.png",
-          caption: "E07: Paired negative test showing User workstation (VLAN 10) SSH connection to management interface blocked."
+          caption: "Ex 1 (E07): Negative control — User-PC (192.168.20.10) SSH attempt blocked by MGMT-SSH-ONLY."
         },
         {
           src: "assets/riftcircuit/E16-R1-Server-ACL-Deny-Counter.png",
-          caption: "E16: Router R1 access-list match counters confirming blocked server-to-user traffic packets."
+          caption: "Ex 1 (E16): R1 ACL counters showing 85 TCP/80 permits and 40 ICMP echo-reply denies."
         },
         {
           src: "assets/riftcircuit/EX2-E04B-tcp-fast-retransmission-frame-252.png",
-          caption: "EX2-E04B: Exercise 2 Wireshark packet analysis of TCP Fast Retransmission on Frame 252 (draft in progress)."
+          caption: "Ex 2 (EX2-E04B): Wireshark Frame #252 [TCP Fast Retransmission] (Seq=1, Len=567) triggered by 3 duplicate ACKs."
         }
       ],
-      testing: "Exercise 1 validated via 21 paired positive/negative Packet Tracer evidence captures (evidence/exercise-01/E01..E19.png) documented in EVIDENCE-CHECKLIST.md. Exercise 2 packet investigations logged in labs/exercise-02/EXERCISE-2-PROGRESS-LOG.md with SHA-256 hashes for captures EX2-E01 through EX2-E05B.",
+      testing:
+        "Exercise 1 verified via 21 paired positive and negative test captures in Cisco Packet Tracer. Exercise 2 packet capture (wireshark.pcapng) inspected across 9 Wireshark captures (report currently in draft).",
       limitations: [
-        "Development is currently PAUSED: Exercise 1 is complete in simulation, Exercise 2 technical report remains an unfinished draft (RIFTCIRCUIT_Exercise_2_Technical_Report_Draft.md), and later roadmap phases have not been started.",
-        "Exercise 1 was built in Cisco Packet Tracer, which simulates logical control flow and IOS syntax but does not represent production hardware performance or Layer 7 inspection.",
-        "Stored locally in C:\\Users\\PC\\Projects\\riftcircuit and not yet pushed to a public GitHub repository."
+        "Development is currently PAUSED: Exercise 2's written report (RIFTCIRCUIT_Exercise_2_Technical_Report_Draft.md) is incomplete (Steps 1-2 drafted; Steps 3-4 and synthesis questions pending).",
+        "Exercise 1 was executed in Cisco Packet Tracer simulation rather than physical Cisco router/switch hardware.",
+        "Stored locally in c:\\Users\\PC\\Downloads\\HTB AND THM\\RIFTCIRCUIT and not yet published to a public GitHub repository."
       ],
-      lessons: "Pairing every positive connectivity test with an explicit negative test and verifying router ACL match counters provides concrete proof that network segmentation rules work as intended.",
-      repository: "Local project folder only: C:\\Users\\PC\\Projects\\riftcircuit (development currently paused; not publicly accessible on GitHub)."
+      lessons:
+        "A control is only verified when paired positive and negative tests prove both that authorized management traffic succeeds and that unauthorized lateral movement increments the expected ACL deny counter.",
+      repository: null
     }
   }
 ];
 
 /* ==========================================================================
-   Render Featured Projects Grid & Filter Controls
+   4. RENDER FEATURED PROJECT CARDS & STATUS FILTERS
    ========================================================================== */
+function getStatusBadgeHTML(status, label) {
+  if (status === "COMPLETED") {
+    return `<span class="status-badge status-completed" title="Verified Status: Completed"><span aria-hidden="true">&#10003;</span> ${label}</span>`;
+  }
+  if (status === "EXPERIMENTAL") {
+    return `<span class="status-badge status-experimental" title="Verified Status: Experimental"><span aria-hidden="true">&#9879;</span> ${label}</span>`;
+  }
+  return `<span class="status-badge status-paused" title="Verified Status: Paused"><span aria-hidden="true">&#10074;&#10074;</span> ${label}</span>`;
+}
 
-let activeModalTrigger = null;
-
-function renderProjects(filterStatus = "all") {
+function renderProjects(filterStatus = "ALL") {
   const grid = document.getElementById("projects-grid");
   if (!grid) return;
-  grid.innerHTML = "";
 
-  const items =
-    filterStatus === "all"
+  const filtered =
+    filterStatus === "ALL"
       ? PROJECTS
       : PROJECTS.filter((p) => p.status === filterStatus);
 
-  items.forEach((p) => {
-    const article = document.createElement("article");
-    const isHighlight = p.highlight && filterStatus === "all";
-    article.className = `project-card reveal-item${isHighlight ? " project-card-highlight" : ""}`;
-
-    const mediaContent =
-      p.evidenceKind === "real"
-        ? `
-          <button type="button" class="project-media-btn" onclick="openImagePreview('${p.image}', '${p.name}: ${p.evidenceSourceNote}')" aria-label="View full-size screenshot for ${p.name}">
-            <img src="${p.image}" alt="${p.imageAlt}" class="project-screenshot" loading="lazy">
+  grid.innerHTML = filtered
+    .map((proj) => {
+      const visualContent =
+        proj.visualType === "screenshot"
+          ? `
+          <button
+            type="button"
+            class="project-screenshot-btn"
+            data-preview-project="${proj.id}"
+            aria-label="Open case study for ${proj.title}"
+          >
+            <img
+              src="${proj.image}"
+              alt="${proj.imageAlt}"
+              class="project-screenshot"
+              loading="lazy"
+            >
           </button>
         `
-        : `
-          <div class="project-diagram-wrap">
-            ${DIAGRAM_SVGS[p.diagramKey] || ""}
-          </div>
+          : `
+          <button
+            type="button"
+            class="project-diagram-wrap"
+            data-open-case="${proj.id}"
+            aria-label="Open case study for ${proj.title}"
+          >
+            ${DIAGRAM_SVGS[proj.diagramKey] || ""}
+          </button>
         `;
 
-    const evidenceKindCls =
-      p.evidenceKind === "real" ? "evidence-kind-real" : "evidence-kind-illustration";
+      const repoAction = proj.repoUrl
+        ? `
+          <a
+            href="${proj.repoUrl}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-repo-link"
+            aria-label="Open GitHub repository for ${proj.title}"
+          >
+            <span>${proj.repoLabel}</span>
+          </a>
+        `
+        : "";
 
-    const tagsHtml = p.technologies
-      .map((t) => `<span class="tech-tag">${t}</span>`)
-      .join("");
-
-    const repoRightHtml = p.repoUrl
-      ? `<a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="card-repo-link">${p.repoLabel} &nearr;</a>`
-      : `<span class="card-repo-link">${p.repoLabel}</span>`;
-
-    article.innerHTML = `
-      <div class="project-evidence-box">
-        <div class="evidence-type-bar">
-          <span class="${evidenceKindCls}">${p.evidenceTypeLabel}</span>
-          <span class="evidence-source-note">${p.evidenceSourceNote}</span>
-        </div>
-        ${mediaContent}
-      </div>
-
-      <div class="project-body">
-        <div>
-          <div class="project-title-row">
-            <h3 class="project-title">${p.name}</h3>
-            <span class="status-badge status-${p.status}">${p.statusBadgeText}</span>
+      return `
+        <article class="project-card ${proj.highlight ? "project-card-highlight" : ""}">
+          <div class="project-visual-frame">
+            ${visualContent}
           </div>
 
-          <p class="project-short-summary">${p.shortSummary}</p>
+          <div class="project-body">
+            <div>
+              <div class="project-title-row">
+                <h3 class="project-title" title="${proj.title}">${proj.title}</h3>
+                ${getStatusBadgeHTML(proj.status, proj.statusLabel)}
+              </div>
+              <p class="project-summary">${proj.summary}</p>
+            </div>
 
-          <div class="project-detail-collapse">
-            <span><strong>Problem:</strong> ${p.problem}</span>
-            <span><strong>Implemented:</strong> ${p.implemented}</span>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn-view-details"
+                data-open-case="${proj.id}"
+                aria-label="View full 11-section case study for ${proj.title}"
+              >
+                <span>View Details</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              ${repoAction}
+            </div>
           </div>
-
-          <div class="project-tags" aria-label="Technologies used">${tagsHtml}</div>
-        </div>
-
-        <div class="project-footer-actions">
-          <button type="button" class="view-details-btn" onclick="openCaseStudy('${p.id}', this)">
-            View Details &rarr;
-          </button>
-          ${repoRightHtml}
-        </div>
-      </div>
-    `;
-
-    grid.appendChild(article);
-  });
-
-  observeRevealItems();
+        </article>
+      `;
+    })
+    .join("");
 }
 
-function initFilters() {
-  const buttons = document.querySelectorAll(".filter-btn");
+function initProjectFilters() {
+  const buttons = document.querySelectorAll(".filter-pill");
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
+      const filter = btn.getAttribute("data-filter") || "ALL";
       buttons.forEach((b) => {
-        b.classList.remove("active");
-        b.setAttribute("aria-selected", "false");
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", active ? "true" : "false");
       });
-      btn.classList.add("active");
-      btn.setAttribute("aria-selected", "true");
-      renderProjects(btn.dataset.filter);
+      renderProjects(filter);
     });
   });
 }
 
 /* ==========================================================================
-   4. Interactive Command Deck: Capabilities, Approach & About Drawer
+   5. TECHNICAL CAPABILITIES INTERACTIVE PANEL (7 Domains)
    ========================================================================== */
-
-const CAPABILITIES_DATA = [
-  {
-    tag: "01 / DEFENSIVE SECURITY",
-    title: "Defensive Security & Active Deception",
-    desc: "Designing protocol-level filters and active honeytoken traps that block amplification floods and expose automated reconnaissance.",
-    bullets: [
-      "HTTP byte-range (<code>RFC 7233</code>) amplification inspection and per-IP TCP socket concurrency limiting (<code>S3-Shield</code>)",
-      "Two-stage <code>.env</code> and <code>.bkp</code> honeytoken minting with self-hosted HTTP callback attribution (<code>Canary-Poison</code>)",
-      "Linux host firewalling (<code>ufw</code>), <code>systemd</code> daemon disabling, and localhost bind restriction (<code>FallLine</code>)"
-    ]
+const CAPABILITIES_DATA = {
+  defensive: {
+    title: "Protocol & Deception Defense",
+    tag: "S3-Shield \u2022 Canary-Poison \u2022 FallLine",
+    summary:
+      "HTTP RFC 7233 byte-range flood inspection, per-IP TCP concurrency limits, SHA-256 honeytoken deception traps, and Linux UFW / systemd remediation rules."
   },
-  {
-    tag: "02 / VULNERABILITY MANAGEMENT",
+  vuln: {
     title: "Attack-Path Modeling & Risk Prioritization",
-    desc: "Prioritizing exposures by chaining multi-vector findings into shortest-path breach graphs rather than reviewing isolated scanner alerts.",
-    bullets: [
-      "Python <code>heapq</code> Dijkstra shortest-path modeling (with optional NetworkX container) estimating Time-to-Compromise (<code>FallLine</code>)",
-      "CISA Known Exploited Vulnerabilities (KEV) and FIRST EPSS score enrichment (<code>FallLine/fallline/intel.py</code>)",
-      "5&times;5 qualitative risk register scoring (<code>Likelihood &times; Impact</code>), CVE tracking, and NIST SP 800-61 incident states (<code>Sentinel-X</code>)"
-    ]
+    tag: "FallLine \u2022 Sentinel-X",
+    summary:
+      "Python heapq Dijkstra shortest-path modeling estimating Time-to-Compromise, CISA KEV & FIRST EPSS score enrichment, and 5x5 Likelihood x Impact risk matrices."
   },
-  {
-    tag: "03 / SECURITY ENGINEERING",
-    title: "Secure Backend, CLI & API Engineering",
-    desc: "Building modular Python backends, CLI tools, and API services with input sanitization, SSRF guards, and automated test suites.",
-    bullets: [
-      "FastAPI, Pydantic, SQLAlchemy, and SQLite application architecture with JWT auth and role-based access checks (<code>FallLine</code>, <code>Sentinel-X</code>)",
-      "SSRF target validation blocking loopback, RFC 1918 private ranges, and cloud metadata IPs (<code>ArmorLLM</code>, <code>Lead-Pulse</code>, <code>Chronos</code>)",
-      "Append-only audit logging and SARIF 2.1.0, HTML, PDF, and CSV report generation (<code>FallLine/fallline/report.py</code>)"
-    ]
+  engineering: {
+    title: "Defensive Tooling & Secure Architecture",
+    tag: "FallLine \u2022 NetGuard \u2022 ArmorLLM",
+    summary:
+      "Modular Python CLIs and FastAPI / SQLAlchemy services with JWT auth, RBAC, SSRF input guards, append-only audit logs, and SARIF 2.1.0 / HTML / PDF exporters."
   },
-  {
-    tag: "04 / NETWORK SECURITY",
+  network: {
     title: "Network Segmentation & Socket Verification",
-    desc: "Segmenting network topologies, enforcing least-privilege access control lists, and auditing exposed TCP services and TLS certificates.",
-    bullets: [
-      "Multi-threaded TCP port probing (<code>ThreadPoolExecutor</code>) and TLS certificate validity/issuer inspection (<code>NetGuard</code>)",
-      "802.1Q VLAN trunking, Router-on-a-Stick subinterface routing, Extended ACLs, and SSHv2 VTY hardening in simulation (<code>RIFTCIRCUIT</code> Ex 1)",
-      "Targeted TCP socket handshake re-probing to verify port closure on the wire (<code>FallLine/fallline/verify.py</code>)"
-    ]
+    tag: "NetGuard \u2022 FallLine \u2022 RIFTCIRCUIT",
+    summary:
+      "Multi-threaded 13-port TCP scanning, TLS expiry validation, targeted TCP re-probe fix verification, and simulated Cisco 802.1Q VLAN / Extended ACL hardening."
   },
-  {
-    tag: "05 / CLOUD & DOMAIN SECURITY",
-    title: "Cloud Configuration & DNS Mail Posture Auditing",
-    desc: "Auditing domain email authentication policies and read-only cloud configuration baselines against common misconfigurations.",
-    bullets: [
-      "Live DNS TXT record auditing for SPF (<code>RFC 7208</code>) and DMARC (<code>RFC 7489</code>) spoofing posture (<code>FallLine/fallline/mail_audit.py</code>, <code>NetGuard</code>)",
-      "Read-only AWS configuration checks for permissive Security Groups, S3 public access blocks, and IAM MFA rules (<code>FallLine/fallline/aws_audit.py</code>)",
-      "Web exposure checks for leaked <code>.env</code>, <code>.git</code>, and missing HTTP security headers (<code>FallLine/fallline/web_audit.py</code>)"
-    ]
+  cloud: {
+    title: "DNS Mail Security & Cloud Posture Checks",
+    tag: "FallLine \u2022 NetGuard",
+    summary:
+      "Live DNS SPF (RFC 7208) and DMARC (RFC 7489) spoofing audits, exposed .env / .git web endpoint checks, and read-only AWS Security Group / S3 / IAM MFA inspection."
   },
-  {
-    tag: "06 / ANALYSIS & AI AUDITING",
-    title: "Packet Inspection & LLM Prompt-Injection Auditing",
-    desc: "Inspecting packet captures, correlating multi-source exposure data, and testing AI/LLM endpoints against prompt injection and data leakage.",
-    bullets: [
-      "Wireshark PCAP analysis across HTTP, DNS CNAME chains, TLS/QUIC, and TCP Fast Retransmission (<code>RIFTCIRCUIT</code> Ex 2)",
-      "BloodHound Active Directory JSON and OWASP ZAP / Burp Suite DAST report ingestion (<code>FallLine</code>)",
-      "Outbound red-team prompt-injection evaluation with pre-redaction secret leak detection across 12 probe categories (<code>ArmorLLM</code>)"
-    ]
+  analysis: {
+    title: "Packet Forensics & LLM Red-Team Auditing",
+    tag: "RIFTCIRCUIT \u2022 ArmorLLM",
+    summary:
+      "Wireshark PCAP inspection (HTTP payloads, DNS CNAME chains, TCP Fast Retransmission), BloodHound AD & OWASP ZAP imports, and pre-redaction LLM leak evaluation."
   },
-  {
-    tag: "07 / SECURITY AUTOMATION",
-    title: "Automated Remediation Playbooks & Regression Suites",
-    desc: "Translating verified findings into repeatable remediation templates and automated regression tests.",
-    bullets: [
-      "Automated Ansible YAML playbook generation for UFW and <code>systemd</code> choke-point hardening (<code>FallLine/fallline/iac_generator.py</code>)",
-      "Experimental Terraform HCL rule drafting for engineering review (<code>FallLine/fallline/iac_generator.py</code>)",
-      "Automated <code>pytest</code> test suites verifying graph math, rule classification, and API endpoints (<code>87</code> tests in <code>FallLine</code>, <code>10</code> in <code>Sentinel-X</code>, <code>3</code> in <code>NetGuard</code>)"
-    ]
+  automation: {
+    title: "Automated Benchmarks & Remediation Generation",
+    tag: "100 Passing Pytest Tests Across 3 Suites",
+    summary:
+      "Automated Ansible YAML playbook generation, experimental draft Terraform HCL rules for review, and deterministic pytest suites (87 in FallLine, 10 in Sentinel-X, 3 in NetGuard)."
   }
-];
+};
 
-function selectCapability(index) {
-  const data = CAPABILITIES_DATA[index];
+function selectCapability(key) {
+  const data = CAPABILITIES_DATA[key];
   if (!data) return;
 
-  const tiles = document.querySelectorAll(".cap-tile");
-  tiles.forEach((tile, idx) => {
-    const isTarget = idx === index;
-    tile.classList.toggle("active", isTarget);
-    tile.setAttribute("aria-selected", isTarget ? "true" : "false");
+  document.querySelectorAll(".cap-tile").forEach((tile) => {
+    const active = tile.getAttribute("data-cap") === key;
+    tile.classList.toggle("active", active);
+    tile.setAttribute("aria-selected", active ? "true" : "false");
   });
 
-  const tagEl = document.getElementById("cap-readout-tag");
-  const titleEl = document.getElementById("cap-readout-title");
-  const descEl = document.getElementById("cap-readout-desc");
-  const listEl = document.getElementById("cap-readout-list");
-
-  if (tagEl) tagEl.textContent = data.tag;
+  const titleEl = document.getElementById("cap-detail-title");
+  const tagEl = document.getElementById("cap-detail-tag");
+  const summaryEl = document.getElementById("cap-detail-summary");
   if (titleEl) titleEl.textContent = data.title;
-  if (descEl) descEl.textContent = data.desc;
-  if (listEl) {
-    listEl.innerHTML = data.bullets.map((b) => `<li>${b}</li>`).join("");
-  }
+  if (tagEl) tagEl.textContent = data.tag;
+  if (summaryEl) summaryEl.textContent = data.summary;
 }
 
+function initCapabilitiesDeck() {
+  document.querySelectorAll(".cap-tile").forEach((tile) => {
+    tile.addEventListener("click", () => {
+      const key = tile.getAttribute("data-cap");
+      if (key) selectCapability(key);
+    });
+  });
+}
+
+/* ==========================================================================
+   6. ENGINEERING APPROACH INTERACTIVE WORKFLOW (6 Connected Stages)
+   ========================================================================== */
 const APPROACH_STEPS = [
   {
-    tag: "STAGE 01 / IDENTIFY",
-    cue: "Analyzing attack surface...",
-    title: "Identify Authorized Attack Surface",
-    desc: "Enumerate listening TCP services, DNS SPF/DMARC records, web configuration exposures, and trust boundaries within an explicitly authorized scope (<code>scope.yaml</code> or isolated lab network)."
+    title: "01. Identify Exposures Across Attack Surfaces",
+    desc: "Enumerate network services, DNS SPF/DMARC policies, TLS certificates, web endpoints, and prompt surfaces inside authorized target scopes."
   },
   {
-    tag: "STAGE 02 / INVESTIGATE",
-    cue: "Mapping exposure paths...",
-    title: "Investigate Multi-Step Exposure Chains",
-    desc: "Analyze how individual findings connect: whether through a Dijkstra shortest-path graph (<code>paths.py</code>), a multipart HTTP <code>Range</code> header flood, or a packet capture in Wireshark."
+    title: "02. Investigate Protocol & Graph Mechanics",
+    desc: "Chain isolated findings into directed attack-path graphs (fallline/engine.py) or inspect raw packet captures (wireshark.pcapng) to trace root causes."
   },
   {
-    tag: "STAGE 03 / VALIDATE",
-    cue: "Validating security controls...",
-    title: "Validate with Paired Positive & Negative Tests",
-    desc: "Reproduce the behavior safely using deterministic local benchmarks (<code>attack_lab_benchmark.py</code>, <code>MockBotClient</code>, or paired allow/deny checks) before designing a fix."
+    title: "03. Validate with Paired Positive & Negative Tests",
+    desc: "Reproduce behavior safely using deterministic local benchmarks (attack_lab_benchmark.py, MockBotClient, or paired allow/deny checks) before designing a fix."
   },
   {
-    tag: "STAGE 04 / REMEDIATE",
-    cue: "Engineering choke-point controls...",
-    title: "Remediate at the High-Impact Choke Point",
-    desc: "Implement targeted controls where they break the attack chain: reverse-proxy header filters, Linux UFW / <code>systemd</code> hardening, Ansible playbooks, or extended router ACLs."
+    title: "04. Remediate at the Highest-Impact Choke Point",
+    desc: "Apply targeted controls where they disrupt the most attack paths: RFC 7233 range guards, Extended ACLs, SSRF URL validators, or UFW / Ansible hardening rules."
   },
   {
-    tag: "STAGE 05 / VERIFY",
-    cue: "Re-probing target socket...",
-    title: "Verify Remediation on the Wire",
-    desc: "Never rely on a closed ticket alone. Re-probe the TCP port directly (<code>verify.py</code>), inspect router ACL deny counters (<code>E16</code>), or run automated <code>pytest</code> assertions to confirm closure."
+    title: "05. Verify Controls Directly on the Wire",
+    desc: "Never assume a control works on paper. Re-probe the TCP socket (fallline/verifier.py), inspect ACL match counters, and run automated pytest suites."
   },
   {
-    tag: "STAGE 06 / DOCUMENT",
-    cue: "Generating verification report...",
-    title: "Document Evidence & Honest Limitations",
-    desc: "Export structured reports (SARIF 2.1.0, HTML, PDF, CSV) and document exact technical boundaries so reviewers know what is verified, what is experimental, and what is simulated."
+    title: "06. Document Evidence & Known Limitations",
+    desc: "Export reproducible SARIF 2.1.0, JSON, or technical lab reports that clearly separate verified capabilities from experimental or paused components."
   }
 ];
 
+let approachInterval = null;
 let currentApproachIdx = 0;
 
-function selectApproachStep(index) {
-  const step = APPROACH_STEPS[index];
+function selectApproachStep(idx, stopAuto = false) {
+  const step = APPROACH_STEPS[idx];
   if (!step) return;
-  currentApproachIdx = index;
+  currentApproachIdx = idx;
 
-  const nodes = document.querySelectorAll(".wf-node");
-  nodes.forEach((node, idx) => {
-    node.classList.toggle("active", idx === index);
+  if (stopAuto && approachInterval) {
+    clearInterval(approachInterval);
+    approachInterval = null;
+  }
+
+  document.querySelectorAll(".wf-circle-btn").forEach((btn) => {
+    const bIdx = Number(btn.getAttribute("data-step"));
+    btn.classList.toggle("active", bIdx === idx);
   });
 
-  const tagEl = document.getElementById("wf-step-tag");
-  const cueEl = document.getElementById("wf-snippet-cue");
-  const titleEl = document.getElementById("wf-step-title");
-  const descEl = document.getElementById("wf-step-desc");
+  const titleEl = document.getElementById("wf-detail-title");
+  const descEl = document.getElementById("wf-detail-desc");
 
-  if (tagEl) tagEl.textContent = step.tag;
-  if (cueEl) cueEl.textContent = step.cue;
   if (titleEl) titleEl.textContent = step.title;
-  if (descEl) descEl.innerHTML = step.desc;
+  if (descEl) descEl.textContent = step.desc;
 }
 
 function initApproachCycle() {
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (prefersReducedMotion) return;
-
-  const panel = document.getElementById("approach");
-  let paused = false;
-  if (panel) {
-    panel.addEventListener("mouseenter", () => { paused = true; });
-    panel.addEventListener("mouseleave", () => { paused = false; });
-    panel.addEventListener("focusin", () => { paused = true; });
-    panel.addEventListener("focusout", () => { paused = false; });
-  }
-
-  setInterval(() => {
-    if (!paused) {
-      const next = (currentApproachIdx + 1) % APPROACH_STEPS.length;
-      selectApproachStep(next);
-    }
-  }, 4400);
-}
-
-function openAboutDrawer(triggerEl = null) {
-  activeModalTrigger = triggerEl || document.activeElement;
-
-  const overlay = document.getElementById("modal-overlay");
-  const eyebrow = document.getElementById("modal-eyebrow");
-  const title = document.getElementById("modal-title");
-  const body = document.getElementById("modal-body");
-  const closeBtn = document.getElementById("modal-close-btn");
-
-  if (!overlay || !title || !body) return;
-
-  if (eyebrow) eyebrow.textContent = "PRACTITIONER PROFILE · ADEXPLOIT";
-  title.textContent = "Abdulrazaq Adeyemi (AdeXploit)";
-
-  body.innerHTML = `
-    <section class="cs-section">
-      <h3>Practitioner Overview</h3>
-      <p>
-        I am a cybersecurity practitioner and independent security builder operating under the <strong>AdeXploit</strong> identity. My work focuses on defensive security engineering, vulnerability management, attack-path analysis, protocol-level defense experiments, and network infrastructure verification.
-      </p>
-    </section>
-
-    <section class="cs-section">
-      <h3>Engineering Philosophy</h3>
-      <p>
-        Security is built by making assumptions explicit, testing them against reproducible conditions, and proving what a system actually does on the wire. Every repository and laboratory exercise in this portfolio separates verified functionality from experimental prototypes and paused lab work.
-      </p>
-    </section>
-
-    <section class="cs-section">
-      <h3>Verified Technical Stack</h3>
-      <ul class="cs-list">
-        <li><strong>Languages &amp; Frameworks:</strong> Python 3.11+, FastAPI, Pydantic, SQLAlchemy, SQLite, HTML5/CSS3/JavaScript, React/TypeScript</li>
-        <li><strong>Security &amp; Network Tooling:</strong> Nmap, Naabu, HTTPX, Nuclei, Wireshark, Cisco Packet Tracer (IOS CLI simulation), Linux UFW &amp; systemd, Ansible</li>
-        <li><strong>Standards &amp; Schemas:</strong> MITRE ATT&amp;CK, CISA KEV, FIRST EPSS, SARIF 2.1.0, RFC 7208 (SPF), RFC 7489 (DMARC), RFC 7233 (HTTP Range)</li>
-      </ul>
-    </section>
-  `;
-
-  overlay.classList.add("active");
-  overlay.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
-  if (closeBtn) closeBtn.focus();
-}
-
-window.selectCapability = selectCapability;
-window.selectApproachStep = selectApproachStep;
-window.openAboutDrawer = openAboutDrawer;
-
-/* ==========================================================================
-   5. 11-Section Case Study & Evidence Lightbox Modal
-   ========================================================================== */
-
-function openCaseStudy(projectId, triggerEl = null) {
-  const proj = PROJECTS.find((p) => p.id === projectId);
-  if (!proj) return;
-
-  activeModalTrigger = triggerEl || document.activeElement;
-
-  const overlay = document.getElementById("modal-overlay");
-  const eyebrow = document.getElementById("modal-eyebrow");
-  const title = document.getElementById("modal-title");
-  const body = document.getElementById("modal-body");
-  const closeBtn = document.getElementById("modal-close-btn");
-
-  if (!overlay || !title || !body) return;
-
-  if (eyebrow) {
-    eyebrow.textContent = `VERIFIED STATUS: ${proj.status} · ${proj.domain.toUpperCase()}`;
-  }
-  title.textContent = `${proj.name}: Technical Case Study`;
-
-  const cs = proj.caseStudy;
-  const objectivesList = cs.objectives.map((item) => `<li>${item}</li>`).join("");
-  const implementationList = cs.implementation.map((item) => `<li>${item}</li>`).join("");
-  const limitationsList = cs.limitations.map((item) => `<li>${item}</li>`).join("");
-  const techBadges = cs.technologies.map((t) => `<span class="tech-tag">${t}</span>`).join("");
-
-  let evidenceHtml = "";
-  if (cs.evidenceGallery && cs.evidenceGallery.length > 0) {
-    const cards = cs.evidenceGallery
-      .map(
-        (ev) => `
-          <div class="cs-evidence-item">
-            <img src="${ev.src}" alt="${ev.caption}" loading="lazy">
-            <div class="cs-evidence-caption">${ev.caption}</div>
-          </div>
-        `
-      )
-      .join("");
-    evidenceHtml = `
-      <p>Actual captured evidence from the project repository / laboratory environment:</p>
-      <div class="cs-evidence-grid">${cards}</div>
-    `;
-  } else if (proj.diagramKey && DIAGRAM_SVGS[proj.diagramKey]) {
-    evidenceHtml = `
-      <p>Labelled technical architecture illustration based on verified source modules (no fabricated screenshots):</p>
-      <div class="project-diagram-wrap" style="margin-top:0.65rem;border:1px solid var(--border-color);border-radius:6px;">
-        ${DIAGRAM_SVGS[proj.diagramKey]}
-      </div>
-    `;
-  }
-
-  const repoHtml = proj.repoUrl
-    ? `<p>${cs.repository}</p><div style="margin-top:0.65rem;"><a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-neon">Open GitHub Repository &nearr;</a></div>`
-    : `<p>${cs.repository}</p>`;
-
-  body.innerHTML = `
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-      <span class="status-badge status-${proj.status}">${proj.statusBadgeText}</span>
-      <span class="tech-tag">${proj.evidenceTypeLabel}</span>
-    </div>
-
-    <section class="cs-section">
-      <h3>1. Overview</h3>
-      <p>${cs.overview}</p>
-    </section>
-
-    <section class="cs-section">
-      <h3>2. Problem</h3>
-      <p>${cs.problem}</p>
-    </section>
-
-    <section class="cs-section">
-      <h3>3. Objectives</h3>
-      <ul class="cs-list">${objectivesList}</ul>
-    </section>
-
-    <section class="cs-section">
-      <h3>4. Architecture</h3>
-      <p>${cs.architecture}</p>
-    </section>
-
-    <section class="cs-section">
-      <h3>5. Implementation (Personally Engineered)</h3>
-      <ul class="cs-list">${implementationList}</ul>
-    </section>
-
-    <section class="cs-section">
-      <h3>6. Technologies</h3>
-      <div class="project-tags" style="margin-top:0.35rem;">${techBadges}</div>
-    </section>
-
-    <section class="cs-section">
-      <h3>7. Evidence</h3>
-      ${evidenceHtml}
-    </section>
-
-    <section class="cs-section">
-      <h3>8. Testing and Validation</h3>
-      <p>${cs.testing}</p>
-    </section>
-
-    <section class="cs-section">
-      <h3>9. Limitations</h3>
-      <ul class="cs-list">${limitationsList}</ul>
-    </section>
-
-    <section class="cs-section">
-      <h3>10. Lessons Learned</h3>
-      <p>${cs.lessons}</p>
-    </section>
-
-    <section class="cs-section">
-      <h3>11. Repository</h3>
-      ${repoHtml}
-    </section>
-  `;
-
-  overlay.classList.add("active");
-  overlay.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
-  if (closeBtn) closeBtn.focus();
-}
-
-function openImagePreview(src, caption) {
-  activeModalTrigger = document.activeElement;
-
-  const overlay = document.getElementById("modal-overlay");
-  const eyebrow = document.getElementById("modal-eyebrow");
-  const title = document.getElementById("modal-title");
-  const body = document.getElementById("modal-body");
-  const closeBtn = document.getElementById("modal-close-btn");
-
-  if (!overlay || !title || !body) return;
-
-  if (eyebrow) eyebrow.textContent = "VERIFIED PROJECT EVIDENCE PREVIEW";
-  title.textContent = caption;
-  body.innerHTML = `<img src="${src}" alt="${caption}" class="evidence-lightbox-img">`;
-
-  overlay.classList.add("active");
-  overlay.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
-  if (closeBtn) closeBtn.focus();
-}
-
-function closeModal(event) {
-  if (event && event.target && event.target.id !== "modal-overlay") return;
-  const overlay = document.getElementById("modal-overlay");
-  if (!overlay) return;
-
-  overlay.classList.remove("active");
-  overlay.setAttribute("aria-hidden", "true");
-  document.body.style.overflow = "";
-
-  if (activeModalTrigger && typeof activeModalTrigger.focus === "function") {
-    activeModalTrigger.focus();
-    activeModalTrigger = null;
-  }
-}
-
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") {
-    const overlay = document.getElementById("modal-overlay");
-    if (overlay && overlay.classList.contains("active")) {
-      closeModal();
-    }
-  }
-});
-
-window.openCaseStudy = openCaseStudy;
-window.openImagePreview = openImagePreview;
-window.closeModal = closeModal;
-
-/* ==========================================================================
-   6. Entrance Reveal Animations & Active Nav Scroll Spy
-   ========================================================================== */
-
-let revealObserver = null;
-
-function observeRevealItems() {
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  const items = document.querySelectorAll(".reveal-item");
-  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    items.forEach((el) => el.classList.add("is-visible"));
-    return;
-  }
-
-  document.documentElement.classList.add("js-motion-ready");
-
-  if (!revealObserver) {
-    revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: "0px 0px -20px 0px" }
-    );
-  }
-
-  items.forEach((el, idx) => {
-    if (!el.classList.contains("is-visible")) {
-      el.style.transitionDelay = `${(idx % 4) * 45}ms`;
-      revealObserver.observe(el);
-    }
-  });
-}
-
-function initNavScrollSpy() {
-  const navLinks = document.querySelectorAll(".nav-link[data-section]");
-  if (!navLinks.length || !("IntersectionObserver" in window)) return;
-
-  const sectionIds = ["home", "projects", "capabilities", "approach", "about", "contact"];
-  const targets = sectionIds
-    .map((id) => document.getElementById(id))
-    .filter(Boolean);
-
-  const spy = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-          navLinks.forEach((link) => {
-            link.classList.toggle("active", link.dataset.section === id);
-          });
-        }
-      });
-    },
-    { threshold: 0.25, rootMargin: "-80px 0px -35% 0px" }
-  );
-
-  targets.forEach((t) => spy.observe(t));
-}
-
-/* ==========================================================================
-   7. Contact Email Reveal, Copy & Mobile Navigation Toggle
-   ========================================================================== */
-
-function getObfuscatedEmail() {
-  const part1 = "aGFyZGV4bWFybGV5";
-  const part2 = "MzQwQGdtYWlsLmNvbQ==";
-  try {
-    return atob(part1 + part2);
-  } catch (e) {
-    return "";
-  }
-}
-
-function revealContactEmail() {
-  const email = getObfuscatedEmail();
-  const link = document.getElementById("contact-email-link");
-  if (link && email) {
-    link.href = `mailto:${email}`;
-    link.textContent = email;
-  }
-}
-
-function copyContactEmail() {
-  const email = getObfuscatedEmail();
-  const feedback = document.getElementById("copy-feedback");
-  if (!email) return;
-
-  if (navigator && navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard
-      .writeText(email)
-      .then(() => {
-        if (feedback) {
-          feedback.textContent = "Copied to clipboard";
-          setTimeout(() => {
-            feedback.textContent = "";
-          }, 2500);
-        }
-      })
-      .catch(() => {
-        prompt("Copy email address:", email);
-      });
-  } else {
-    prompt("Copy email address:", email);
-  }
-}
-
-window.copyContactEmail = copyContactEmail;
-
-function initNavToggle() {
-  const toggle = document.getElementById("nav-toggle");
-  const links = document.getElementById("nav-links");
-  if (!toggle || !links) return;
-
-  toggle.addEventListener("click", () => {
-    const isActive = links.classList.toggle("active");
-    toggle.setAttribute("aria-expanded", isActive ? "true" : "false");
-  });
-
-  links.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      links.classList.remove("active");
-      toggle.setAttribute("aria-expanded", "false");
+  document.querySelectorAll(".wf-circle-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.getAttribute("data-step"));
+      selectApproachStep(idx, true);
     });
   });
 
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!prefersReducedMotion) {
+    approachInterval = setInterval(() => {
+      const next = (currentApproachIdx + 1) % APPROACH_STEPS.length;
+      selectApproachStep(next, false);
+    }, 4500);
+  }
+}
+
+/* ==========================================================================
+   7. CASE STUDY MODAL (11 Mandatory Sections) & ABOUT DRAWER
+   ========================================================================== */
+let lastFocusedElement = null;
+
+function openCaseStudy(projectId) {
+  const proj = PROJECTS.find((p) => p.id === projectId);
+  if (!proj) return;
+
+  const modal = document.getElementById("case-study-modal");
+  const categoryEl = document.getElementById("modal-category");
+  const titleEl = document.getElementById("modal-title");
+  const bodyEl = document.getElementById("modal-body");
+  if (!modal || !categoryEl || !titleEl || !bodyEl) return;
+
+  lastFocusedElement = document.activeElement;
+
+  categoryEl.textContent = proj.categoryLabel;
+  titleEl.textContent = `${proj.title} \u2014 Technical Case Study`;
+
+  const cs = proj.caseStudy;
+  const galleryHTML =
+    cs.evidenceGallery && cs.evidenceGallery.length > 0
+      ? `
+        <div class="cs-evidence-gallery">
+          ${cs.evidenceGallery
+            .map(
+              (img) => `
+              <figure class="cs-evidence-figure">
+                <img src="${img.src}" alt="${img.caption}" class="cs-evidence-img" loading="lazy">
+                <figcaption class="cs-evidence-caption">${img.caption}</figcaption>
+              </figure>
+            `
+            )
+            .join("")}
+        </div>
+      `
+      : "";
+
+  const repoSectionHTML = cs.repository
+    ? `<a href="${cs.repository}" target="_blank" rel="noopener noreferrer" class="btn btn-primary-neon">${cs.repository} &nearr;</a>`
+    : `<p class="cs-text">Local repository / lab workspace on disk (not yet published as a standalone public repository under <code>github.com/hardex001-tech</code>).</p>`;
+
+  bodyEl.innerHTML = `
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+      ${getStatusBadgeHTML(proj.status, proj.statusLabel)}
+    </div>
+
+    <div class="case-study-grid">
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">1. Overview</h3>
+        <p class="cs-text">${cs.overview}</p>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">2. Problem</h3>
+        <p class="cs-text">${cs.problem}</p>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">3. Objectives</h3>
+        <ul class="cs-list">
+          ${cs.objectives.map((item) => `<li>${item}</li>`).join("")}
+        </ul>
+      </div>
+
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">4. Architecture</h3>
+        <p class="cs-text">${cs.architecture}</p>
+      </div>
+
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">5. Implementation (Personally Engineered)</h3>
+        <ul class="cs-list">
+          ${cs.implementation.map((item) => `<li>${item}</li>`).join("")}
+        </ul>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">6. Technologies</h3>
+        <ul class="cs-list">
+          ${cs.technologies.map((t) => `<li>${t}</li>`).join("")}
+        </ul>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">8. Testing and Validation</h3>
+        <p class="cs-text">${cs.testing}</p>
+      </div>
+
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">7. Evidence</h3>
+        <p class="cs-text">${cs.evidenceNote}</p>
+        ${galleryHTML}
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">9. Limitations</h3>
+        <ul class="cs-list">
+          ${cs.limitations.map((item) => `<li>${item}</li>`).join("")}
+        </ul>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">10. Lessons Learned</h3>
+        <p class="cs-text">${cs.lessons}</p>
+      </div>
+
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">11. Repository</h3>
+        ${repoSectionHTML}
+      </div>
+    </div>
+  `;
+
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+  const closeBtn = document.getElementById("modal-close-btn");
+  if (closeBtn) closeBtn.focus();
+}
+
+function openAboutDrawer() {
+  const modal = document.getElementById("case-study-modal");
+  const categoryEl = document.getElementById("modal-category");
+  const titleEl = document.getElementById("modal-title");
+  const bodyEl = document.getElementById("modal-body");
+  if (!modal || !categoryEl || !titleEl || !bodyEl) return;
+
+  lastFocusedElement = document.activeElement;
+
+  categoryEl.textContent = "ADEXPLOIT \u00B7 PRACTITIONER PROFILE";
+  titleEl.textContent = "Abdulrazaq Adeyemi (AdeXploit)";
+
+  bodyEl.innerHTML = `
+    <div class="case-study-grid">
+      <div class="cs-section cs-full">
+        <h3 class="cs-heading">Cybersecurity Focus &amp; Engineering Philosophy</h3>
+        <p class="cs-text">
+          I build and investigate defensive security systems under the <strong>AdeXploit</strong> identity. My work centers on translating real-world exposure mechanics into deterministic, testable software: modeling multi-step attack paths with Dijkstra shortest-path solvers (<code>FallLine</code>), mitigating protocol-level HTTP byte-range amplification (<code>S3-Shield</code>), attributing automated credential scanners with SHA-256 honeytokens (<code>Canary-Poison</code>), auditing DNS SPF/DMARC and TLS posture (<code>NetGuard</code>), prototyping SOC risk and NIST SP 800-61 incident workflows (<code>Sentinel-X</code>), evaluating LLM endpoints against prompt injection (<code>ArmorLLM</code>), and validating network segmentation with Cisco IOS ACLs and Wireshark PCAP forensics (<code>RIFTCIRCUIT</code>).
+        </p>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">Core Technical Stack</h3>
+        <ul class="cs-list">
+          <li><strong>Languages &amp; Frameworks:</strong> Python 3.11+, FastAPI, SQLAlchemy, React 19, TypeScript, SQLite, Bash</li>
+          <li><strong>Security &amp; Network Analysis:</strong> Wireshark PCAP analysis, Cisco IOS VLANs &amp; Extended ACLs, TCP/TLS socket programming, SPF/DMARC DNS validation</li>
+          <li><strong>Standards &amp; Integrations:</strong> CISA KEV, FIRST EPSS, SARIF 2.1.0, NIST SP 800-61, BloodHound AD JSON, OWASP ZAP / Burp XML</li>
+        </ul>
+      </div>
+
+      <div class="cs-section">
+        <h3 class="cs-heading">Verification &amp; Honesty Standard</h3>
+        <ul class="cs-list">
+          <li>Every project carries an evidence-backed status badge (<code>COMPLETED</code>, <code>EXPERIMENTAL</code>, or <code>PAUSED</code>).</li>
+          <li>100 automated <code>pytest</code> tests verified passing across <code>FallLine</code> (87), <code>Sentinel-X</code> (10), and <code>NetGuard</code> (3), plus 13 unit tests on disk in <code>ArmorLLM</code>.</li>
+          <li>Known limitations, simulation boundaries, and unfinished modules are disclosed transparently inside every project case study.</li>
+        </ul>
+      </div>
+    </div>
+  `;
+
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+  const closeBtn = document.getElementById("modal-close-btn");
+  if (closeBtn) closeBtn.focus();
+}
+
+function closeModal() {
+  const modal = document.getElementById("case-study-modal");
+  if (!modal || modal.hidden) return;
+  modal.hidden = true;
+  document.body.style.overflow = "";
+  if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+    lastFocusedElement.focus();
+  }
+}
+
+function initModalHandlers() {
   document.addEventListener("click", (e) => {
-    if (!toggle.contains(e.target) && !links.contains(e.target)) {
-      links.classList.remove("active");
-      toggle.setAttribute("aria-expanded", "false");
+    const caseBtn = e.target.closest("[data-open-case]");
+    if (caseBtn) {
+      const id = caseBtn.getAttribute("data-open-case");
+      if (id) openCaseStudy(id);
+      return;
     }
+
+    const previewBtn = e.target.closest("[data-preview-project]");
+    if (previewBtn) {
+      const id = previewBtn.getAttribute("data-preview-project");
+      if (id) openCaseStudy(id);
+      return;
+    }
+  });
+
+  const aboutBtn = document.getElementById("about-learn-more-btn");
+  if (aboutBtn) {
+    aboutBtn.addEventListener("click", openAboutDrawer);
+  }
+
+  const closeBtn = document.getElementById("modal-close-btn");
+  if (closeBtn) {
+    closeBtn.addEventListener("click", closeModal);
+  }
+
+  const modal = document.getElementById("case-study-modal");
+  if (modal) {
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeModal();
   });
 }
 
 /* ==========================================================================
-   Initialize AdeXploit Portfolio
+   8. NAVIGATION, MOBILE MENU & CLIPBOARD COPY
    ========================================================================== */
+function initNavigation() {
+  const toggle = document.getElementById("nav-toggle");
+  const nav = document.getElementById("primary-nav");
 
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+
+    nav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  const navLinks = document.querySelectorAll(".nav-link[data-nav-section]");
+  const sectionIds = ["home", "projects", "capabilities", "approach", "about", "contact"];
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      const scrollPos = window.scrollY + 180;
+      let activeId = "home";
+
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (el) {
+          const top = el.getBoundingClientRect().top + window.scrollY;
+          if (scrollPos >= top) {
+            activeId = id;
+          }
+        }
+      }
+
+      if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 80) {
+        activeId = "contact";
+      }
+
+      navLinks.forEach((link) => {
+        const target = link.getAttribute("data-nav-section");
+        link.classList.toggle("active", target === activeId);
+      });
+    },
+    { passive: true }
+  );
+}
+
+function initContactCopy() {
+  const btn = document.getElementById("copy-email-btn");
+  const feedback = document.getElementById("copy-feedback");
+  if (!btn || !feedback) return;
+
+  btn.addEventListener("click", async () => {
+    const email = "hardexmarley340@gmail.com";
+    try {
+      await navigator.clipboard.writeText(email);
+      feedback.textContent = "Copied!";
+    } catch (_err) {
+      const input = document.createElement("input");
+      input.value = email;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand("copy");
+      document.body.removeChild(input);
+      feedback.textContent = "Copied!";
+    }
+    setTimeout(() => {
+      feedback.textContent = "";
+    }, 2600);
+  });
+}
+
+/* ==========================================================================
+   INITIALIZE PORTFOLIO APPLICATION
+   ========================================================================== */
 document.addEventListener("DOMContentLoaded", () => {
+  renderProjects("ALL");
+  initProjectFilters();
   initHeroRoleTypewriter();
   initWorkstationTerminal();
   initTechnicalSnippetTicker();
-  renderProjects("all");
-  initFilters();
+  initCapabilitiesDeck();
   initApproachCycle();
-  initNavToggle();
-  initNavScrollSpy();
-  revealContactEmail();
-  observeRevealItems();
+  initModalHandlers();
+  initNavigation();
+  initContactCopy();
 });

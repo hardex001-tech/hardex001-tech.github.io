@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AdeXploit | Abdulrazaq Adeyemi | Cybersecurity Engineering Portfolio</title>
+  <title>AdeXploit | Abdulrazaq Adeyemi — Cybersecurity Engineering Portfolio</title>
   <meta name="description" content="AdeXploit — Cybersecurity engineering portfolio of Abdulrazaq Adeyemi. Defensive security, vulnerability management, attack-path analysis, protocol defense, and evidence-based verification.">
   <link rel="canonical" href="https://abdulrazaq-portfolio.me/">
-  <link rel="icon" type="image/jpeg" href="assets/fallline-logo.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpolygon points='18,3 33,31 25,31 18,17 11,31 3,31' fill='%2322D3EE'/%3E%3C/svg%3E">
 
   <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://abdulrazaq-portfolio.me/">
-  <meta property="og:title" content="AdeXploit | Abdulrazaq Adeyemi | Cybersecurity Engineering Portfolio">
+  <meta property="og:title" content="AdeXploit | Abdulrazaq Adeyemi — Cybersecurity Engineering Portfolio">
   <meta property="og:description" content="Engineering Security. Verifying What Matters. Practical cybersecurity tools, exposure investigation, and defensive security engineering.">
   <meta property="og:image" content="https://abdulrazaq-portfolio.me/assets/fallline-dashboard.jpg">
 
@@ -31,631 +31,655 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Ambient Background Layers: Grid, Circuit Geometry & Scanning Line -->
-  <div class="cyber-bg-canvas" aria-hidden="true">
+  <!-- Atmospheric Background Layers -->
+  <div class="cyber-canvas-bg" aria-hidden="true">
     <div class="cyber-grid-layer"></div>
-    <div class="cyber-radial-glow"></div>
+    <div class="cyber-radial-glow glow-top-left"></div>
+    <div class="cyber-radial-glow glow-hero-right"></div>
+    <div class="cyber-radial-glow glow-mid-center"></div>
     <div class="cyber-scanline"></div>
   </div>
 
-  <!-- Top Navigation (Matches Reference Header) -->
+  <!-- Top Navigation Header -->
   <header class="site-header" id="top">
-    <nav class="nav" aria-label="Primary Navigation">
-      <div class="container nav-container">
-        <a href="#home" class="brand" aria-label="AdeXploit Home">
-          <span class="brand-emblem" aria-hidden="true">
-            <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
-              <path d="M14 2L3 24h6.2l4.8-10.2L18.8 24H25L14 2z" fill="url(#brandCyanGrad)"/>
-              <path d="M14 9.5l1.3 3.4 3.4 1.3-3.4 1.3L14 18.9l-1.3-3.4-3.4-1.3 3.4-1.3L14 9.5z" fill="#E2E8F0"/>
-              <defs>
-                <linearGradient id="brandCyanGrad" x1="3" y1="2" x2="25" y2="24" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#67E8F9"/>
-                  <stop offset="1" stop-color="#0284C7"/>
-                </linearGradient>
-              </defs>
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="AdeXploit Home">
+        <svg class="brand-emblem" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoCyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#67E8F9" />
+              <stop offset="50%" stop-color="#22D3EE" />
+              <stop offset="100%" stop-color="#0284C7" />
+            </linearGradient>
+          </defs>
+          <path d="M18 3L33 31H25.2L18 17.2L10.8 31H3L18 3Z" fill="url(#logoCyanGrad)" />
+          <path d="M18 11.5L23.5 22.5H12.5L18 11.5Z" fill="#080D18" />
+          <path d="M14.5 25.5L18 19L21.5 25.5H14.5Z" fill="#67E8F9" />
+        </svg>
+        <span class="brand-wordmark">Ade<span class="brand-x">X</span>ploit</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav-section="home">Home</a></li>
+          <li><a href="#projects" class="nav-link" data-nav-section="projects">Projects <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+          <li><a href="#capabilities" class="nav-link" data-nav-section="capabilities">Capabilities</a></li>
+          <li><a href="#approach" class="nav-link" data-nav-section="approach">Approach</a></li>
+          <li><a href="#about" class="nav-link" data-nav-section="about">About</a></li>
+          <li><a href="#contact" class="nav-link" data-nav-section="contact">Contact</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-github-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0.3C5.37 0.3 0 5.67 0 12.3c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.56 22.1 24 17.6 24 12.3 24 5.67 18.63 0.3 12 0.3z"/>
             </svg>
-          </span>
-          <span class="brand-wordmark">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.92em" height="0.92em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="#22D3EE"/></svg></span>ploit</span>
-        </a>
-
-        <div class="nav-links" id="nav-links">
-          <a href="#home" class="nav-link active" data-section="home">Home</a>
-          <a href="#projects" class="nav-link" data-section="projects">Projects</a>
-          <a href="#capabilities" class="nav-link" data-section="capabilities">Capabilities</a>
-          <a href="#approach" class="nav-link" data-section="approach">Approach</a>
-          <a href="#about" class="nav-link" data-section="about">About</a>
-          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
-        </div>
-
-        <div class="nav-actions">
-          <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass">
-            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-            GitHub
+            <span>GitHub</span>
           </a>
-          <a href="#contact" class="btn btn-sm btn-neon">
-            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
-            Contact Me
+          <a href="#contact" class="btn btn-cyan-glow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Contact Me</span>
           </a>
         </div>
-
-        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </nav>
+      </nav>
+    </div>
   </header>
 
   <main id="main-content">
-    <!-- 1. HERO SECTION (Recreated from Reference Image + Restored Typewriter & Terminal) -->
-    <section id="home" class="hero" aria-labelledby="hero-heading">
-      <div class="hero-horizon-glow" aria-hidden="true"></div>
+    <!-- ===================================================================
+         1. HERO SECTION (Reference Split Composition + Shield & Workflow Nodes)
+         =================================================================== -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
       <div class="container">
         <div class="hero-grid">
-          <!-- Left Column: Badge, Dominant Headline, Typewriter Identity, Intro, CTAs -->
+          <!-- Left Column: Brand Pill, Headline, Typewriter, Copy, CTAs -->
           <div class="hero-copy">
-            <div class="hero-badge-row">
-              <span class="neon-pill-badge">
-                <span class="badge-dot" aria-hidden="true"></span>
-                Cybersecurity Portfolio &bull; Midnight Defense
-              </span>
+            <div class="hero-pill-badge">
+              <span class="pill-dot" aria-hidden="true"></span>
+              <span>Cybersecurity Portfolio &bull; Midnight Defense</span>
             </div>
 
-            <h1 id="hero-heading" class="hero-title">
-              Engineering Security.<br>
-              <span class="hero-title-glow">Verifying What Matters.</span>
+            <h1 id="hero-heading" class="hero-headline">
+              <span class="headline-top">Engineering Security.</span>
+              <span class="headline-accent">Verifying What Matters.</span>
             </h1>
 
-            <!-- Restored Hero Typewriter Bar -->
-            <div class="hero-typewriter-panel" aria-label="Abdulrazaq Adeyemi professional roles">
-              <div class="typewriter-status-line">
-                <span class="status-prefix">INITIALIZING SECURITY PROFILE...</span>
-                <span class="status-owner">Abdulrazaq Adeyemi</span>
-              </div>
-              <div class="typewriter-role-line">
-                <span class="prompt-chevron" aria-hidden="true">&gt;</span>
-                <span class="sr-only">Cybersecurity Researcher, Security Engineer, Defensive Security Enthusiast, Independent Security Builder</span>
-                <span id="hero-role-typewriter" class="typewriter-live-text" aria-hidden="true">Cybersecurity Researcher</span><span class="typewriter-cursor" aria-hidden="true"></span>
-              </div>
-            </div>
-
-            <p class="hero-lead">
-              Building practical cybersecurity tools, investigating exposures, and developing defensive solutions through hands-on security engineering and technical research.
+            <p class="hero-description">
+              Building real cybersecurity solutions through hands-on engineering,
+              accurate analysis, and practical defense strategies.
             </p>
 
-            <div class="hero-actions">
-              <a href="#projects" class="btn btn-neon btn-lg">
-                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
-                Explore Projects &rarr;
+            <!-- Restored Animated Role Typewriter Bar -->
+            <div class="hero-typewriter-bar" aria-label="Abdulrazaq Adeyemi professional roles">
+              <div class="typewriter-meta-row">
+                <span class="typewriter-init-label">INITIALIZING SECURITY PROFILE...</span>
+                <span class="typewriter-owner-tag">Abdulrazaq Adeyemi</span>
+              </div>
+              <div class="typewriter-stage">
+                <span class="typewriter-prompt" aria-hidden="true">&gt;</span>
+                <span id="hero-role-typewriter" class="typewriter-text">Cybersecurity Researcher</span><span class="typewriter-cursor" aria-hidden="true">|</span>
+              </div>
+              <span class="sr-only">Roles: Cybersecurity Researcher, Security Engineer, Defensive Security Enthusiast, Independent Security Builder.</span>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary-neon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                  <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                </svg>
+                <span>Explore Projects</span>
+                <span aria-hidden="true">&rarr;</span>
               </a>
-              <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
-                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                GitHub
+              <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="btn btn-dark-outline">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0.3C5.37 0.3 0 5.67 0 12.3c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.56 22.1 24 17.6 24 12.3 24 5.67 18.63 0.3 12 0.3z"/>
+                </svg>
+                <span>GitHub</span>
               </a>
-              <a href="#contact" class="btn btn-glass btn-lg">
-                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
-                Contact
+              <a href="#contact" class="btn btn-dark-outline">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Contact</span>
               </a>
             </div>
           </div>
 
-          <!-- Right Column: Glowing AdeXploit Security Emblem + 5 Connected Workflow Nodes (Matches Reference) -->
-          <div class="hero-emblem-stage" aria-label="Illustrative AdeXploit security engineering workflow composition">
+          <!-- Right Column: Glowing AdeXploit Shield Emblem & 5 Connected Glass Workflow Nodes -->
+          <div class="hero-visual-stage" aria-label="AdeXploit security engineering workflow composition">
             <div class="emblem-backdrop-map" aria-hidden="true"></div>
 
-            <svg class="emblem-composition-svg" viewBox="0 0 600 410" role="img" aria-labelledby="emblem-svg-title">
-              <title id="emblem-svg-title">AdeXploit security emblem connected to five engineering workflow nodes: Discover Exposures, Model Attack Paths, Control Choke-Points, Verify Defense, and Document Results</title>
-              <defs>
-                <radialGradient id="shieldCoreGlow" cx="50%" cy="50%" r="55%">
-                  <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
-                  <stop offset="60%" stop-color="#0284C7" stop-opacity="0.12"/>
-                  <stop offset="100%" stop-color="#080D18" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="shieldBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#67E8F9"/>
-                  <stop offset="50%" stop-color="#22D3EE"/>
-                  <stop offset="100%" stop-color="#0284C7"/>
-                </linearGradient>
-                <linearGradient id="shieldFillGrad" x1="50%" y1="0%" x2="50%" y2="100%">
-                  <stop offset="0%" stop-color="#172A46" stop-opacity="0.92"/>
-                  <stop offset="100%" stop-color="#0B1424" stop-opacity="0.96"/>
-                </linearGradient>
-              </defs>
+            <div class="shield-composition">
+              <!-- Connector SVG Lines Behind Nodes -->
+              <svg class="shield-connectors-svg" viewBox="0 0 620 400" fill="none" aria-hidden="true">
+                <!-- Radar Rings -->
+                <circle cx="350" cy="200" r="152" stroke="#22D3EE" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.32" class="radar-ring-outer" />
+                <circle cx="350" cy="200" r="126" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.28" />
+                <circle cx="350" cy="200" r="102" stroke="#22D3EE" stroke-width="1.5" stroke-dasharray="18 10" stroke-opacity="0.45" class="radar-ring-inner" />
 
-              <!-- Ambient Radial Halo -->
-              <circle cx="330" cy="205" r="175" fill="url(#shieldCoreGlow)"/>
-
-              <!-- Subtle Digital Grid & Circuit Trace Lines -->
-              <g stroke="#1E3A5F" stroke-width="1" opacity="0.45">
-                <line x1="40" y1="365" x2="570" y2="365"/>
-                <line x1="90" y1="380" x2="520" y2="380" stroke-dasharray="4 8"/>
-              </g>
-
-              <!-- Outer Animated Radar & Technical Rings -->
-              <circle class="radar-ring-outer" cx="330" cy="205" r="134" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="8 6"/>
-              <circle class="radar-ring-mid" cx="330" cy="205" r="114" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.42" stroke-dasharray="45 18 12 18"/>
-              <circle cx="330" cy="205" r="96" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.25"/>
-
-              <!-- Connector Lines from 5 Workflow Nodes to Central Shield -->
-              <g stroke="#22D3EE" stroke-width="1.8" fill="none" stroke-opacity="0.7">
-                <!-- Left Top: Discover Exposures -->
-                <path class="connector-path" d="M 195 66 L 235 66 L 268 135"/>
-                <!-- Left Mid: Model Attack Paths -->
-                <path class="connector-path" d="M 195 188 L 245 188"/>
-                <!-- Left Bottom: Control Choke-Points -->
-                <path class="connector-path" d="M 195 310 L 235 310 L 268 265"/>
-                <!-- Right Top: Verify Defense -->
-                <path class="connector-path" d="M 392 145 L 425 104 L 448 104"/>
-                <!-- Right Bottom: Document Results -->
-                <path class="connector-path" d="M 392 252 L 425 268 L 448 268"/>
-              </g>
-
-              <!-- Glowing Junction Nodes -->
-              <g fill="#67E8F9">
-                <circle class="pulse-node" cx="268" cy="135" r="3.5"/>
-                <circle class="pulse-node" cx="245" cy="188" r="3.5"/>
-                <circle class="pulse-node" cx="268" cy="265" r="3.5"/>
-                <circle class="pulse-node" cx="392" cy="145" r="3.5"/>
-                <circle class="pulse-node" cx="392" cy="252" r="3.5"/>
-              </g>
-
-              <!-- Central Glowing Shield Emblem -->
-              <g transform="translate(330, 205)">
-                <!-- Outer Shield Silhouette -->
-                <path d="M 0 -86 L 68 -58 L 68 8 C 68 52 38 82 0 98 C -38 82 -68 52 -68 8 L -68 -58 Z"
-                      fill="url(#shieldFillGrad)" stroke="url(#shieldBorderGrad)" stroke-width="3"/>
-                <!-- Inner Shield Trim -->
-                <path d="M 0 -72 L 56 -48 L 56 6 C 56 43 31 69 0 83 C -31 69 -56 43 -56 6 L -56 -48 Z"
-                      fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.5"/>
-                <!-- Glowing Lock Icon Inside Shield -->
-                <g transform="translate(0, -24)">
-                  <rect x="-14" y="-4" width="28" height="22" rx="4" fill="#22D3EE" fill-opacity="0.2" stroke="#67E8F9" stroke-width="2"/>
-                  <path d="M -8 -4 V -11 C -8 -16 -4.5 -20 0 -20 C 4.5 -20 8 -16 8 -11 V -4" fill="none" stroke="#67E8F9" stroke-width="2.2" stroke-linecap="round"/>
-                  <circle cx="0" cy="6" r="2.4" fill="#E2E8F0"/>
-                  <line x1="0" y1="8" x2="0" y2="13" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+                <!-- Circuit Connector Paths -->
+                <g class="circuit-connector-lines" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.72">
+                  <path d="M 215 74 L 252 74 L 284 132" />
+                  <path d="M 215 200 L 266 200" />
+                  <path d="M 215 326 L 252 326 L 284 268" />
+                  <path d="M 416 142 L 445 114 L 472 114" />
+                  <path d="M 416 258 L 445 286 L 472 286" />
                 </g>
-                <!-- AdeXploit Wordmark Inside Shield -->
-                <text x="0" y="30" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700" letter-spacing="0.5">AdeXploit</text>
-                <text x="0" y="47" text-anchor="middle" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4">VERIFY &bull; DEFEND</text>
-              </g>
 
-              <!-- Node 1 (Top Left): Discover Exposures -->
-              <g class="emblem-node-card" transform="translate(16, 34)">
-                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
-                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
-                <circle cx="29" cy="30" r="7" fill="none" stroke="#67E8F9" stroke-width="2"/>
-                <line x1="34" y1="35" x2="40" y2="41" stroke="#67E8F9" stroke-width="2" stroke-linecap="round"/>
-                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Discover</text>
-                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Exposures</text>
-              </g>
+                <!-- Glowing Junction Dots -->
+                <g fill="#67E8F9">
+                  <circle cx="284" cy="132" r="4" class="pulse-node" />
+                  <circle cx="266" cy="200" r="4" class="pulse-node" />
+                  <circle cx="284" cy="268" r="4" class="pulse-node" />
+                  <circle cx="416" cy="142" r="4" class="pulse-node" />
+                  <circle cx="416" cy="258" r="4" class="pulse-node" />
+                </g>
+              </svg>
 
-              <!-- Node 2 (Mid Left): Model Attack Paths -->
-              <g class="emblem-node-card" transform="translate(16, 156)">
-                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
-                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
-                <circle cx="24" cy="38" r="2.8" fill="#67E8F9"/>
-                <circle cx="31" cy="24" r="2.8" fill="#67E8F9"/>
-                <circle cx="39" cy="36" r="2.8" fill="#67E8F9"/>
-                <path d="M 24 38 L 31 24 L 39 36 Z" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
-                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Model</text>
-                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Attack Paths</text>
-              </g>
+              <!-- Left 3 Glass Workflow Nodes -->
+              <div class="hero-wf-col hero-wf-col-left">
+                <div class="hero-wf-node">
+                  <div class="hero-wf-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="m20 20-3.5-3.5" />
+                    </svg>
+                  </div>
+                  <div class="hero-wf-label">
+                    <span>Discover</span>
+                    <span>Exposures</span>
+                  </div>
+                </div>
 
-              <!-- Node 3 (Bottom Left): Control Choke-Points -->
-              <g class="emblem-node-card" transform="translate(16, 278)">
-                <rect width="179" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
-                <rect x="12" y="13" width="38" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
-                <path d="M 31 20 L 40 24 V 32 C 40 37 36 41 31 43 C 26 41 22 37 22 32 V 24 Z" fill="none" stroke="#67E8F9" stroke-width="1.8"/>
-                <path d="M 27.5 31.5 L 30 34 L 35 29" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round"/>
-                <text x="60" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Control</text>
-                <text x="60" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Choke-Points</text>
-              </g>
+                <div class="hero-wf-node">
+                  <div class="hero-wf-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="6" cy="18" r="2.5" />
+                      <circle cx="12" cy="6" r="2.5" />
+                      <circle cx="18" cy="18" r="2.5" />
+                      <path d="M7.5 16 10.8 8M13.2 8l3.3 8M8.5 18h7" />
+                    </svg>
+                  </div>
+                  <div class="hero-wf-label">
+                    <span>Model</span>
+                    <span>Attack Paths</span>
+                  </div>
+                </div>
 
-              <!-- Node 4 (Top Right): Verify Defense -->
-              <g class="emblem-node-card" transform="translate(448, 72)">
-                <rect width="142" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
-                <rect x="12" y="13" width="36" height="38" rx="8" fill="#17243A" stroke="#10B981" stroke-width="1.4"/>
-                <path d="M 30 20 L 38 24 V 32 C 38 37 34.5 41 30 43 C 25.5 41 22 37 22 32 V 24 Z" fill="none" stroke="#10B981" stroke-width="1.8"/>
-                <path d="M 26.5 31.5 L 29 34 L 34 29" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round"/>
-                <text x="56" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Verify</text>
-                <text x="56" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Defense</text>
-              </g>
+                <div class="hero-wf-node">
+                  <div class="hero-wf-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <div class="hero-wf-label">
+                    <span>Control</span>
+                    <span>Choke-Points</span>
+                  </div>
+                </div>
+              </div>
 
-              <!-- Node 5 (Bottom Right): Document Results -->
-              <g class="emblem-node-card" transform="translate(448, 236)">
-                <rect width="142" height="64" rx="10" fill="#111C2E" fill-opacity="0.9" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65"/>
-                <rect x="12" y="13" width="36" height="38" rx="8" fill="#17243A" stroke="#22D3EE" stroke-width="1.2"/>
-                <rect x="23" y="21" width="14" height="20" rx="2" fill="none" stroke="#67E8F9" stroke-width="1.8"/>
-                <line x1="26" y1="27" x2="34" y2="27" stroke="#67E8F9" stroke-width="1.6"/>
-                <line x1="26" y1="32" x2="34" y2="32" stroke="#67E8F9" stroke-width="1.6"/>
-                <line x1="26" y1="37" x2="31" y2="37" stroke="#67E8F9" stroke-width="1.6"/>
-                <text x="56" y="29" fill="#E2E8F0" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Document</text>
-                <text x="56" y="46" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Results</text>
-              </g>
-            </svg>
+              <!-- Center Glowing AdeXploit Shield Core -->
+              <div class="hero-shield-core">
+                <svg class="hero-shield-svg" viewBox="0 0 180 210" role="img" aria-label="AdeXploit Security Shield Emblem">
+                  <defs>
+                    <linearGradient id="shieldRimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#67E8F9" />
+                      <stop offset="50%" stop-color="#22D3EE" />
+                      <stop offset="100%" stop-color="#0284C7" />
+                    </linearGradient>
+                    <linearGradient id="shieldBodyGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                      <stop offset="0%" stop-color="#152C4A" stop-opacity="0.95" />
+                      <stop offset="100%" stop-color="#091326" stop-opacity="0.98" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Outer Shield Rim -->
+                  <path d="M90 10 L162 40 L162 104 C162 152 128 184 90 200 C52 184 18 152 18 104 L18 40 Z"
+                        fill="url(#shieldBodyGrad)" stroke="url(#shieldRimGrad)" stroke-width="3" />
+                  <!-- Inner Shield Accent Line -->
+                  <path d="M90 23 L149 48 L149 102 C149 143 120 170 90 185 C60 170 31 143 31 102 L31 48 Z"
+                        fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" />
+                  <!-- Lock Icon -->
+                  <rect x="73" y="70" width="34" height="26" rx="5" fill="#0D213A" stroke="#67E8F9" stroke-width="2.2" />
+                  <path d="M80 70 V61 C80 54.5 84.5 50 90 50 C95.5 50 100 54.5 100 61 V70"
+                        fill="none" stroke="#67E8F9" stroke-width="2.4" stroke-linecap="round" />
+                  <circle cx="90" cy="81" r="2.6" fill="#67E8F9" />
+                  <path d="M90 84 V89" stroke="#67E8F9" stroke-width="2.2" stroke-linecap="round" />
+                  <!-- Brand Name Inside Shield -->
+                  <text x="90" y="128" text-anchor="middle" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" letter-spacing="0.4">AdeXploit</text>
+                </svg>
+              </div>
+
+              <!-- Right 2 Glass Workflow Nodes -->
+              <div class="hero-wf-col hero-wf-col-right">
+                <div class="hero-wf-node">
+                  <div class="hero-wf-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <div class="hero-wf-label">
+                    <span>Verify</span>
+                    <span>Defense</span>
+                  </div>
+                </div>
+
+                <div class="hero-wf-node">
+                  <div class="hero-wf-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="5" y="3" width="14" height="18" rx="2" />
+                      <path d="M9 8h6M9 12h6M9 16h4" />
+                    </svg>
+                  </div>
+                  <div class="hero-wf-label">
+                    <span>Document</span>
+                    <span>Results</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Restored Animated Workstation Terminal Panel (Illustrative Portfolio Interface) -->
-        <div class="hero-terminal-deck reveal-item" aria-label="Illustrative AdeXploit workstation terminal animation">
-          <div class="terminal-window">
-            <div class="terminal-header">
-              <div class="terminal-dots" aria-hidden="true">
-                <span class="t-dot t-dot-red"></span>
-                <span class="t-dot t-dot-amber"></span>
-                <span class="t-dot t-dot-green"></span>
+        <!-- Restored Animated Cybersecurity Workstation Terminal Panel -->
+        <div class="workstation-terminal-wrap" aria-label="AdeXploit workstation terminal">
+          <div class="workstation-terminal">
+            <div class="terminal-topbar">
+              <div class="terminal-window-dots" aria-hidden="true">
+                <span class="win-dot dot-red"></span>
+                <span class="win-dot dot-amber"></span>
+                <span class="win-dot dot-green"></span>
               </div>
               <div class="terminal-title">
                 <span class="terminal-icon" aria-hidden="true">&gt;_</span>
                 <span>adexploit@workstation: ~/security-profile</span>
               </div>
-              <div class="terminal-badges">
-                <span id="terminal-snippet-ticker" class="terminal-snippet-ticker" aria-hidden="true">Analyzing attack surface...</span>
-                <span class="terminal-mode-pill">ILLUSTRATIVE TERMINAL</span>
+              <div class="terminal-status-cluster">
+                <span class="terminal-live-ticker" id="terminal-snippet-ticker">Analyzing attack surface...</span>
               </div>
             </div>
 
             <div class="terminal-body">
-              <!-- Screen-reader static summary of illustrative terminal -->
               <div class="sr-only">
-                Illustrative portfolio terminal profile: whoami: AdeXploit. focus: Defensive Security | Security Engineering. current_status: Building. Testing. Verifying. mission: Identify exposures, Validate findings, Engineer defenses. system_status: Portfolio initialized.
+                whoami: AdeXploit. focus: Defensive Security | Security Engineering. current_status: Building. Testing. Verifying. mission: Identify exposures. Validate findings. Engineer defenses. system_status: Portfolio initialized.
               </div>
-              <div id="terminal-lines-container" class="terminal-lines-grid" aria-hidden="true"></div>
+              <div id="terminal-lines-container" class="terminal-lines-grid" aria-hidden="true">
+                <!-- Populated and animated cleanly by app.js with locked height to prevent CLS -->
+              </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Illuminated Horizon Divider Line -->
+      <div class="neon-horizon-divider" aria-hidden="true"></div>
     </section>
 
-    <!-- 2. FEATURED PROJECTS SECTION (Matches Reference Layout & 4 Filter Pills) -->
-    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+    <!-- ===================================================================
+         2. FEATURED PROJECTS SECTION (7 Verified Projects + Status Filters)
+         =================================================================== -->
+    <section class="projects-section" id="projects" aria-labelledby="projects-heading">
       <div class="container">
-        <div class="projects-top-bar">
-          <div class="section-title-block">
-            <span class="neon-accent-bar" aria-hidden="true"></span>
-            <div>
-              <h2 id="projects-heading" class="section-title">Featured Projects</h2>
-              <p class="section-subtitle">Real projects. Verified implementations. Honest status.</p>
+        <div class="section-header-bar">
+          <div class="section-title-group">
+            <div class="section-heading-row">
+              <span class="neon-vertical-bar" aria-hidden="true"></span>
+              <h2 id="projects-heading" class="section-heading">Featured Projects</h2>
             </div>
+            <p class="section-subtitle">Real projects. Verified implementations. Honest status.</p>
           </div>
 
-          <div class="filter-tabs" role="tablist" aria-label="Filter projects by verified status">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (7)</button>
-            <button type="button" class="filter-btn" data-filter="COMPLETED" role="tab" aria-selected="false">Completed (2)</button>
-            <button type="button" class="filter-btn" data-filter="EXPERIMENTAL" role="tab" aria-selected="false">Experimental (4)</button>
-            <button type="button" class="filter-btn" data-filter="PAUSED" role="tab" aria-selected="false">Paused (1)</button>
+          <div class="project-filters" role="tablist" aria-label="Filter projects by verified status">
+            <button type="button" class="filter-pill active" role="tab" aria-selected="true" data-filter="ALL">
+              All Projects <span class="filter-count">(7)</span>
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="COMPLETED">
+              Completed <span class="filter-count">(2)</span>
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="EXPERIMENTAL">
+              Experimental <span class="filter-count">(4)</span>
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="PAUSED">
+              Paused Lab <span class="filter-count">(1)</span>
+            </button>
           </div>
         </div>
 
-        <!-- 7 Verified Cybersecurity Project Cards (Rendered by app.js) -->
-        <div class="projects-grid" id="projects-grid"></div>
+        <!-- 7 Project Showcase Grid (Rendered by app.js) -->
+        <div id="projects-grid" class="projects-showcase-grid" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- 3. COMMAND DECK: TECHNICAL CAPABILITIES, ENGINEERING APPROACH & ABOUT (Reference Lower Deck + Full Detail) -->
-    <section class="section command-deck-section" aria-label="Technical Capabilities, Engineering Approach, and About AdeXploit">
+    <!-- ===================================================================
+         3. LOWER THREE-PANEL COMMAND DECK
+            Panel A: Technical Capabilities (#capabilities)
+            Panel B: Our Engineering Approach (#approach)
+            Panel C: About AdeXploit (#about)
+         =================================================================== -->
+    <section class="command-deck-section" aria-label="Technical Capabilities, Engineering Approach, and About AdeXploit">
       <div class="container">
-        <!-- Top Overview Strip Matching the Reference 3-Panel Visual Composition -->
-        <div class="command-deck-overview">
-          <!-- Panel A: Technical Capabilities Icon Matrix -->
-          <div id="capabilities" class="deck-panel capabilities-deck-panel reveal-item" aria-labelledby="capabilities-heading">
+        <div class="command-deck-grid">
+
+          <!-- PANEL A: TECHNICAL CAPABILITIES -->
+          <div class="deck-panel capabilities-panel" id="capabilities" aria-labelledby="capabilities-heading">
             <div class="deck-panel-header">
-              <span class="neon-accent-bar" aria-hidden="true"></span>
+              <span class="neon-vertical-bar" aria-hidden="true"></span>
               <div>
                 <h2 id="capabilities-heading" class="deck-panel-title">Technical Capabilities</h2>
-                <p class="deck-panel-sub">Select any domain below to inspect verified implementation details.</p>
               </div>
             </div>
 
-            <div class="cap-icon-strip" role="tablist" aria-label="Technical capability categories">
-              <button type="button" class="cap-tile active" role="tab" aria-selected="true" data-cap="0" onclick="selectCapability(0)">
+            <!-- 7 Glowing Icon Tiles Matching Reference Image -->
+            <div class="capability-tiles-row" role="tablist" aria-label="Technical capability domains">
+              <button type="button" class="cap-tile active" role="tab" aria-selected="true" data-cap="defensive">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Defensive Security</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="1" onclick="selectCapability(1)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="vuln">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.5-6.5-2.8 2.8m-7.4 7.4-2.8 2.8m0-13 2.8 2.8m7.4 7.4 2.8 2.8"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <rect x="8" y="6" width="8" height="14" rx="4"/>
+                    <path d="M19 7l-3 2M5 7l3 2M19 12h-3M5 12h3M19 17l-3-2M5 17l3-2M12 2v4"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Vulnerability Management</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="2" onclick="selectCapability(2)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="engineering">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Security Engineering</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="3" onclick="selectCapability(3)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="network">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-4h14v4M12 8v4"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <rect x="9" y="2" width="6" height="6" rx="1"/>
+                    <rect x="2" y="16" width="6" height="6" rx="1"/>
+                    <rect x="16" y="16" width="6" height="6" rx="1"/>
+                    <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Network Security</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="4" onclick="selectCapability(4)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="cloud">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Cloud &amp; Domain Security</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="5" onclick="selectCapability(5)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="analysis">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path d="M3 3v18h18"/>
+                    <path d="m19 9-5 5-4-4-3 3"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Analysis &amp; AI Auditing</span>
               </button>
 
-              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="6" onclick="selectCapability(6)">
+              <button type="button" class="cap-tile" role="tab" aria-selected="false" data-cap="automation">
                 <span class="cap-tile-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+                  </svg>
                 </span>
                 <span class="cap-tile-name">Security Automation</span>
               </button>
             </div>
 
-            <!-- Active Capability Detail Readout -->
-            <div class="cap-detail-readout" id="cap-detail-readout" aria-live="polite">
-              <div class="cap-readout-head">
-                <span class="cap-readout-tag" id="cap-readout-tag">01 / DEFENSIVE SECURITY</span>
-                <h3 id="cap-readout-title">Defensive Security &amp; Active Deception</h3>
+            <!-- Compact Active Capability Detail Strip -->
+            <div id="cap-detail-readout" class="cap-detail-readout" aria-live="polite">
+              <div class="cap-detail-header">
+                <span class="cap-detail-title" id="cap-detail-title">Protocol &amp; Deception Defense</span>
+                <span class="cap-detail-tag" id="cap-detail-tag">S3-Shield &bull; Canary-Poison &bull; FallLine</span>
               </div>
-              <p id="cap-readout-desc">
-                Designing protocol-level filters and active honeytoken traps that block amplification floods and expose automated reconnaissance.
+              <p class="cap-detail-summary" id="cap-detail-summary">
+                HTTP RFC 7233 byte-range flood inspection, per-IP TCP concurrency limits, SHA-256 honeytoken deception traps, and Linux UFW / systemd remediation rules.
               </p>
-              <ul class="cap-readout-list" id="cap-readout-list">
-                <li>HTTP byte-range (<code>RFC 7233</code>) amplification inspection and per-IP TCP socket concurrency limiting (<code>S3-Shield</code>)</li>
-                <li>Two-stage <code>.env</code> and <code>.bkp</code> honeytoken minting with self-hosted HTTP callback attribution (<code>Canary-Poison</code>)</li>
-                <li>Linux host firewalling (<code>ufw</code>), <code>systemd</code> daemon disabling, and localhost bind restriction (<code>FallLine</code>)</li>
-              </ul>
             </div>
           </div>
 
-          <!-- Panel B: Engineering Approach Connected Glowing Workflow -->
-          <div id="approach" class="deck-panel approach-deck-panel reveal-item" aria-labelledby="approach-heading">
+          <!-- PANEL B: OUR ENGINEERING APPROACH -->
+          <div class="deck-panel approach-panel" id="approach" aria-labelledby="approach-heading">
             <div class="deck-panel-header">
-              <span class="neon-accent-bar" aria-hidden="true"></span>
+              <span class="neon-vertical-bar" aria-hidden="true"></span>
               <div>
-                <h2 id="approach-heading" class="deck-panel-title">Engineering Approach</h2>
-                <p class="deck-panel-sub">Closed-loop security validation methodology. Hover or select any stage.</p>
+                <h2 id="approach-heading" class="deck-panel-title">Our Engineering Approach</h2>
               </div>
             </div>
 
-            <ol class="workflow-nodes-row" aria-label="Six-step engineering workflow">
-              <li class="wf-node active" tabindex="0" data-step="0" onmouseenter="selectApproachStep(0)" onfocus="selectApproachStep(0)" onclick="selectApproachStep(0)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-                </div>
-                <span class="wf-label">Identify</span>
+            <!-- 6 Glowing Circular Workflow Nodes with Animated Arrows -->
+            <ol class="approach-nodes-track" aria-label="Six-stage security engineering workflow">
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn active" data-step="0" aria-label="Stage 1: Identify">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7"/>
+                      <path d="m20 20-3.5-3.5"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Identify</span>
+                </button>
+                <span class="wf-connector-arrow" aria-hidden="true">&rarr;</span>
               </li>
 
-              <li class="wf-node" tabindex="0" data-step="1" onmouseenter="selectApproachStep(1)" onfocus="selectApproachStep(1)" onclick="selectApproachStep(1)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3m-3.2-6.8-2.1 2.1M7.3 16.7l-2.1 2.1m0-13.6 2.1 2.1m9.4 9.4 2.1 2.1"/></svg>
-                </div>
-                <span class="wf-label">Investigate</span>
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn" data-step="1" aria-label="Stage 2: Investigate">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="3"/>
+                      <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Investigate</span>
+                </button>
+                <span class="wf-connector-arrow" aria-hidden="true">&rarr;</span>
               </li>
 
-              <li class="wf-node" tabindex="0" data-step="2" onmouseenter="selectApproachStep(2)" onfocus="selectApproachStep(2)" onclick="selectApproachStep(2)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
-                </div>
-                <span class="wf-label">Validate</span>
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn" data-step="2" aria-label="Stage 3: Validate">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="9"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Validate</span>
+                </button>
+                <span class="wf-connector-arrow" aria-hidden="true">&rarr;</span>
               </li>
 
-              <li class="wf-node" tabindex="0" data-step="3" onmouseenter="selectApproachStep(3)" onfocus="selectApproachStep(3)" onclick="selectApproachStep(3)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                </div>
-                <span class="wf-label">Remediate</span>
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn" data-step="3" aria-label="Stage 4: Remediate">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Remediate</span>
+                </button>
+                <span class="wf-connector-arrow" aria-hidden="true">&rarr;</span>
               </li>
 
-              <li class="wf-node" tabindex="0" data-step="4" onmouseenter="selectApproachStep(4)" onfocus="selectApproachStep(4)" onclick="selectApproachStep(4)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
-                </div>
-                <span class="wf-label">Verify</span>
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn" data-step="4" aria-label="Stage 5: Verify">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                      <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Verify</span>
+                </button>
+                <span class="wf-connector-arrow" aria-hidden="true">&rarr;</span>
               </li>
 
-              <li class="wf-node" tabindex="0" data-step="5" onmouseenter="selectApproachStep(5)" onfocus="selectApproachStep(5)" onclick="selectApproachStep(5)">
-                <div class="wf-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-                </div>
-                <span class="wf-label">Document</span>
+              <li class="approach-node-item">
+                <button type="button" class="wf-circle-btn" data-step="5" aria-label="Stage 6: Document">
+                  <span class="wf-circle-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                      <polyline points="14 2 14 8 20 8"/>
+                      <line x1="8" y1="13" x2="16" y2="13"/>
+                      <line x1="8" y1="17" x2="13" y2="17"/>
+                    </svg>
+                  </span>
+                  <span class="wf-circle-label">Document</span>
+                </button>
               </li>
             </ol>
 
+            <!-- Compact Active Approach Stage Caption -->
             <div class="wf-detail-box" id="wf-detail-box" aria-live="polite">
               <div class="wf-detail-top">
-                <span class="wf-step-tag" id="wf-step-tag">STAGE 01 / IDENTIFY</span>
-                <span class="wf-snippet-cue" id="wf-snippet-cue">Mapping exposure paths...</span>
+                <span class="wf-detail-title" id="wf-detail-title">01. Identify Exposures Across Attack Surfaces</span>
               </div>
-              <h3 id="wf-step-title">Identify Authorized Attack Surface</h3>
-              <p id="wf-step-desc">
-                Enumerate listening TCP services, DNS SPF/DMARC records, web configuration exposures, and trust boundaries within an explicitly authorized scope (<code>scope.yaml</code> or isolated lab network).
+              <p class="wf-detail-desc" id="wf-detail-desc">
+                Enumerate network services, DNS SPF/DMARC policies, TLS certificates, web endpoints, and prompt surfaces inside authorized target scopes.
               </p>
             </div>
           </div>
 
-          <!-- Panel C: About AdeXploit Card (Matches Reference Bottom-Right Panel) -->
-          <div id="about" class="deck-panel about-deck-panel reveal-item" aria-labelledby="about-heading">
+          <!-- PANEL C: ABOUT ADEXPLOIT -->
+          <div class="deck-panel about-panel" id="about" aria-labelledby="about-heading">
             <div class="deck-panel-header">
-              <span class="neon-accent-bar" aria-hidden="true"></span>
-              <h2 id="about-heading" class="deck-panel-title">About AdeXploit</h2>
+              <span class="neon-vertical-bar" aria-hidden="true"></span>
+              <div>
+                <h2 id="about-heading" class="deck-panel-title">About AdeXploit</h2>
+              </div>
             </div>
 
-            <div class="about-reference-layout">
+            <div class="about-card-content">
               <div class="about-avatar-ring">
                 <img
                   src="assets/profile-real.jpg"
                   alt="Portrait of Abdulrazaq Adeyemi"
                   class="about-avatar-img"
-                  width="116"
-                  height="116"
-                  loading="lazy"
+                  width="96"
+                  height="96"
                 >
               </div>
 
-              <div class="about-copy-col">
+              <div class="about-text-col">
                 <h3 class="about-owner-name">Abdulrazaq Adeyemi</h3>
-                <p class="about-owner-role">Cybersecurity Practitioner &amp; Security Builder</p>
+                <p class="about-owner-role">Cybersecurity Engineer &amp; Researcher</p>
                 <p class="about-owner-bio">
-                  Focused on building defensive security software, modeling multi-vector vulnerability chains, testing protocol-level controls, and documenting reproducible security research under the <strong>AdeXploit</strong> identity.
+                  Passionate about building secure systems, exploring vulnerabilities, and sharing practical security knowledge.
                 </p>
-                <div class="about-action-row">
-                  <button type="button" class="btn btn-sm btn-glass-cyan" onclick="openAboutDrawer(this)">
-                    Learn More &rarr;
+                <div class="about-actions-row">
+                  <button type="button" class="btn btn-learn-more" id="about-learn-more-btn">
+                    <span>Learn More</span>
+                    <span aria-hidden="true">&rarr;</span>
                   </button>
                 </div>
               </div>
             </div>
-
-            <div class="about-quick-facts">
-              <div class="fact-chip">
-                <span class="fact-key">Stack</span>
-                <span class="fact-val">Python 3.11+, FastAPI, SQLite, Linux, Wireshark</span>
-              </div>
-              <div class="fact-chip">
-                <span class="fact-key">Evidence Standard</span>
-                <span class="fact-val">Source-Verified Code, Pytest Suites &amp; Lab Captures</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Full All-7 Capabilities Reference Grid (Always Accessible Without Clicking) -->
-        <div class="capabilities-all-grid" aria-label="Complete technical capabilities summary">
-          <article class="cap-summary-card reveal-item">
-            <h3><span>01</span> Defensive Security</h3>
-            <p>HTTP byte-range (<code>RFC 7233</code>) flood inspection, per-IP TCP concurrency caps (<code>S3-Shield</code>), two-stage <code>.env</code>/<code>.bkp</code> honeytokens (<code>Canary-Poison</code>), and Linux UFW / <code>systemd</code> hardening.</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>02</span> Vulnerability Management</h3>
-            <p>Python <code>heapq</code> Dijkstra attack-path modeling (optional NetworkX container), CISA KEV &amp; FIRST EPSS scoring (<code>FallLine</code>), and 5&times;5 qualitative risk matrices (<code>Sentinel-X</code>).</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>03</span> Security Engineering</h3>
-            <p>Modular Python CLIs and FastAPI / SQLAlchemy services with JWT auth, RBAC, SSRF input guards, append-only audit logs, and SARIF 2.1.0 / HTML / PDF / CSV exporters.</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>04</span> Network Security</h3>
-            <p>Multi-threaded TCP socket scanning, TLS certificate expiry checks (<code>NetGuard</code>), targeted TCP re-probe verification (<code>FallLine</code>), and 802.1Q VLAN / Extended ACL / SSHv2 simulation (<code>RIFTCIRCUIT</code>).</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>05</span> Cloud &amp; Domain Security</h3>
-            <p>Live DNS SPF (<code>RFC 7208</code>) and DMARC (<code>RFC 7489</code>) spoofing checks, read-only AWS Security Group / S3 / IAM MFA checks, and exposed <code>.env</code> / <code>.git</code> auditing.</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>06</span> Analysis &amp; AI Auditing</h3>
-            <p>Wireshark PCAP inspection (HTTP, DNS CNAME chains, TCP Fast Retransmission), BloodHound AD &amp; OWASP ZAP/Burp ingestion, and red-team prompt-injection evaluation (<code>ArmorLLM</code>).</p>
-          </article>
-          <article class="cap-summary-card reveal-item">
-            <h3><span>07</span> Security Automation</h3>
-            <p>Automated Ansible remediation playbook generation, experimental Terraform HCL rule drafting for review, and automated <code>pytest</code> suites (<code>87</code> tests in <code>FallLine</code>, <code>10</code> in <code>Sentinel-X</code>, <code>3</code> in <code>NetGuard</code>).</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. CONTACT SECTION -->
-    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="contact-card-neon reveal-item">
-          <div class="contact-header-row">
-            <div>
-              <span class="section-eyebrow">Verified Channels</span>
-              <h2 id="contact-heading" class="section-title">Connect with AdeXploit</h2>
-              <p class="section-subtitle">
-                Available for remote defensive security engineering, vulnerability management, SOC analysis, and technical collaboration.
-              </p>
-            </div>
-            <div class="contact-status-chip">
-              <span class="badge-dot" aria-hidden="true"></span>
-              <span>Open to Remote Security Roles</span>
-            </div>
           </div>
 
-          <div class="contact-grid">
-            <div class="contact-box">
-              <span class="contact-label">Direct Email</span>
-              <a href="#" id="contact-email-link" class="contact-value">Click to reveal email</a>
-              <div class="contact-box-actions">
-                <button type="button" class="btn btn-sm btn-glass-cyan" id="copy-email-btn" onclick="copyContactEmail()">
-                  Copy Email Address
-                </button>
-                <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
-              </div>
-            </div>
-
-            <div class="contact-box">
-              <span class="contact-label">GitHub Profile</span>
-              <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="contact-value">
-                github.com/hardex001-tech
-              </a>
-              <span class="contact-note">Source repositories, commit history, and automated test suites</span>
-            </div>
-
-            <div class="contact-box">
-              <span class="contact-label">Public Security Repositories</span>
-              <ul class="contact-repo-list">
-                <li><a href="https://github.com/hardex001-tech/FallLine" target="_blank" rel="noopener noreferrer">FallLine (v3.5.0)</a></li>
-                <li><a href="https://github.com/hardex001-tech/S3-Shield-Protocol-Defense-Lab" target="_blank" rel="noopener noreferrer">S3-Shield-Protocol-Defense-Lab</a></li>
-                <li><a href="https://github.com/hardex001-tech/Canary-Poison-Deception-Trap" target="_blank" rel="noopener noreferrer">Canary-Poison-Deception-Trap</a></li>
-                <li><a href="https://github.com/hardex001-tech/netguard-scanner" target="_blank" rel="noopener noreferrer">netguard-scanner</a></li>
-              </ul>
-            </div>
-          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Reference Bottom Command Bar Footer -->
-  <footer class="footer-command-bar">
-    <div class="container footer-bar-inner">
-      <div class="footer-bar-left">
-        <span class="footer-bar-item">
-          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
-          <strong>Let&rsquo;s Connect</strong>
-          <a href="mailto:hardexmarley340@gmail.com" id="footer-email-link">hardexmarley340@gmail.com</a>
-        </span>
+  <!-- ===================================================================
+       4. BOTTOM COMMAND BAR FOOTER & CONTACT STRIP (Matches Reference Image)
+       =================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="neon-horizon-divider footer-horizon" aria-hidden="true"></div>
+    <div class="container footer-command-bar">
+      <div class="footer-left-cluster">
+        <div class="footer-connect-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span class="footer-connect-label">Let&rsquo;s Connect</span>
+          <a href="mailto:hardexmarley340@gmail.com" class="footer-connect-link" id="contact-email-link">hardexmarley340@gmail.com</a>
+          <button type="button" class="btn-copy-inline" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+          <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+        </div>
 
-        <span class="footer-divider" aria-hidden="true">|</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
 
-        <span class="footer-bar-item">
-          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer">github.com/hardex001-tech</a>
-        </span>
+        <a href="https://github.com/hardex001-tech" target="_blank" rel="noopener noreferrer" class="footer-connect-item footer-connect-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0.3C5.37 0.3 0 5.67 0 12.3c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.56 22.1 24 17.6 24 12.3 24 5.67 18.63 0.3 12 0.3z"/>
+          </svg>
+          <span>github.com/hardex001-tech</span>
+        </a>
 
-        <span class="footer-divider" aria-hidden="true">|</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
 
-        <span class="footer-bar-item">
-          <svg class="icon-cyan" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div class="footer-connect-item footer-motto">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
           <span>Secure. Analyze. Defend.</span>
-        </span>
+        </div>
       </div>
 
-      <div class="footer-bar-right">
-        <span class="brand-wordmark" style="font-size:0.94rem;">Ade<span class="star-x-glyph-wrap" aria-hidden="true"><svg class="star-x-glyph" viewBox="0 0 24 24" width="0.88em" height="0.88em" fill="none"><path class="x-arms" d="M3.8 3h3.6l4.6 7.2L16.6 3h3.6l-6.4 10 6.6 10.3h-3.6l-4.8-7.5-4.8 7.5H3.6l6.6-10.3L3.8 3z" fill="currentColor"/><path class="x-star" d="M12 6.5l1.4 4.1 4.1 1.4-4.1 1.4L12 17.5l-1.4-4.1-4.1-1.4 4.1-1.4L12 6.5z" fill="#22D3EE"/></svg></span>ploit</span>
-        <span class="footer-theme-tag">&middot; Midnight Defense</span>
+      <div class="footer-right-brand">
+        <span class="footer-brand-name">Ade<span class="brand-x">X</span>ploit</span>
+        <span class="footer-brand-dash" aria-hidden="true">&mdash;</span>
+        <span class="footer-brand-theme">Midnight Defense</span>
       </div>
     </div>
   </footer>
 
-  <!-- 11-Section Case Study & Evidence Lightbox Modal -->
-  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" onclick="closeModal(event)">
-    <div class="modal-container" id="modal-container" onclick="event.stopPropagation()">
+  <!-- ===================================================================
+       PROJECT CASE STUDY & ABOUT DRAWER MODAL (11 Mandatory Sections)
+       =================================================================== -->
+  <div
+    id="case-study-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-container">
       <div class="modal-header">
-        <div class="modal-title-wrap">
-          <span class="modal-eyebrow" id="modal-eyebrow">TECHNICAL CASE STUDY</span>
-          <h2 id="modal-title">Project Case Study</h2>
+        <div class="modal-header-meta">
+          <span id="modal-category" class="modal-category">CASE STUDY</span>
+          <h2 id="modal-title" class="modal-title">Project Title</h2>
         </div>
-        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close dialog" onclick="closeModal()">&times;</button>
+        <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close dialog">
+          &times;
+        </button>
       </div>
-      <div class="modal-body" id="modal-body"></div>
+      <div id="modal-body" class="modal-body" tabindex="0"></div>
     </div>
   </div>
 
